@@ -1,10 +1,10 @@
-### uihash learn · round 336 · 2026-11-30 19:06 UTC
+### uihash learn · round 337 · 2026-11-30 19:24 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 494 | +0 | 114 | 225 | 81 | 74 | 447 |
-| milk-me-not | 863 | +1 | 68 | 196 | 279 | 320 | 6 |
+| livingwitharthritis | 494 | +0 | 114 | 225 | 81 | 74 | 450 |
+| milk-me-not | 863 | +0 | 68 | 196 | 279 | 320 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
 | skilla | 310 | +0 | 12 | 44 | 6 | 248 | 2 |
@@ -21,9 +21,9 @@
 | retail-ui | 42 | +0 | 3 | 11 | 3 | 25 | 3 |
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 17 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
-| spectrum-web-components | 13 | +1 | 0 | 9 | 0 | 4 | 1 |
+| spectrum-web-components | 13 | +0 | 0 | 9 | 0 | 4 | 1 |
 | metabase | 88 | +0 | 1 | 25 | 19 | 43 | 6 |
-| porsche | 48 | +1 | 0 | 38 | 1 | 9 | 0 |
+| porsche | 48 | +0 | 0 | 38 | 1 | 9 | 0 |
 
 Held out of training and judged on: 69 regressions, 337 intended changes, 71 mixed. Trained on 1795 labelled commits, no synthetic PRs.
 

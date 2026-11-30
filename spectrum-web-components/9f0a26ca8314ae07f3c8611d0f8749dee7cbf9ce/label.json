@@ -1,0 +1,12 @@
+{
+ "app": "spectrum-web-components",
+ "group": "spectrum-web-components",
+ "sha": "9f0a26ca8314ae07f3c8611d0f8749dee7cbf9ce",
+ "date": "2026-11-30",
+ "pr": "6953",
+ "title": "feat(gen2): add flex and grid layout-context VRTs and revise host styles (#6953)",
+ "label": 0,
+ "source": "changeset",
+ "confidence": 0.6,
+ "evidence": "- **Updated**: Component hosts now match their rendered box in flex and grid parents. Centering no longer collapses a divider, progress bar, or drop zone, and a taller sibling no longer stretches buttons, badges, status lights, or other inline components. Avatar, badge, status light, tab, and progre"
+}

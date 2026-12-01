@@ -1,0 +1,24 @@
+{
+ "repo": "milk-me-not",
+ "sha": "9b4a02c78005e46f7b8d54b23bc6a538c1046e26",
+ "parent": "12a8b209ee2453ef2b1587c0ffefc2f5f4bc5275",
+ "date": "2026-12-01",
+ "subject": "Bring the first product up the scoreboard for members on a phone (#410)",
+ "pr": "410",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/results/ResultsHero.tsx",
+  "src/components/results/ResultsViewSwitcher.tsx",
+  "src/components/story/MemberPageHead.tsx",
+  "src/pages/Results.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 32801
+}

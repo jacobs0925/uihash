@@ -1,0 +1,26 @@
+{
+ "repo": "milk-me-not",
+ "sha": "9c0cda72145555a533d3f0efd9c53a62b3466a1d",
+ "parent": "566761f357fe9faefb4214e3e58ae48ffdda7b4a",
+ "date": "2026-11-30",
+ "subject": "Tighten the rate form on a phone (#403)",
+ "pr": "403",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/AddMilkTest.tsx",
+  "src/components/milk-test/DrinkPreference.tsx",
+  "src/components/milk-test/PictureCapture.tsx",
+  "src/components/milk-test/ResponsiveNotesArea.tsx",
+  "src/components/milk-test/camera/CameraOptions.tsx",
+  "src/components/milk-test/product-search/SearchBox.tsx",
+  "src/components/milk-test/product-search/SelectedProduct.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 20975
+}

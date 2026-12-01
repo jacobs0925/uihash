@@ -1,0 +1,32 @@
+{
+ "repo": "milk-me-not",
+ "sha": "3a1098ded3a1a9458c91541ed2a07b8f5a333039",
+ "parent": "c2688bde4bd7877c1fd7dadc21bc789ce92cb922",
+ "date": "2026-11-30",
+ "subject": "Less scrolling before the content on signed-out phone pages (#405)",
+ "pr": "405",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/feed/FeedHero.tsx",
+  "src/components/results/ResultsHero.tsx",
+  "src/components/story/StoryFooter.tsx",
+  "src/components/story/StoryHeader.tsx",
+  "src/components/story/primitives.tsx",
+  "src/pages/About.tsx",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Brands.tsx",
+  "src/pages/FAQ.tsx",
+  "src/pages/Feed.tsx",
+  "src/pages/Home.tsx",
+  "src/pages/Results.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 6,
+ "ms": 42129
+}

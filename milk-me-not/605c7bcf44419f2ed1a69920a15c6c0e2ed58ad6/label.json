@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "605c7bcf44419f2ed1a69920a15c6c0e2ed58ad6",
+ "date": "2026-11-30",
+ "pr": "400",
+ "title": "Drop the install guide's card for people with the old Android app (#400)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

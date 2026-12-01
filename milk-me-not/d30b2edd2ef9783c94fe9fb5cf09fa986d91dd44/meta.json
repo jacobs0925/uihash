@@ -1,0 +1,23 @@
+{
+ "repo": "milk-me-not",
+ "sha": "d30b2edd2ef9783c94fe9fb5cf09fa986d91dd44",
+ "parent": "196e5cd57c42959e4d0615446f62ba4391559dce",
+ "date": "2026-11-30",
+ "subject": "Drop the hairline on top of the footer (#407)",
+ "pr": "407",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/story/StoryFooter.tsx",
+  "src/pages/Contact.tsx",
+  "src/pages/InstallGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 42196
+}

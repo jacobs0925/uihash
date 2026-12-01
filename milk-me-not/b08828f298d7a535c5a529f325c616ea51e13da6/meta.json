@@ -1,0 +1,23 @@
+{
+ "repo": "milk-me-not",
+ "sha": "b08828f298d7a535c5a529f325c616ea51e13da6",
+ "parent": "d30b2edd2ef9783c94fe9fb5cf09fa986d91dd44",
+ "date": "2026-11-30",
+ "subject": "Fit the rate form on one phone screen (#408)",
+ "pr": "408",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/AddMilkTest.tsx",
+  "src/components/milk-test/ProductSearch.tsx",
+  "src/components/milk-test/RatingSelect.tsx",
+  "src/components/milk-test/product-search/SelectedProduct.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 19712
+}

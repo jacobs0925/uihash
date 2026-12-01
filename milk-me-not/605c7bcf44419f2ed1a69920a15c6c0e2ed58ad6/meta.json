@@ -1,0 +1,20 @@
+{
+ "repo": "milk-me-not",
+ "sha": "605c7bcf44419f2ed1a69920a15c6c0e2ed58ad6",
+ "parent": "8b51f458248700c987011e169195254754d9061b",
+ "date": "2026-11-30",
+ "subject": "Drop the install guide's card for people with the old Android app (#400)",
+ "pr": "400",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/InstallGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 8,
+ "ms": 35024
+}

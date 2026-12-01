@@ -1,0 +1,27 @@
+{
+ "repo": "milk-me-not",
+ "sha": "8ddecb869a96ad9dabedc1761124348b833ace9f",
+ "parent": "605c7bcf44419f2ed1a69920a15c6c0e2ed58ad6",
+ "date": "2026-11-30",
+ "subject": "Give signed-in pages one short title instead of a hero (#401)",
+ "pr": "401",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/manifest.webmanifest",
+  "src/components/story/StoryAppLayout.tsx",
+  "src/pages/Account.tsx",
+  "src/pages/AddProduct.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/Notifications.tsx",
+  "src/pages/Profile.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 19398
+}

@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "3a1098ded3a1a9458c91541ed2a07b8f5a333039",
+ "date": "2026-11-30",
+ "pr": "405",
+ "title": "Less scrolling before the content on signed-out phone pages (#405)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

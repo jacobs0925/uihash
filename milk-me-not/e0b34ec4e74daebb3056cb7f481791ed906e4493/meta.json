@@ -1,0 +1,24 @@
+{
+ "repo": "milk-me-not",
+ "sha": "e0b34ec4e74daebb3056cb7f481791ed906e4493",
+ "parent": "b08828f298d7a535c5a529f325c616ea51e13da6",
+ "date": "2026-12-01",
+ "subject": "Banners off dark green; post a rating only once (#409)",
+ "pr": "409",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/install/InstallBanner.tsx",
+  "src/components/version/UpdateBanner.test.tsx",
+  "src/components/version/UpdateBanner.tsx",
+  "src/hooks/useMilkTestForm.test.tsx",
+  "src/hooks/useMilkTestForm.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 27374
+}

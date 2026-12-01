@@ -1,4 +1,4 @@
-### uihash learn · round 341 · 2026-12-01 12:58 UTC
+### uihash learn · round 342 · 2026-12-01 19:01 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 202 | +0 | 13 | 72 | 7 | 110 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 3 |
-| primer-brand | 113 | +0 | 2 | 61 | 24 | 26 | 0 |
+| primer-brand | 114 | +1 | 2 | 61 | 25 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 107 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 0 |
 | gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 16 |

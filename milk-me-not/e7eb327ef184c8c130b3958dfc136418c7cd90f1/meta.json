@@ -1,0 +1,24 @@
+{
+ "repo": "milk-me-not",
+ "sha": "e7eb327ef184c8c130b3958dfc136418c7cd90f1",
+ "parent": "9b4a02c78005e46f7b8d54b23bc6a538c1046e26",
+ "date": "2026-12-01",
+ "subject": "Less preamble before the list on brands, brand pages and the visitor scoreboard (#412)",
+ "pr": "412",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/results/ResultsHero.tsx",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Brands.tsx",
+  "src/pages/Results.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 42271
+}

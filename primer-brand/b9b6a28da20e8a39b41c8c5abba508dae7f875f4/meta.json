@@ -1,0 +1,44 @@
+{
+ "repo": "primer-brand",
+ "sha": "b9b6a28da20e8a39b41c8c5abba508dae7f875f4",
+ "parent": "563592329f8479afe9693242aae7f25e8dcc1c5f",
+ "date": "2026-12-02",
+ "subject": "fix recipes for category template + subnav issue (#1547)",
+ "pr": "1547",
+ "components": [
+  "SubNav",
+  "recipes"
+ ],
+ "files": [
+  ".changeset/subnav-resource-navigation.md",
+  "packages/react/src/SubNav/SubNav.features.stories.tsx",
+  "packages/react/src/SubNav/SubNav.module.css",
+  "packages/react/src/SubNav/SubNav.module.css.d.ts",
+  "packages/react/src/SubNav/SubNav.test.tsx",
+  "packages/react/src/SubNav/SubNav.tsx",
+  "packages/react/src/SubNav/SubNav.visual.spec.ts",
+  "packages/react/src/SubNav/SubNav.visual.spec.ts-snapshots/Visual-Comparison-SubNav-Mobile-viewport-test-feb02-Page-Narrow-SubNav-Long-Current-Page-Narrow-1-darwin.png",
+  "packages/react/src/SubNav/useNarrowMenu.ts",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbooksCategoryIndex/EbooksCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-EbooksCategoryIndex-EbooksCategoryIndex-Ebooks-whitepapers-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbooksCategoryIndex/EbooksCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-EbooksCategoryIndex-Mobile--12706-ex-Ebooks-whitepapers-narrow-filters-open-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbooksCategoryIndex/EbooksCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-EbooksCategoryIndex-Tablet--1747c-ex-Ebooks-whitepapers-tablet-filters-open-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/Seo/SeoCategoryIndex/SeoCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-SeoCategoryIndex-Mobile-vie-ce0b7-s-Open-SeoCategoryIndex-Narrow-Filters-Open-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/Seo/SeoCategoryIndex/SeoCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-SeoCategoryIndex-SeoCategoryIndex-Light-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/Seo/SeoCategoryIndex/SeoCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-SeoCategoryIndex-Tablet-vie-20d7f-s-Open-SeoCategoryIndex-Tablet-Filters-Open-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/shared/Filters/ResourceFilters.module.css"
+ ],
+ "snapshotsUpdated": [
+  "packages/react/src/SubNav/SubNav.visual.spec.ts-snapshots/Visual-Comparison-SubNav-Mobile-viewport-test-feb02-Page-Narrow-SubNav-Long-Current-Page-Narrow-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbooksCategoryIndex/EbooksCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-EbooksCategoryIndex-EbooksCategoryIndex-Ebooks-whitepapers-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbooksCategoryIndex/EbooksCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-EbooksCategoryIndex-Mobile--12706-ex-Ebooks-whitepapers-narrow-filters-open-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbooksCategoryIndex/EbooksCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-EbooksCategoryIndex-Tablet--1747c-ex-Ebooks-whitepapers-tablet-filters-open-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/Seo/SeoCategoryIndex/SeoCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-SeoCategoryIndex-Mobile-vie-ce0b7-s-Open-SeoCategoryIndex-Narrow-Filters-Open-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/Seo/SeoCategoryIndex/SeoCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-SeoCategoryIndex-SeoCategoryIndex-Light-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/Seo/SeoCategoryIndex/SeoCategoryIndex.visual.spec.ts-snapshots/Visual-Comparison-SeoCategoryIndex-Tablet-vie-20d7f-s-Open-SeoCategoryIndex-Tablet-Filters-Open-1-darwin.png"
+ ],
+ "changeset": "---\n'@primer/react-brand': minor\n'@primer/brand-css': patch\n---\n\n`SubNav` now automatically shows the current page's label in the narrow menu toggle, including when there is no subheading. Labels that wrap are hidden however, leaving an arrow-only toggle.\n\nDesktop dropdown menus now inherit the surrounding color mode instead of always using light mode.\n",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 18,
+ "ms": 328906
+}

@@ -1,9 +1,9 @@
-### uihash learn · round 350 · 2026-12-02 18:57 UTC
+### uihash learn · round 351 · 2026-12-03 01:21 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 494 | +0 | 114 | 225 | 81 | 74 | 468 |
+| livingwitharthritis | 494 | +0 | 114 | 225 | 81 | 74 | 471 |
 | milk-me-not | 873 | +0 | 69 | 199 | 279 | 326 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -13,7 +13,7 @@
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 202 | +0 | 13 | 72 | 7 | 110 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 3 |
-| primer-brand | 114 | +0 | 2 | 61 | 25 | 26 | 0 |
+| primer-brand | 115 | +1 | 2 | 61 | 26 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 107 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 3 |
 | gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 17 |
@@ -22,7 +22,7 @@
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 17 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
 | spectrum-web-components | 13 | +0 | 0 | 9 | 0 | 4 | 1 |
-| metabase | 88 | +0 | 1 | 25 | 19 | 43 | 6 |
+| metabase | 89 | +1 | 1 | 25 | 19 | 44 | 6 |
 | porsche | 48 | +0 | 0 | 38 | 1 | 9 | 0 |
 
 Held out of training and judged on: 69 regressions, 337 intended changes, 71 mixed. Trained on 1799 labelled commits, no synthetic PRs.

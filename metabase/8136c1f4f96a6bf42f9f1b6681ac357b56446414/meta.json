@@ -1,0 +1,33 @@
+{
+ "repo": "metabase",
+ "sha": "8136c1f4f96a6bf42f9f1b6681ac357b56446414",
+ "parent": "2f5b45edb3d9c9007ff1999c7ed497a5d135f7f2",
+ "date": "2026-12-02",
+ "subject": "e2e2unit: pivot tables (#88466)",
+ "pr": "88466",
+ "components": [
+  "inputs/Combobox"
+ ],
+ "files": [
+  "e2e/test/scenarios/visualizations/tabular/pivot_tables.cy.spec.js",
+  "e2e/test/scenarios/visualizations/tabular/pivot_tables.cy.spec.ts",
+  "frontend/src/metabase/app/nav/AppBar.unit.spec.tsx",
+  "frontend/src/metabase/query_builder/components/QuestionDownloadWidget/QuestionDownloadWidget.unit.spec.tsx",
+  "frontend/src/metabase/query_builder/containers/QueryBuilder.pivot-table.unit.spec.tsx",
+  "frontend/src/metabase/query_builder/containers/test-utils.tsx",
+  "frontend/src/metabase/ui/components/inputs/Combobox/Combobox.config.ts",
+  "frontend/src/metabase/visualizations/visualizations/PivotTable/PivotTable.unit.spec.tsx",
+  "frontend/test/__support__/app-bar.tsx",
+  "frontend/test/__support__/pivot.ts",
+  "frontend/test/__support__/server-mocks/card.ts",
+  "frontend/test/__support__/server-mocks/dataset.ts",
+  "src/metabase/lib/metadata/result_metadata.cljc",
+  "test/metabase/query_processor/pivot_test.clj"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 3,
+ "findings": 0,
+ "ms": 96873
+}

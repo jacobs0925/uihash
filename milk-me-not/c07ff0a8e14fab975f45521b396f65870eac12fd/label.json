@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "c07ff0a8e14fab975f45521b396f65870eac12fd",
+ "date": "2026-12-03",
+ "pr": "422",
+ "title": "Row hovers, brand product table, members-only ratings, reload after a deploy (#422)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

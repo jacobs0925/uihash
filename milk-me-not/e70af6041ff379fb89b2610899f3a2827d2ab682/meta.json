@@ -1,0 +1,40 @@
+{
+ "repo": "milk-me-not",
+ "sha": "e70af6041ff379fb89b2610899f3a2827d2ab682",
+ "parent": "3cb80fa3e50280e3235a232d8317d29fe147e907",
+ "date": "2026-12-03",
+ "subject": "Fewer section labels, drop unused colours and the old design-system page (#428)",
+ "pr": "428",
+ "components": [
+  "App.tsx",
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "public/robots.txt",
+  "src/App.tsx",
+  "src/components/profile/PublicProfile.tsx",
+  "src/components/story/grounds.ts",
+  "src/index.css",
+  "src/lib/brandLogo.ts",
+  "src/pages/About.tsx",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Contact.tsx",
+  "src/pages/DesignSystem.tsx",
+  "src/pages/FAQ.tsx",
+  "src/pages/Feed.tsx",
+  "src/pages/Home.test.tsx",
+  "src/pages/Home.tsx",
+  "src/pages/MobileApp.tsx",
+  "src/pages/ProductDetails.tsx",
+  "src/pages/Results.tsx",
+  "src/styles/story.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 11,
+ "ms": 79626
+}

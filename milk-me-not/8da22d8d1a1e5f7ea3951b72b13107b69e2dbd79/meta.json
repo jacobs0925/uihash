@@ -1,0 +1,31 @@
+{
+ "repo": "milk-me-not",
+ "sha": "8da22d8d1a1e5f7ea3951b72b13107b69e2dbd79",
+ "parent": "989fea2c196891fe49c5e76aa9e7c396b0070c8e",
+ "date": "2026-12-03",
+ "subject": "Replace the update banner with a reload on the next link click (#426)",
+ "pr": "426",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "CLAUDE.md",
+  "docs/deployment.md",
+  "e2e/stale-tab.spec.ts",
+  "src/components/install/InstallBanner.tsx",
+  "src/components/version/ReloadOnNavigation.test.tsx",
+  "src/components/version/ReloadOnNavigation.tsx",
+  "src/components/version/UpdateBanner.test.tsx",
+  "src/components/version/UpdateBanner.tsx",
+  "src/components/version/VersionCheck.tsx",
+  "src/hooks/useVersionCheck.ts",
+  "src/lib/deployedBuild.ts",
+  "src/lib/reloadOnNavigation.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 27333
+}

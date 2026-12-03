@@ -1,0 +1,28 @@
+{
+ "repo": "primer-brand",
+ "sha": "25a0d086895325f29c79703b32af92967c4e38d2",
+ "parent": "b9b6a28da20e8a39b41c8c5abba508dae7f875f4",
+ "date": "2026-12-03",
+ "subject": "Fix `useWindowSize` breakpoint mismatch (#1534)",
+ "pr": "1534",
+ "components": [
+  "SubdomainNavBar"
+ ],
+ "files": [
+  ".changeset/rem-breakpoints-match.md",
+  "packages/design-tokens/src/tokens/functional/size/breakpoints.json",
+  "packages/react/src/Bento/Bento.test.tsx",
+  "packages/react/src/MediaPlaylist/MediaPlaylist.test.tsx",
+  "packages/react/src/SubdomainNavBar/SubdomainNavBar.module.css",
+  "packages/react/src/hooks/useWindowSize.test.tsx",
+  "packages/react/src/hooks/useWindowSize.ts",
+  "packages/react/src/river/RiverBreakoutTabs/RiverBreakoutTabs.test.tsx",
+  "packages/react/src/test-utils/mocks/match-media-mock.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "---\n'@primer/react-brand': patch\n---\n\nFix `useWindowSize` breakpoints to match CSS when the browser default font size changes.\n",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 7,
+ "ms": 147553
+}

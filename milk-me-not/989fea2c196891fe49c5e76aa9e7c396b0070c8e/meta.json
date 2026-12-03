@@ -1,0 +1,42 @@
+{
+ "repo": "milk-me-not",
+ "sha": "989fea2c196891fe49c5e76aa9e7c396b0070c8e",
+ "parent": "eef38adb082ddf202a1754a1a695e1a618efbb3e",
+ "date": "2026-12-03",
+ "subject": "Tidy home, soften page seams, compact the product page (#425)",
+ "pr": "425",
+ "components": [
+  "components",
+  "pages",
+  "styles"
+ ],
+ "files": [
+  "src/assets/brand-logos/provamel.png",
+  "src/components/brand/BrandTable.tsx",
+  "src/components/feed/FeedEngagement.test.tsx",
+  "src/components/feed/FeedEngagement.tsx",
+  "src/components/feed/FeedHero.tsx",
+  "src/components/feed/FeedItem.test.tsx",
+  "src/components/feed/FeedItem.tsx",
+  "src/components/feed/FeedMobileCard.tsx",
+  "src/components/results/ResultsHero.tsx",
+  "src/components/results/ResultsRankedList.tsx",
+  "src/components/story/PageHead.tsx",
+  "src/components/story/ProductIdentity.test.tsx",
+  "src/components/story/ProductIdentity.tsx",
+  "src/components/story/index.ts",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Brands.tsx",
+  "src/pages/Feed.tsx",
+  "src/pages/Home.tsx",
+  "src/pages/ProductDetails.tsx",
+  "src/pages/Results.tsx",
+  "src/styles/story.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 12,
+ "ms": 47609
+}

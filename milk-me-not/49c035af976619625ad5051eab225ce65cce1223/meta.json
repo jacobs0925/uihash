@@ -1,0 +1,28 @@
+{
+ "repo": "milk-me-not",
+ "sha": "49c035af976619625ad5051eab225ce65cce1223",
+ "parent": "029de91b464e346f5b74f5aea81e5a5fba5748c7",
+ "date": "2026-12-03",
+ "subject": "Scoreboard table card, score ranges, back button and filter tidy-up (#419)",
+ "pr": "419",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/brand/BrandTable.tsx",
+  "src/components/results/BrandRangeChart.tsx",
+  "src/components/results/ResultsFilterPanel.tsx",
+  "src/components/results/ResultsRankedList.tsx",
+  "src/components/story/BackLink.tsx",
+  "src/components/story/index.ts",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/ProductDetails.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 17280
+}

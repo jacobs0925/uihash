@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "abf4f0cc93037de4d42cea8cbc5a174230e65d0f",
+ "date": "2026-12-03",
+ "pr": "414",
+ "title": "First-visit review: navigation, ranking, counts and calmer inner pages (#414)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

@@ -1,0 +1,43 @@
+{
+ "repo": "milk-me-not",
+ "sha": "c07ff0a8e14fab975f45521b396f65870eac12fd",
+ "parent": "fdb13641b70f4a621a906141a99e80e9a994ae3e",
+ "date": "2026-12-03",
+ "subject": "Row hovers, brand product table, members-only ratings, reload after a deploy (#422)",
+ "pr": "422",
+ "components": [
+  "components",
+  "main.tsx",
+  "pages"
+ ],
+ "files": [
+  "src/components/contact/FAQSection.tsx",
+  "src/components/feed/FeedContent.test.tsx",
+  "src/components/feed/FeedContent.tsx",
+  "src/components/feed/FeedHeader.tsx",
+  "src/components/feed/FeedItem.tsx",
+  "src/components/feed/FeedMobileCard.tsx",
+  "src/components/feed/FeedPullQuote.test.tsx",
+  "src/components/feed/FeedPullQuote.tsx",
+  "src/components/product/RatingsFeed.test.tsx",
+  "src/components/product/RatingsFeed.tsx",
+  "src/components/results/ResultsRankedList.tsx",
+  "src/components/story/PlantMark.tsx",
+  "src/components/story/index.ts",
+  "src/components/story/plantTone.ts",
+  "src/lib/staleDeploy.test.ts",
+  "src/lib/staleDeploy.ts",
+  "src/main.tsx",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Feed.tsx",
+  "src/pages/Home.tsx",
+  "src/pages/ProductDetails.tsx",
+  "src/types/milk-test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 1,
+ "ms": 31396
+}

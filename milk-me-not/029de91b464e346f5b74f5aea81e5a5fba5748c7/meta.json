@@ -1,0 +1,25 @@
+{
+ "repo": "milk-me-not",
+ "sha": "029de91b464e346f5b74f5aea81e5a5fba5748c7",
+ "parent": "abf4f0cc93037de4d42cea8cbc5a174230e65d0f",
+ "date": "2026-12-03",
+ "subject": "Count every rating, and keep member names from signed-out callers (#418)",
+ "pr": "418",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/profile/PublicProfile.tsx",
+  "src/hooks/usePublicProfile.ts",
+  "src/pages/Feed.tsx",
+  "supabase/migrations/20261203130000_withhold_names_from_signed_out_callers.sql",
+  "supabase/tests/rating_functions.test.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 18222
+}

@@ -1,0 +1,26 @@
+{
+ "repo": "retail-ui",
+ "sha": "93ec5c28c66d9af2b18023e15aff74a6d46ad1d9",
+ "parent": "e09952b31cb5ff4a4146f3ad0a1b1810fd6ffa2d",
+ "date": "2026-12-03",
+ "subject": "fix(Button, Link): apply theme prop to icons and loading spinner",
+ "components": [
+  "Button"
+ ],
+ "files": [
+  "packages/react-ui/components/Button/Button.tsx",
+  "packages/react-ui/components/Button/ButtonArrow.tsx",
+  "packages/react-ui/components/Button/ButtonIcon.styles.ts",
+  "packages/react-ui/components/Button/ButtonIcon.tsx",
+  "packages/react-ui/components/Button/__tests__/Button-test.tsx",
+  "packages/react-ui/components/Link/Link.tsx",
+  "packages/react-ui/components/Link/LinkIcon.tsx",
+  "packages/react-ui/components/Link/__tests__/Link-test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 0,
+ "ms": 157434
+}

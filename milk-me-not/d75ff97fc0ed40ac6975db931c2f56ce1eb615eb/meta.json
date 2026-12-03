@@ -1,0 +1,29 @@
+{
+ "repo": "milk-me-not",
+ "sha": "d75ff97fc0ed40ac6975db931c2f56ce1eb615eb",
+ "parent": "ed9bc9aa499e5443069df4b927c8de2f1c2ad5d2",
+ "date": "2026-12-03",
+ "subject": "Product page: ranks in the verdict, a rate-it tile, tidier rating cards (#435)",
+ "pr": "435",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/product/BoardNeighbours.tsx",
+  "src/components/product/RecentRatings.test.tsx",
+  "src/components/product/RecentRatings.tsx",
+  "src/components/product/boardWindow.test.ts",
+  "src/components/product/boardWindow.ts",
+  "src/components/product/productRanks.test.ts",
+  "src/components/product/productRanks.ts",
+  "src/pages/ProductDetails.test.tsx",
+  "src/pages/ProductDetails.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 21564
+}

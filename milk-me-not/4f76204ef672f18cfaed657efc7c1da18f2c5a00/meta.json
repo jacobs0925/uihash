@@ -1,0 +1,24 @@
+{
+ "repo": "milk-me-not",
+ "sha": "4f76204ef672f18cfaed657efc7c1da18f2c5a00",
+ "parent": "766f74d4c68e7e2ecd3ee8f19cf891eefb7202a9",
+ "date": "2026-12-03",
+ "subject": "Brand page: community verdict card beside the brand's details (#445)",
+ "pr": "445",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "e2e/brands.spec.ts",
+  "src/components/brand/brandRanks.test.ts",
+  "src/components/brand/brandRanks.ts",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Brands.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 1,
+ "ms": 33352
+}

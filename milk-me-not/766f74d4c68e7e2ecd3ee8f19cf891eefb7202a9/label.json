@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "766f74d4c68e7e2ecd3ee8f19cf891eefb7202a9",
+ "date": "2026-12-03",
+ "pr": "443",
+ "title": "Product page header tidy, 1.5% chips, footer drop, no feed fade (#443)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "ed9bc9aa499e5443069df4b927c8de2f1c2ad5d2",
+ "date": "2026-12-03",
+ "pr": "434",
+ "title": "Show a product's ratings as photo tiles, with its board neighbours (#434)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 16 later commits"
+}

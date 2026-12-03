@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "3d4c5c91ee4218956207a725f631e82ee22fe421",
+ "date": "2026-12-03",
+ "pr": "449",
+ "title": "About: growth chart in \"Where it got to\" (#449)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "display: block → grid undone by abf4f0cc \"First-visit review: navigation, ranking, counts and calmer inner pages (#414)\"; display: block → grid undone by abf4f0cc \"First-visit review: navigation, ranking, counts and calmer inner pages (#414)\"; display: block → grid undone by abf4f0cc \"First-visit review: navigation, ranking, counts and calmer inner pages (#414)\""
+}

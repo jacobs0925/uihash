@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "c4424d36c601cce0f8757f8c21c8ff07590974e9",
+ "date": "2026-12-03",
+ "pr": "442",
+ "title": "Rank every rated milk, on every page (#442)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 9 later commits"
+}

@@ -5,8 +5,8 @@
  "date": "2026-11-26",
  "pr": "354",
  "title": "Report crashes in visitors' browsers to Sentry again (#354)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 67 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Milk Me Not is run by two people, not a \" → \"Milk Me Not is run by two people, not a \" undone by a7c9c7d8 \"Bring the privacy page up to date and retire Lovable (#438)\"; text: \"Milk Me Not is run by two people, not a \" → \"Milk Me Not is run by two people, not a \" undone by a7c9c7d8 \"Bring the privacy page up to date and retire Lovable (#438)\"; text: \"Milk Me Not is run by two people, not a \" → \"Milk Me Not is run by two people, not a \" undone by a7c9c7d8 \"Bring the privacy page up to date and retire Lovable (#438)\""
 }

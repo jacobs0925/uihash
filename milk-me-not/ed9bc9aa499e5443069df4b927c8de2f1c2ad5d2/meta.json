@@ -1,0 +1,35 @@
+{
+ "repo": "milk-me-not",
+ "sha": "ed9bc9aa499e5443069df4b927c8de2f1c2ad5d2",
+ "parent": "1aaa30fa87e2304e6115ee3122c583f87c96af26",
+ "date": "2026-12-03",
+ "subject": "Show a product's ratings as photo tiles, with its board neighbours (#434)",
+ "pr": "434",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/feed/FeedImage.tsx",
+  "src/components/product/BoardNeighbours.tsx",
+  "src/components/product/RatingsFeed.test.tsx",
+  "src/components/product/RatingsFeed.tsx",
+  "src/components/product/RecentRatings.test.tsx",
+  "src/components/product/RecentRatings.tsx",
+  "src/components/product/ScoreDistribution.tsx",
+  "src/components/product/boardWindow.test.ts",
+  "src/components/product/boardWindow.ts",
+  "src/components/product/useProductStory.ts",
+  "src/components/results/ResultsCharts.tsx",
+  "src/hooks/useProductTests.ts",
+  "src/lib/imageCompression.ts",
+  "src/pages/ProductDetails.tsx",
+  "src/pages/Results.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 6,
+ "ms": 43391
+}

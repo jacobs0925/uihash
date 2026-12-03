@@ -1,0 +1,25 @@
+{
+ "repo": "milk-me-not",
+ "sha": "766f74d4c68e7e2ecd3ee8f19cf891eefb7202a9",
+ "parent": "4c51756975adfc31d298bdf2404642670a6a8d93",
+ "date": "2026-12-03",
+ "subject": "Product page header tidy, 1.5% chips, footer drop, no feed fade (#443)",
+ "pr": "443",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/feed/FeedContent.tsx",
+  "src/components/story/StoryFooter.tsx",
+  "src/lib/labels.test.ts",
+  "src/lib/labels.ts",
+  "src/pages/ProductDetails.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 52768
+}

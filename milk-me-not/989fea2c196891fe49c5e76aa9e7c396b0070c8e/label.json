@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "989fea2c196891fe49c5e76aa9e7c396b0070c8e",
+ "date": "2026-12-03",
+ "pr": "425",
+ "title": "Tidy home, soften page seams, compact the product page (#425)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 25 later commits"
+}

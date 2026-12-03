@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "e70af6041ff379fb89b2610899f3a2827d2ab682",
+ "date": "2026-12-03",
+ "pr": "428",
+ "title": "Fewer section labels, drop unused colours and the old design-system page (#428)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 22 later commits"
+}

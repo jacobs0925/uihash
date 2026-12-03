@@ -1,0 +1,37 @@
+{
+ "repo": "milk-me-not",
+ "sha": "080f8b1e20c430b29df41889a93318f7f9d19e15",
+ "parent": "f0e0adbf8710bc2ae5d1186af7ffa75a7c5f2764",
+ "date": "2026-12-03",
+ "subject": "Product page, sign-in and How it works refresh; public usernames (#437)",
+ "pr": "437",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/feed/FeedContent.tsx",
+  "src/components/product/RatingTile.tsx",
+  "src/components/product/RecentRatings.test.tsx",
+  "src/components/product/RecentRatings.tsx",
+  "src/components/product/ratingText.ts",
+  "src/hooks/useProductTests.test.tsx",
+  "src/hooks/useProductTests.ts",
+  "src/hooks/useRecentPhotoRatings.ts",
+  "src/pages/Auth.tsx",
+  "src/pages/FAQ.tsx",
+  "src/pages/Feed.tsx",
+  "src/pages/Privacy.tsx",
+  "src/pages/ProductDetails.tsx",
+  "src/pages/Results.tsx",
+  "src/types/milk-test.ts",
+  "supabase/migrations/20261203150000_show_usernames_to_everyone.sql",
+  "supabase/tests/rating_functions.test.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 25,
+ "ms": 67747
+}

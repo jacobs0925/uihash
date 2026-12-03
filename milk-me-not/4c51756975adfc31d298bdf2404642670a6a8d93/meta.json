@@ -1,0 +1,29 @@
+{
+ "repo": "milk-me-not",
+ "sha": "4c51756975adfc31d298bdf2404642670a6a8d93",
+ "parent": "c4424d36c601cce0f8757f8c21c8ff07590974e9",
+ "date": "2026-12-03",
+ "subject": "Brand pages: home country, rated-in countries and website link; brand audit (#444)",
+ "pr": "444",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "package.json",
+  "scripts/brand-audit.ts",
+  "src/assets/brand-logos/README.md",
+  "src/components/brand/brandSummary.test.ts",
+  "src/components/brand/brandSummary.ts",
+  "src/lib/brandFacts.test.ts",
+  "src/lib/brandFacts.ts",
+  "src/lib/brandLogo.ts",
+  "src/lib/brandNames.ts",
+  "src/pages/BrandDetail.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 23877
+}

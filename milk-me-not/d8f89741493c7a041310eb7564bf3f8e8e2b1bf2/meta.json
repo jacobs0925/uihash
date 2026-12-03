@@ -1,0 +1,28 @@
+{
+ "repo": "milk-me-not",
+ "sha": "d8f89741493c7a041310eb7564bf3f8e8e2b1bf2",
+ "parent": "c7d331f0e3aa6b0d7be5e28b433b96e91bc36021",
+ "date": "2026-12-03",
+ "subject": "Limit the About photo rail to the content width and hide row lines on hover (#431)",
+ "pr": "431",
+ "components": [
+  "components",
+  "pages",
+  "styles"
+ ],
+ "files": [
+  "src/components/about/PhotoRail.tsx",
+  "src/components/brand/BrandTable.tsx",
+  "src/components/results/ResultsRankedList.tsx",
+  "src/pages/About.tsx",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Home.tsx",
+  "src/styles/story.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 9,
+ "ms": 57770
+}

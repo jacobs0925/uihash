@@ -1,0 +1,24 @@
+{
+ "repo": "milk-me-not",
+ "sha": "3d4c5c91ee4218956207a725f631e82ee22fe421",
+ "parent": "d1219239c3a7df60757e6dd7b79414cc20c52a15",
+ "date": "2026-12-03",
+ "subject": "About: growth chart in \"Where it got to\" (#449)",
+ "pr": "449",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/about/ShelfGrowth.tsx",
+  "src/components/home/useStoryHome.test.ts",
+  "src/components/home/useStoryHome.ts",
+  "src/pages/About.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 40025
+}

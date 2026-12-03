@@ -1,0 +1,26 @@
+{
+ "repo": "milk-me-not",
+ "sha": "d1219239c3a7df60757e6dd7b79414cc20c52a15",
+ "parent": "18ce43572ef1a0bdc2f7520044ee408d8fd5f53f",
+ "date": "2026-12-03",
+ "subject": "Rank links open the board at that milk; database accepts tea (#447)",
+ "pr": "447",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/results/ResultsCardList.tsx",
+  "src/components/results/ResultsRankedList.tsx",
+  "src/pages/ProductDetails.tsx",
+  "src/pages/Results.tsx",
+  "supabase/migrations/20261203180000_allow_tea_and_default_cold.sql",
+  "supabase/tests/drink_preference.test.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 25354
+}

@@ -1,0 +1,28 @@
+{
+ "repo": "milk-me-not",
+ "sha": "c4424d36c601cce0f8757f8c21c8ff07590974e9",
+ "parent": "1debb44468615d7596fdb60565e465feefd2fec6",
+ "date": "2026-12-03",
+ "subject": "Rank every rated milk, on every page (#442)",
+ "pr": "442",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/home/useStoryHome.ts",
+  "src/components/results/ResultsCardList.test.tsx",
+  "src/components/results/ResultsCardList.tsx",
+  "src/components/results/ResultsRankedList.tsx",
+  "src/components/results/UnrankedDivider.tsx",
+  "src/hooks/useAggregatedResults.test.tsx",
+  "src/hooks/useAggregatedResults.ts",
+  "src/pages/Home.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 29710
+}

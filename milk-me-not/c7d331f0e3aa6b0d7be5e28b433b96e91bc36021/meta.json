@@ -1,0 +1,40 @@
+{
+ "repo": "milk-me-not",
+ "sha": "c7d331f0e3aa6b0d7be5e28b433b96e91bc36021",
+ "parent": "976e6d12652b7d4fc4ce9cec5143910cb8e67060",
+ "date": "2026-12-03",
+ "subject": "Consistent list hovers, brand page sorting and a back link that remembers (#430)",
+ "pr": "430",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/superpowers/specs/2026-12-03-list-polish-design.md",
+  "e2e/brands.spec.ts",
+  "src/components/brand/BrandTable.tsx",
+  "src/components/brand/ProductSortControls.tsx",
+  "src/components/brand/brandProductSort.test.ts",
+  "src/components/brand/brandProductSort.ts",
+  "src/components/results/ResultsCardList.tsx",
+  "src/components/results/ResultsRankedList.tsx",
+  "src/components/results/ResultsSortList.tsx",
+  "src/components/results/ResultsToolbar.tsx",
+  "src/components/story/BackLink.tsx",
+  "src/components/story/PlantMark.tsx",
+  "src/lib/backOrigin.test.ts",
+  "src/lib/backOrigin.ts",
+  "src/lib/plantBase.test.ts",
+  "src/lib/plantBase.ts",
+  "src/pages/BrandDetail.tsx",
+  "src/pages/Feed.tsx",
+  "src/pages/Home.tsx",
+  "src/pages/Results.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 20,
+ "ms": 95097
+}

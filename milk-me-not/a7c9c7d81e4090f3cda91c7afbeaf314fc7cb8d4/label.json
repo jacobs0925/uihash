@@ -1,0 +1,12 @@
+{
+ "app": "milk-me-not",
+ "group": "milk-me-not",
+ "sha": "a7c9c7d81e4090f3cda91c7afbeaf314fc7cb8d4",
+ "date": "2026-12-03",
+ "pr": "438",
+ "title": "Bring the privacy page up to date and retire Lovable (#438)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 11 later commits"
+}

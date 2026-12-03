@@ -1,0 +1,35 @@
+{
+ "repo": "milk-me-not",
+ "sha": "1aaa30fa87e2304e6115ee3122c583f87c96af26",
+ "parent": "e3ad5775b5f7f98847928bc76c453be8fdff66d4",
+ "date": "2026-12-03",
+ "subject": "Put each product's data in its own file, so the page draws finished (#433)",
+ "pr": "433",
+ "components": [
+  "App.tsx",
+  "main.tsx"
+ ],
+ "files": [
+  "docs/seo-and-sitemap.md",
+  "scripts/generate-sitemap.ts",
+  "src/App.tsx",
+  "src/components/product/useProductStory.built.test.tsx",
+  "src/hooks/useProductDetails.ts",
+  "src/hooks/useProductTestCount.ts",
+  "src/hooks/useProductTests.ts",
+  "src/lib/builtProduct.test.ts",
+  "src/lib/builtProduct.ts",
+  "src/lib/productPage.test.tsx",
+  "src/lib/productPage.ts",
+  "src/lib/productSeo.ts",
+  "src/lib/staticSeo.ts",
+  "src/main.tsx",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 23128
+}

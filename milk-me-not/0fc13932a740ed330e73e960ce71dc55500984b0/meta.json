@@ -1,0 +1,22 @@
+{
+ "repo": "milk-me-not",
+ "sha": "0fc13932a740ed330e73e960ce71dc55500984b0",
+ "parent": "175aa0ecb579eb383e2429a84f70e3f29142c7f1",
+ "date": "2026-12-03",
+ "subject": "Sign-in page copy: no-spam hint on email, caption ends on the reader (#451)",
+ "pr": "451",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/auth/AuthFormInputs.tsx",
+  "src/pages/Auth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 2,
+ "ms": 35541
+}

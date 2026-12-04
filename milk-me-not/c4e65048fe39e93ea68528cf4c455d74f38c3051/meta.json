@@ -1,0 +1,21 @@
+{
+ "repo": "milk-me-not",
+ "sha": "c4e65048fe39e93ea68528cf4c455d74f38c3051",
+ "parent": "382e980caefd479db5778f8d0c8ef6acf044583d",
+ "date": "2026-12-04",
+ "subject": "Sort menu: one-line chips that drop the category word (#455)",
+ "pr": "455",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/results/ResultsSortList.tsx",
+  "src/components/results/sortOptions.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 33219
+}

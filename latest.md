@@ -1,4 +1,4 @@
-### uihash learn · round 365 · 2026-12-05 01:07 UTC
+### uihash learn · round 366 · 2026-12-05 01:26 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 203 | +0 | 13 | 72 | 7 | 111 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 5 |
-| primer-brand | 119 | +1 | 2 | 61 | 30 | 26 | 0 |
+| primer-brand | 119 | +0 | 2 | 61 | 30 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 108 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 7 |
 | gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 17 |
@@ -21,7 +21,7 @@
 | retail-ui | 43 | +0 | 3 | 11 | 3 | 26 | 3 |
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 17 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
-| spectrum-web-components | 14 | +1 | 0 | 9 | 0 | 5 | 1 |
+| spectrum-web-components | 14 | +0 | 0 | 9 | 0 | 5 | 1 |
 | metabase | 89 | +0 | 1 | 25 | 19 | 44 | 6 |
 | porsche | 48 | +0 | 0 | 38 | 1 | 9 | 0 |
 

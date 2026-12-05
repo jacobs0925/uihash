@@ -1,0 +1,35 @@
+{
+ "repo": "primer-brand",
+ "sha": "e3c3535739410e505a236886c5bd58c80ec1f032",
+ "parent": "a35e386aae25ab354d36138cca891f43768dd10c",
+ "date": "2026-12-04",
+ "subject": "remove token override in resource detail recipes (#1549)",
+ "pr": "1549",
+ "components": [
+  "recipes"
+ ],
+ "files": [
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbookDetailPage/EbookDetailPage.visual.spec.ts-snapshots/Visual-Comparison-EbookDetailPage-EbookDetailPage-Default-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbookDetailPage/EbookDetailPage.visual.spec.ts-snapshots/Visual-Comparison-EbookDetailPage-Mobile-viewport-test-for-Narrow-EbookDetailPage-Narrow-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbookDetailPage/EbookDetailPage.visual.spec.ts-snapshots/Visual-Comparison-EbookDetailPage-Tablet-viewport-test-for-Tablet-EbookDetailPage-Tablet-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/ResourceDetailPage/ResourceDetailPage.module.css",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/ResourceDetailPage/ResourceDetailPage.module.css.d.ts",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/ResourceDetailPage/ResourceDetailPage.tsx",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/WhitepaperDetailPage/WhitepaperDetailPage.visual.spec.ts-snapshots/Visual-Comparison-WhitepaperDetailPage-Mobile-d9a95-test-for-Narrow-WhitepaperDetailPage-Narrow-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/WhitepaperDetailPage/WhitepaperDetailPage.visual.spec.ts-snapshots/Visual-Comparison-WhitepaperDetailPage-Tablet-8b57c-test-for-Tablet-WhitepaperDetailPage-Tablet-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/WhitepaperDetailPage/WhitepaperDetailPage.visual.spec.ts-snapshots/Visual-Comparison-WhitepaperDetailPage-WhitepaperDetailPage-Default-1-darwin.png"
+ ],
+ "snapshotsUpdated": [
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbookDetailPage/EbookDetailPage.visual.spec.ts-snapshots/Visual-Comparison-EbookDetailPage-EbookDetailPage-Default-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbookDetailPage/EbookDetailPage.visual.spec.ts-snapshots/Visual-Comparison-EbookDetailPage-Mobile-viewport-test-for-Narrow-EbookDetailPage-Narrow-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/EbookDetailPage/EbookDetailPage.visual.spec.ts-snapshots/Visual-Comparison-EbookDetailPage-Tablet-viewport-test-for-Tablet-EbookDetailPage-Tablet-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/WhitepaperDetailPage/WhitepaperDetailPage.visual.spec.ts-snapshots/Visual-Comparison-WhitepaperDetailPage-Mobile-d9a95-test-for-Narrow-WhitepaperDetailPage-Narrow-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/WhitepaperDetailPage/WhitepaperDetailPage.visual.spec.ts-snapshots/Visual-Comparison-WhitepaperDetailPage-Tablet-8b57c-test-for-Tablet-WhitepaperDetailPage-Tablet-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/EbooksAndWhitePapers/WhitepaperDetailPage/WhitepaperDetailPage.visual.spec.ts-snapshots/Visual-Comparison-WhitepaperDetailPage-WhitepaperDetailPage-Default-1-darwin.png"
+ ],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 66,
+ "findings": 12,
+ "ms": 346264
+}

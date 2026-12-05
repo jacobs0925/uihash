@@ -1,0 +1,43 @@
+{
+ "repo": "spectrum-web-components",
+ "sha": "1df614568a522c86526dbe1eaccb79cb96716448",
+ "parent": "43dffef4f47159dbea0954cdbcfc70e5889633df",
+ "date": "2026-12-05",
+ "subject": "feat(swc-menu-separator): Gen2 Migration (#6896)",
+ "pr": "6896",
+ "components": [
+  "menu-separator",
+  "menu"
+ ],
+ "files": [
+  "CONTRIBUTOR-DOCS/03_project-planning/03_components/menu-separator/component-accessibility-specification.md",
+  "CONTRIBUTOR-DOCS/03_project-planning/03_components/menu-separator/migration-plan.md",
+  "gen2/.changeset/menu-separator-gen2-migration.md",
+  "gen2/packages/core/components/menu-separator/MenuSeparator.base.ts",
+  "gen2/packages/core/components/menu-separator/index.ts",
+  "gen2/packages/core/components/menu/Menu.base.ts",
+  "gen2/packages/core/components/menu/Menu.types.ts",
+  "gen2/packages/core/package.json",
+  "gen2/packages/swc/components/menu-separator/MenuSeparator.ts",
+  "gen2/packages/swc/components/menu-separator/index.ts",
+  "gen2/packages/swc/components/menu-separator/menu-separator.css",
+  "gen2/packages/swc/components/menu-separator/menu-separator.mdx",
+  "gen2/packages/swc/components/menu-separator/migration-guide.mdx",
+  "gen2/packages/swc/components/menu-separator/stories/menu-separator.stories.ts",
+  "gen2/packages/swc/components/menu-separator/swc-menu-separator.ts",
+  "gen2/packages/swc/components/menu-separator/test/menu-separator.a11y.spec.ts",
+  "gen2/packages/swc/components/menu-separator/test/menu-separator.test.ts",
+  "gen2/packages/swc/components/menu-separator/test/vrt/menu-separator.vrt.ts",
+  "gen2/packages/swc/components/menu/Menu.ts",
+  "gen2/packages/swc/components/menu/menu-item.css",
+  "gen2/packages/swc/components/menu/menu.css",
+  "gen2/packages/swc/components/menu/menu.mdx",
+  "gen2/packages/swc/components/menu/migration-guide.mdx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "---\n'@adobe/spectrum-wc': minor\n'@adobe/spectrum-wc-core': minor\n---\n\nAdd the gen2 `<swc-menu-separator>`, the Spectrum 2 successor to `<sp-menu-divider>`.\n\n- **API**: no attributes, properties, slots, or events. The `size` option and `--mod-*` custom properties are not carried over.\n- **Accessibility**: sets `role=\"separator\"` on the host. It has no accessible name and is not focusable.\n- **Styling**: Spectrum 2 2px line centered in the 12px section-divider container, with forced-colors support. Thickness comes from an internal custom property. The inline inset follows `--swc-menu-item-padding-inline`, set by `swc-menu` per size.\n- **Core**: adds `MenuSeparatorBase`.\n- **Docs and tests**: Storybook docs page, consumer migration guide, unit coverage, and Playwright accessibility tests.\n- **Menu**: `<swc-menu>` accepts `<swc-menu-separator>` as a direct child, so slotting it no longer logs a placement warning.\n",
+ "recipe": 1,
+ "stories": 30,
+ "findings": 0,
+ "ms": 122988
+}

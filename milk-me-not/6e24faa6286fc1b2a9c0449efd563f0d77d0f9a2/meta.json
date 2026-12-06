@@ -1,0 +1,23 @@
+{
+ "repo": "milk-me-not",
+ "sha": "6e24faa6286fc1b2a9c0449efd563f0d77d0f9a2",
+ "parent": "5b1c2aa5ee9c17f4b57b82015ac218af453efc59",
+ "date": "2026-12-06",
+ "subject": "Show an empty tile, not a question mark, while the home board loads (#466)",
+ "pr": "466",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/story/BrandMark.test.tsx",
+  "src/components/story/BrandMark.tsx",
+  "src/pages/Home.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 5,
+ "ms": 21275
+}

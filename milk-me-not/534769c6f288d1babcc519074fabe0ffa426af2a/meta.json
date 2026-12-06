@@ -1,0 +1,25 @@
+{
+ "repo": "milk-me-not",
+ "sha": "534769c6f288d1babcc519074fabe0ffa426af2a",
+ "parent": "5da1d49650db661f19b3e4292369b8bc018839cd",
+ "date": "2026-12-06",
+ "subject": "Product page: say where a carton was spotted \"so far\", with countries (#460)",
+ "pr": "460",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/product/RecentRatings.tsx",
+  "src/components/product/ratingText.ts",
+  "src/components/product/topShops.test.ts",
+  "src/components/product/useProductStory.ts",
+  "src/pages/ProductDetails.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 24674
+}

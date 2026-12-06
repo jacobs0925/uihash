@@ -1,0 +1,23 @@
+{
+ "repo": "milk-me-not",
+ "sha": "a51e064b8a190b3403965fd5e5dfe7db7e2a6cb5",
+ "parent": "e67dad876cfe487dd2e76b6c7313cfb08346e9c0",
+ "date": "2026-12-06",
+ "subject": "Product page: \"and N more\" opens the full list of shops and countries (#462)",
+ "pr": "462",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/product/WhereSpotted.test.tsx",
+  "src/components/product/WhereSpotted.tsx",
+  "src/pages/ProductDetails.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 16701
+}

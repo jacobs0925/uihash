@@ -1,0 +1,30 @@
+{
+ "repo": "milk-me-not",
+ "sha": "5b48a20226ce34535a18fb2a87bd69490b3e091e",
+ "parent": "a51e064b8a190b3403965fd5e5dfe7db7e2a6cb5",
+ "date": "2026-12-06",
+ "subject": "Tidy the settings page and let members delete their account (#463)",
+ "pr": "463",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "e2e/settings.spec.ts",
+  "e2e/support/backend.ts",
+  "src/components/settings/CountrySettings.tsx",
+  "src/components/settings/DeleteAccountSettings.tsx",
+  "src/components/settings/NotificationSettings.tsx",
+  "src/components/settings/ProfileSettings.tsx",
+  "src/components/settings/SecuritySettings.tsx",
+  "src/pages/Account.tsx",
+  "supabase/migrations/20261206120000_delete_own_account.sql",
+  "supabase/tests/delete_own_account.test.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 15389
+}

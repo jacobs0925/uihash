@@ -1,0 +1,12 @@
+{
+ "app": "retail-ui",
+ "group": "retail-ui",
+ "sha": "7d10d214a10388284eab9baee00bbaec07c17521",
+ "date": "2026-12-07",
+ "pr": null,
+ "title": "fix(Button): keep disabled styles while hover sticks on touch devices",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "4 visual-test baselines updated"
+}

@@ -1,0 +1,30 @@
+{
+ "repo": "retail-ui",
+ "sha": "7d10d214a10388284eab9baee00bbaec07c17521",
+ "parent": "d52b56cc114a33eefb6a4536b1fd3de5dc354d9d",
+ "date": "2026-12-07",
+ "subject": "fix(Button): keep disabled styles while hover sticks on touch devices",
+ "components": [
+  "Button"
+ ],
+ "files": [
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/forced hover/chrome2022/forced hover.png",
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/forced hover/chrome2022Dark/forced hover.png",
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/hover/firefox2022/hover.png",
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/hover/firefox2022Dark/hover.png",
+  "packages/react-ui/components/Button/Button.styles.ts",
+  "packages/react-ui/components/Button/__creevey__/Button.creevey.mts",
+  "packages/react-ui/components/Button/__stories__/Button.stories.tsx"
+ ],
+ "snapshotsUpdated": [
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/forced hover/chrome2022/forced hover.png",
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/forced hover/chrome2022Dark/forced hover.png",
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/hover/firefox2022/hover.png",
+  "packages/react-ui/.creevey/images/Button/Disabled Hover/hover/firefox2022Dark/hover.png"
+ ],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 69,
+ "findings": 43,
+ "ms": 312551
+}

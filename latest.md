@@ -1,4 +1,4 @@
-### uihash learn · round 377 · 2026-12-07 12:54 UTC
+### uihash learn · round 378 · 2026-12-07 13:16 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 7 |
 | gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 17 |
 | fuselage | 35 | +0 | 2 | 24 | 1 | 8 | 3 |
-| retail-ui | 44 | +1 | 3 | 12 | 3 | 26 | 3 |
+| retail-ui | 44 | +0 | 3 | 12 | 3 | 26 | 3 |
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 17 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
 | spectrum-web-components | 14 | +0 | 0 | 9 | 0 | 5 | 1 |

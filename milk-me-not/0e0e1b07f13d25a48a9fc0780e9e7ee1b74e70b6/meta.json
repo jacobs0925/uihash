@@ -1,0 +1,24 @@
+{
+ "repo": "milk-me-not",
+ "sha": "0e0e1b07f13d25a48a9fc0780e9e7ee1b74e70b6",
+ "parent": "9a60878aa7339cf8232c13ea7db5fa909f18772e",
+ "date": "2026-12-07",
+ "subject": "fix: keep the auth listener alive so sign out is noticed (#472)",
+ "pr": "472",
+ "components": [
+  "components",
+  "contexts"
+ ],
+ "files": [
+  "e2e/settings.spec.ts",
+  "src/components/common/ProtectedRoute.tsx",
+  "src/contexts/AuthContext.test.tsx",
+  "src/contexts/AuthContext.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 21755
+}

@@ -1,0 +1,37 @@
+{
+ "repo": "milk-me-not",
+ "sha": "e4b21157ae40e05bbe40fcf0b927a06823eb8ccc",
+ "parent": "2350ee344ba67d35369ecda68e621d7cf54f3483",
+ "date": "2026-12-07",
+ "subject": "Tidy eight small things the signed-in walk turned up (#478)",
+ "pr": "478",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/components/feed/FeedHero.test.tsx",
+  "src/components/feed/FeedHero.tsx",
+  "src/components/milk-test/NameSelect.tsx",
+  "src/components/notifications/NotificationList.test.tsx",
+  "src/components/notifications/NotificationList.tsx",
+  "src/components/product/RecentRatings.test.tsx",
+  "src/components/product/RecentRatings.tsx",
+  "src/components/story/QuickRateSheet.tsx",
+  "src/components/story/StoryAppLayout.tsx",
+  "src/components/story/StoryHeader.tsx",
+  "src/hooks/useBrandData.ts",
+  "src/pages/Notifications.tsx",
+  "src/pages/ProductDetails.test.tsx",
+  "src/pages/ProductDetails.tsx",
+  "src/pages/RateDeepLink.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 65772
+}

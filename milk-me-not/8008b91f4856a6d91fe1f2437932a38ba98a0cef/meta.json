@@ -1,0 +1,28 @@
+{
+ "repo": "milk-me-not",
+ "sha": "8008b91f4856a6d91fe1f2437932a38ba98a0cef",
+ "parent": "f175b0feee9c9edf9169061434916523f73680c9",
+ "date": "2026-12-07",
+ "subject": "Give every rated brand its own HTML head and sitemap entry (#468)",
+ "pr": "468",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/seo-and-sitemap.md",
+  "scripts/generate-sitemap.ts",
+  "src/lib/brandSeo.test.ts",
+  "src/lib/brandSeo.ts",
+  "src/lib/sitemap.test.ts",
+  "src/lib/sitemap.ts",
+  "src/lib/staticSeo.ts",
+  "src/pages/BrandDetail.tsx",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 30000
+}

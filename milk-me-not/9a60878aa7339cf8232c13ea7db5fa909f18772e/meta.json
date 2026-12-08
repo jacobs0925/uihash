@@ -1,0 +1,28 @@
+{
+ "repo": "milk-me-not",
+ "sha": "9a60878aa7339cf8232c13ea7db5fa909f18772e",
+ "parent": "69a65f86a6edf082b57117eccb63c260aa13adae",
+ "date": "2026-12-07",
+ "subject": "Enforce the username rule in JavaScript and name a taken username plainly (#471)",
+ "pr": "471",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/auth/AuthForm.test.tsx",
+  "src/components/auth/AuthForm.tsx",
+  "src/components/auth/AuthFormInputs.tsx",
+  "src/components/profile/ProfileEditDialog.test.tsx",
+  "src/components/profile/ProfileEditDialog.tsx",
+  "src/components/settings/ProfileSettings.test.tsx",
+  "src/components/settings/ProfileSettings.tsx",
+  "src/lib/security.test.ts",
+  "src/lib/security.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 22327
+}

@@ -1,0 +1,12 @@
+{
+ "app": "primer-react",
+ "group": "primer-react",
+ "sha": "44b42c806dd06bece4fab10a01a93bcf10079e19",
+ "date": "2026-12-08",
+ "pr": "8996",
+ "title": "Banner: Wrap actions shown below the content (#8996)",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "9 visual-test baselines updated"
+}

@@ -1,9 +1,9 @@
-### uihash learn · round 388 · 2026-12-09 12:55 UTC
+### uihash learn · round 389 · 2026-12-09 18:49 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 494 | +0 | 114 | 225 | 81 | 74 | 525 |
+| livingwitharthritis | 494 | +0 | 114 | 225 | 81 | 74 | 528 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -12,14 +12,14 @@
 | heartlines | 2534 | +0 | 174 | 210 | 36 | 2114 | 2 |
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 204 | +0 | 13 | 73 | 7 | 111 | 0 |
-| eui | 109 | +0 | 3 | 21 | 41 | 44 | 5 |
+| eui | 109 | +0 | 3 | 21 | 41 | 44 | 6 |
 | primer-brand | 119 | +0 | 2 | 61 | 30 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 108 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 8 |
-| gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 19 |
+| gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 20 |
 | fuselage | 35 | +0 | 2 | 24 | 1 | 8 | 3 |
 | retail-ui | 44 | +0 | 3 | 12 | 3 | 26 | 3 |
-| fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 19 |
+| fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 20 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
 | spectrum-web-components | 14 | +0 | 0 | 9 | 0 | 5 | 1 |
 | metabase | 89 | +0 | 1 | 25 | 19 | 44 | 6 |
@@ -27,7 +27,7 @@
 
 Held out of training and judged on: 69 regressions, 342 intended changes, 71 mixed. Trained on 1811 labelled commits, no synthetic PRs.
 
-Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositories): logistic-all 0.708, unseen 0.693 (chosen); logistic-local 0.682, unseen 0.693; trees-all 0.685, unseen 0.693.
+Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositories): logistic-all 0.708, unseen 0.693 (chosen); logistic-local 0.682, unseen 0.693; trees-all 0.683, unseen 0.692.
 
 #### Promotion gate: FAIL
 
@@ -55,7 +55,7 @@ Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositor
 | spectrum-web-components-held-out | 2 | n/a | n/a | n/a | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | pass |
 | vkui-held-out | 4 | n/a | n/a | n/a | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | pass |
 
-Cross-validation on the training data (variant all; whole operators or repositories held out): AUROC 0.663 (logistic), 0.663 (trees).
+Cross-validation on the training data (variant all; whole operators or repositories held out): AUROC 0.663 (logistic), 0.664 (trees).
 
 #### Unseen repositories (logistic-all, trained on the other repositories; goal 0.935 on each)
 

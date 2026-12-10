@@ -1,0 +1,12 @@
+{
+ "app": "retail-ui",
+ "group": "retail-ui",
+ "sha": "5b82303e5d1ad6868f7a84b40431b1d9e5b76dcb",
+ "date": "2026-12-10",
+ "pr": null,
+ "title": "fix(SidePage): correct the close button focus ring",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "1 visual-test baselines updated"
+}

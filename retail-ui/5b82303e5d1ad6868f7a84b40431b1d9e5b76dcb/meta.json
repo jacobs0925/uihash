@@ -1,0 +1,27 @@
+{
+ "repo": "retail-ui",
+ "sha": "5b82303e5d1ad6868f7a84b40431b1d9e5b76dcb",
+ "parent": "f242328c6b076af2d935e699afe0ca71dc8d9dc7",
+ "date": "2026-12-10",
+ "subject": "fix(SidePage): correct the close button focus ring",
+ "components": [
+  "SidePage"
+ ],
+ "files": [
+  "packages/react-ui/.creevey/images/ThemeVersions/6_6/SidePage close button 6.6/close button focus/chrome2022/close button focus.png",
+  "packages/react-ui/.storybook/decorators/Theme/ThemeDecorator.tsx",
+  "packages/react-ui/components/SidePage/SidePage.styles.ts",
+  "packages/react-ui/components/SidePage/SidePageCloseButton.tsx",
+  "packages/react-ui/internal/ThemePlayground/__creevey__/Theme_6_6.creevey.mts",
+  "packages/react-ui/internal/ThemePlayground/__stories__/Theme_6_6.stories.tsx",
+  "packages/react-ui/lib/theming/__tests__/ThemeHelpers-test.tsx"
+ ],
+ "snapshotsUpdated": [
+  "packages/react-ui/.creevey/images/ThemeVersions/6_6/SidePage close button 6.6/close button focus/chrome2022/close button focus.png"
+ ],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 69,
+ "findings": 2,
+ "ms": 190241
+}

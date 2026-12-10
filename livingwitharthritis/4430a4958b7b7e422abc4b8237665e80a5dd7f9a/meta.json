@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4430a4958b7b7e422abc4b8237665e80a5dd7f9a",
+ "parent": "7bdf02d1d6871a2168d49cc245a70c2d8b4cb711",
+ "date": "2026-07-07",
+ "subject": "Added contact & chat tests",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/ContactSection.test.tsx",
+  "src/components/landing/ContactSection.tsx",
+  "supabase/functions/chat/index.ts",
+  "supabase/functions/chat/injection.test.ts",
+  "tests/visual/README.md",
+  "tests/visual/contact-section.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 61515
+}

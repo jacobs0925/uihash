@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7bdf02d1d6871a2168d49cc245a70c2d8b4cb711",
+ "date": "2026-07-07",
+ "pr": null,
+ "title": "Added hairline border cards",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1193 later commits"
+}

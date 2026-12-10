@@ -1,9 +1,9 @@
-### uihash learn · round 393 · 2026-12-10 13:04 UTC
+### uihash learn · round 394 · 2026-12-10 13:25 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 496 | +2 | 114 | 226 | 81 | 75 | 536 |
+| livingwitharthritis | 496 | +0 | 114 | 226 | 81 | 75 | 536 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -18,7 +18,7 @@
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 8 |
 | gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 20 |
 | fuselage | 35 | +0 | 2 | 24 | 1 | 8 | 3 |
-| retail-ui | 49 | +1 | 3 | 15 | 4 | 27 | 3 |
+| retail-ui | 49 | +0 | 3 | 15 | 4 | 27 | 3 |
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 22 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
 | spectrum-web-components | 14 | +0 | 0 | 9 | 0 | 5 | 1 |

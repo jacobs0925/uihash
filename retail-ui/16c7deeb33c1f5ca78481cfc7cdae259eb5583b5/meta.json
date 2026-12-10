@@ -1,0 +1,23 @@
+{
+ "repo": "retail-ui",
+ "sha": "16c7deeb33c1f5ca78481cfc7cdae259eb5583b5",
+ "parent": "2533dab66d2e5e0e64776c4f75869b5cef1c7c30",
+ "date": "2026-11-13",
+ "subject": "fix(TokenInput): restore context menu on empty space",
+ "components": [
+  "TokenInput"
+ ],
+ "files": [
+  "packages/react-ui/components/TokenInput/TextWidthHelper.tsx",
+  "packages/react-ui/components/TokenInput/TokenInput.styles.ts",
+  "packages/react-ui/components/TokenInput/TokenInput.tsx",
+  "packages/react-ui/components/TokenInput/__creevey__/TokenInput.creevey.mts",
+  "packages/react-ui/components/TokenInput/__tests__/TokenInput-test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 3,
+ "ms": 123088
+}

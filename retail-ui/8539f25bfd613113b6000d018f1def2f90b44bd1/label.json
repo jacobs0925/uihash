@@ -1,0 +1,12 @@
+{
+ "app": "retail-ui",
+ "group": "retail-ui",
+ "sha": "8539f25bfd613113b6000d018f1def2f90b44bd1",
+ "date": "2026-11-17",
+ "pr": null,
+ "title": "feat(DateRangePicker): add min and max for start and end",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "4 visual-test baselines updated"
+}

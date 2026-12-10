@@ -1,0 +1,32 @@
+{
+ "repo": "retail-ui",
+ "sha": "fe2720c0d2a00956efbe19344d632127789d74af",
+ "parent": "16c7deeb33c1f5ca78481cfc7cdae259eb5583b5",
+ "date": "2026-12-04",
+ "subject": "fix(Token): align close button to first line",
+ "components": [
+  "Token"
+ ],
+ "files": [
+  "packages/react-ui/.creevey/images/Token/multiline/chrome2022.png",
+  "packages/react-ui/.creevey/images/Token/multiline/firefox2022.png",
+  "packages/react-ui/.creevey/images/TokenInput/maxHeight and placeholder/add tokens/chrome2022/3.png",
+  "packages/react-ui/components/Token/Token.styles.ts",
+  "packages/react-ui/components/Token/__stories__/Token.stories.tsx",
+  "packages/react-ui/internal/themes/DarkTheme6_7.ts",
+  "packages/react-ui/internal/themes/LightTheme6_7.ts",
+  "packages/react-ui/lib/theming/ThemeVersions.ts",
+  "packages/react-ui/lib/theming/themes/DarkTheme.ts",
+  "packages/react-ui/lib/theming/themes/LightTheme.ts"
+ ],
+ "snapshotsUpdated": [
+  "packages/react-ui/.creevey/images/Token/multiline/chrome2022.png",
+  "packages/react-ui/.creevey/images/Token/multiline/firefox2022.png",
+  "packages/react-ui/.creevey/images/TokenInput/maxHeight and placeholder/add tokens/chrome2022/3.png"
+ ],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 4,
+ "ms": 50045
+}

@@ -1,0 +1,22 @@
+{
+ "repo": "retail-ui",
+ "sha": "371b4153ebfc7ebcd5eb8530a58594a431ebe7c8",
+ "parent": "fe2720c0d2a00956efbe19344d632127789d74af",
+ "date": "2026-11-10",
+ "subject": "fix(Tabs): prevent indicator animation after hidden render",
+ "components": [
+  "Tabs"
+ ],
+ "files": [
+  "packages/react-ui/components/Tabs/Indicator.styles.ts",
+  "packages/react-ui/components/Tabs/Indicator.tsx",
+  "packages/react-ui/components/Tabs/__stories__/Tabs.stories.tsx",
+  "packages/react-ui/components/Tabs/__tests__/Tabs-test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 57,
+ "findings": 0,
+ "ms": 77747
+}

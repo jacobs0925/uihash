@@ -1,0 +1,44 @@
+{
+ "repo": "retail-ui",
+ "sha": "8539f25bfd613113b6000d018f1def2f90b44bd1",
+ "parent": "0f51681ff6f2fe44e320a867309fc3e0af72265a",
+ "date": "2026-11-17",
+ "subject": "feat(DateRangePicker): add min and max for start and end",
+ "components": [
+  "DateRangePicker"
+ ],
+ "files": [
+  "packages/react-ui/.creevey/images/DateRangePicker/Optional Range With Today Button/opened/chrome2022/opened.png",
+  "packages/react-ui/.creevey/images/DateRangePicker/Optional Range With Today Button/opened/firefox2022/opened.png",
+  "packages/react-ui/.creevey/images/DateRangePicker/Today Button/opened/chrome2022/opened.png",
+  "packages/react-ui/.creevey/images/DateRangePicker/Today Button/opened/firefox2022/opened.png",
+  "packages/react-ui/components/DatePicker/DatePicker.tsx",
+  "packages/react-ui/components/DateRangePicker/DateRangePicker.styles.ts",
+  "packages/react-ui/components/DateRangePicker/DateRangePicker.tsx",
+  "packages/react-ui/components/DateRangePicker/DateRangePickerContext.tsx",
+  "packages/react-ui/components/DateRangePicker/DateRangePickerInput.tsx",
+  "packages/react-ui/components/DateRangePicker/__docs__/DateRangePicker.docs.stories.tsx",
+  "packages/react-ui/components/DateRangePicker/__docs__/DateRangePicker.mdx",
+  "packages/react-ui/components/DateRangePicker/__docs__/DateRangePickerValidation.docs.stories.tsx",
+  "packages/react-ui/components/DateRangePicker/__stories__/DateRangePicker.stories.tsx",
+  "packages/react-ui/components/DateRangePicker/__tests__/DateRangePicker-test.tsx",
+  "packages/react-ui/components/DateRangePicker/__tests__/getCalendarScrollTarget-test.ts",
+  "packages/react-ui/components/DateRangePicker/__tests__/validateDateRangePicker-test.ts",
+  "packages/react-ui/components/DateRangePicker/helpers/getCalendarScrollTarget.ts",
+  "packages/react-ui/components/DateRangePicker/helpers/getEndMinDate.ts",
+  "packages/react-ui/components/DateRangePicker/helpers/getRelativeDate.ts",
+  "packages/react-ui/components/DateRangePicker/helpers/getStartMaxDate.ts",
+  "packages/react-ui/components/DateRangePicker/helpers/validateDateRangePicker.ts"
+ ],
+ "snapshotsUpdated": [
+  "packages/react-ui/.creevey/images/DateRangePicker/Optional Range With Today Button/opened/chrome2022/opened.png",
+  "packages/react-ui/.creevey/images/DateRangePicker/Optional Range With Today Button/opened/firefox2022/opened.png",
+  "packages/react-ui/.creevey/images/DateRangePicker/Today Button/opened/chrome2022/opened.png",
+  "packages/react-ui/.creevey/images/DateRangePicker/Today Button/opened/firefox2022/opened.png"
+ ],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 48,
+ "findings": 3,
+ "ms": 168027
+}

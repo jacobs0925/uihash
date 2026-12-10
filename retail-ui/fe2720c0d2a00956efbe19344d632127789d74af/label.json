@@ -1,0 +1,12 @@
+{
+ "app": "retail-ui",
+ "group": "retail-ui",
+ "sha": "fe2720c0d2a00956efbe19344d632127789d74af",
+ "date": "2026-12-04",
+ "pr": null,
+ "title": "fix(Token): align close button to first line",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "3 visual-test baselines updated"
+}

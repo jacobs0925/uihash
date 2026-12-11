@@ -1,0 +1,12 @@
+{
+ "app": "porsche",
+ "group": "porsche",
+ "sha": "6a62d21d6a6aa51376664e1699b83699fc11f815",
+ "date": "2026-12-11",
+ "pr": "4928",
+ "title": "Carousel: controls bar below the slides (#4928)",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "29 visual-test baselines updated"
+}

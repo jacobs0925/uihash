@@ -1,0 +1,33 @@
+{
+ "repo": "heartlines",
+ "sha": "cea5823f95cce9ca3d1667e8240250eecf8019af",
+ "parent": "20b6698b4a4e91aa3589c1ca03cfad67cb31d2b5",
+ "date": "2026-12-11",
+ "subject": "Hold chat messages until saved profile answers load; draft honest profile answer for Kai (not deployed, runs pending)",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/kai-make-sure-it-has-your-profile-and-says-so-honestly-2026-12-11.md",
+  "AGENTS.md",
+  "evals/checks.ts",
+  "evals/profile-scenarios.ts",
+  "evals/profile.test.ts",
+  "evals/results/preview-prompt-before-profile-honesty-2026-12-11.kaiPrompt.ts.txt",
+  "evals/results/profile-honesty-2026-12-11-kaiPrompt.ts.txt",
+  "evals/run.ts",
+  "evals/types.ts",
+  "roadmap.md",
+  "src/components/chat/AIChat.tsx",
+  "src/components/chat/ChatMessageHandler.tsx",
+  "src/components/system/AIInsights.tsx",
+  "src/utils/profileReady.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 88870
+}

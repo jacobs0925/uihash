@@ -1,0 +1,43 @@
+{
+ "repo": "heartlines",
+ "sha": "a89ea12c5f2e612dbddb0a015533b077810cc357",
+ "parent": "036c22af37584ace911913aa03679efedc97156e",
+ "date": "2026-12-11",
+ "subject": "Profile check: send Kai only real profile answers, fix status slot, fresh chat on partner switch, add profile-use evaluation and report",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/kai-profile-check-2026-12-11.md",
+  "AGENTS.md",
+  "d.png",
+  "evals/README.md",
+  "evals/checks.ts",
+  "evals/profile-report.ts",
+  "evals/profile-scenarios.ts",
+  "evals/profile-trace.ts",
+  "evals/profile.test.ts",
+  "evals/results/profile-2026-12-11-dispatch.jsonl",
+  "evals/results/profile-2026-12-11-findings.json",
+  "evals/results/profile-2026-12-11-inventory.json",
+  "evals/results/profile-2026-12-11.json",
+  "evals/results/profile-trace-2026-12-11.json",
+  "evals/run.ts",
+  "evals/types.ts",
+  "m.png",
+  "package.json",
+  "roadmap.md",
+  "src/components/new-personal-questionnaire/utils/requirements.ts",
+  "src/components/system/AIInsights.tsx",
+  "src/utils/aiResponseCoordinator.ts",
+  "src/utils/personContext.ts",
+  "src/utils/profileFacts.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 94787
+}

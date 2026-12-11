@@ -1,0 +1,43 @@
+{
+ "repo": "heartlines",
+ "sha": "060abaa2ebf64d1f49db9917ab3f6a3ec14afab6",
+ "parent": "53e1c8a843e9a9be0e928edc383d8db479260f1b",
+ "date": "2026-12-11",
+ "subject": "Kai reads saved profile answers itself on the preview path; record honest-answer test results (not deployed)",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/kai-read-the-saved-profile-answers-itself-every-time-2026-12-11.md",
+  "AGENTS.md",
+  "evals/profile.test.ts",
+  "evals/results/README.md",
+  "evals/results/profile-honesty-2026-12-11-dispatch.jsonl",
+  "evals/results/profile-honesty-2026-12-11-inventory.json",
+  "evals/results/profile-honesty-2026-12-11.json",
+  "evals/results/profile-honesty-single-2026-12-11-dispatch.jsonl",
+  "evals/results/profile-honesty-single-2026-12-11-inventory.json",
+  "evals/results/profile-honesty-single-2026-12-11.json",
+  "evals/run.ts",
+  "roadmap.md",
+  "src/components/chat/AIChat.tsx",
+  "src/components/chat/AICoachEngine.tsx",
+  "src/components/chat/ChatMessageHandler.tsx",
+  "src/components/system/AIInsights.tsx",
+  "src/services/aiService.ts",
+  "src/utils/aiResponseCoordinator.ts",
+  "src/utils/personContext.ts",
+  "src/utils/profileFacts.ts",
+  "supabase/functions/_shared/kaiProfileRead.ts",
+  "supabase/functions/_shared/profileFacts.ts",
+  "supabase/functions/_shared/profileMapper.ts",
+  "supabase/functions/anthropic-chat/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 88109
+}

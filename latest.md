@@ -1,15 +1,15 @@
-### uihash learn · round 399 · 2026-12-11 19:08 UTC
+### uihash learn · round 400 · 2026-12-11 19:28 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 496 | +0 | 114 | 226 | 81 | 75 | 543 |
+| livingwitharthritis | 496 | +0 | 114 | 226 | 81 | 75 | 545 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
 | skilla | 310 | +0 | 12 | 44 | 6 | 248 | 2 |
 | primerate | 1624 | +0 | 48 | 109 | 24 | 1443 | 85 |
-| heartlines | 2537 | +3 | 174 | 210 | 36 | 2117 | 2 |
+| heartlines | 2537 | +0 | 174 | 210 | 36 | 2117 | 2 |
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 204 | +0 | 13 | 73 | 7 | 111 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 8 |
@@ -23,7 +23,7 @@
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
 | spectrum-web-components | 14 | +0 | 0 | 9 | 0 | 5 | 1 |
 | metabase | 89 | +0 | 1 | 25 | 19 | 44 | 6 |
-| porsche | 49 | +1 | 0 | 39 | 1 | 9 | 0 |
+| porsche | 49 | +0 | 0 | 39 | 1 | 9 | 0 |
 
 Held out of training and judged on: 69 regressions, 344 intended changes, 71 mixed. Trained on 1814 labelled commits, no synthetic PRs.
 

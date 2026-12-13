@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "1ffa724292c2c4dedf37605f1c7086c199ad4041",
+ "parent": "1b226d2f2b6570c256c603f7877514dec70dfd19",
+ "date": "2026-12-12",
+ "subject": "Add the ask kai. post look to the studio",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "AGENTS.md",
+  "src/pages/Studio.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 70941
+}

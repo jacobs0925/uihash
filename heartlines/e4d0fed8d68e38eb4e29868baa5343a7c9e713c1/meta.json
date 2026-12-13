@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "e4d0fed8d68e38eb4e29868baa5343a7c9e713c1",
+ "parent": "c751a51745290b5356d69d5ac278d104cf1f46e6",
+ "date": "2026-12-12",
+ "subject": "Replaced post 5's image",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/post-studio-creme-backgrounds-and-the-bedroom-photo-as-post-2026-12-12.md",
+  "src/components/studio/PostCanvas.tsx",
+  "src/lib/socialPosts.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 66544
+}

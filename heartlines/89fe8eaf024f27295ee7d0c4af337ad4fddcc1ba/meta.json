@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "89fe8eaf024f27295ee7d0c4af337ad4fddcc1ba",
+ "parent": "e23ffb476dee5520496ff5ebe3a8b5b76eaf69cd",
+ "date": "2026-12-12",
+ "subject": "Show the whole flip phone on the intro post",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/studio/PostCanvas.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 67203
+}

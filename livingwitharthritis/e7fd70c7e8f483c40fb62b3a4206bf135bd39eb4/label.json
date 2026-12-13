@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e7fd70c7e8f483c40fb62b3a4206bf135bd39eb4",
+ "date": "2026-07-25",
+ "pr": null,
+ "title": "fix: add missing quick-answer (AnswerBox) to ElbowArthritis and NSAID guide",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1110 later commits"
+}

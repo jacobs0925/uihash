@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4365ee45151e3e1a366e45e6250431009423ec3a",
+ "parent": "5a399a504f171c0e52d56857d0c8a1aca8b5111e",
+ "date": "2026-07-28",
+ "subject": "Add 3 draft FAQ entries targeting real keyword gaps (pending clinical review)",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/conditions/Arthritis.tsx",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/HipArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 10,
+ "ms": 117236
+}

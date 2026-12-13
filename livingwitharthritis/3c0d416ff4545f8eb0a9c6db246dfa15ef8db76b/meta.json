@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3c0d416ff4545f8eb0a9c6db246dfa15ef8db76b",
+ "parent": "e7fd70c7e8f483c40fb62b3a4206bf135bd39eb4",
+ "date": "2026-07-25",
+ "subject": "feat: add a Diagnosis section to Gout and RheumatoidArthritis condition pages",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/pages/conditions/Gout.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 77603
+}

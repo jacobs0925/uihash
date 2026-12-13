@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "976a4e56e86bf110004cb33d5d9d640a149dec7a",
+ "date": "2026-08-02",
+ "pr": null,
+ "title": "Fix duplicate BreadcrumbList structured data across 27 pages",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1069 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "21cd4ff2a48e169d1b0538762b3441f6cc597fa4",
+ "date": "2026-07-30",
+ "pr": null,
+ "title": "Merge branch 'main' of https://github.com/Louis-Maxwell/livingwitharthritis",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1081 later commits"
+}

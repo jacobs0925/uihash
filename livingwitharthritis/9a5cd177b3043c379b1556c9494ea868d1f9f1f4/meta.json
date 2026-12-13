@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9a5cd177b3043c379b1556c9494ea868d1f9f1f4",
+ "parent": "132f8b31d80dee0e5cfeff652bb61710905d8b34",
+ "date": "2026-08-11",
+ "subject": "fix: newsletter confirmation flow, admin subscriber list, homepage broken links",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/components/NewsletterSignup.tsx",
+  "src/components/landing/NewsletterSection.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/StartHereBand.tsx",
+  "src/pages/AdminDashboard.tsx",
+  "src/pages/AdminNewsletter.tsx",
+  "src/pages/Index.tsx",
+  "supabase/functions/_shared/tokens.ts",
+  "supabase/functions/_shared/transactional-email-templates/newsletter-admin-notification.tsx",
+  "supabase/functions/_shared/transactional-email-templates/newsletter-confirmation.tsx",
+  "supabase/functions/_shared/transactional-email-templates/registry.ts",
+  "supabase/functions/send-transactional-email/index.ts",
+  "supabase/functions/submit-newsletter/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 77822
+}

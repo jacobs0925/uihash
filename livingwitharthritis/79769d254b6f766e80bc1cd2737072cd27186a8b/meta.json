@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "79769d254b6f766e80bc1cd2737072cd27186a8b",
+ "parent": "cdd5b4589908ff41a7c6d0f8ee00e97fed5cef94",
+ "date": "2026-07-31",
+ "subject": "Give the font-size accessibility control real headroom (max 125% -> 160%)",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/AccessibilityToolbar.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 64945
+}

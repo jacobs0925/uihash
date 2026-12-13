@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a24f72780605f168703b287f0a760e19a369307d",
+ "parent": "9a5cd177b3043c379b1556c9494ea868d1f9f1f4",
+ "date": "2026-08-11",
+ "subject": "Merge origin/main (prerender improvements, hero image, sitemap) into newsletter fix",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/mcp/manifest.json",
+  ".lovable/plan/get-more-pages-indexed-by-google-2026-08-10.md",
+  ".lovable/plan/use-the-uploaded-photo-as-the-landing-page-hero-image-2026-08-10.md",
+  "index.html",
+  "public/openverse/hero-couple-400.webp",
+  "public/openverse/hero-couple-800.webp",
+  "public/openverse/hero-friends-400.webp",
+  "public/openverse/hero-friends-800.webp",
+  "public/sitemap.xml",
+  "scripts/prerender-routes.mjs",
+  "src/components/landing/OAHero.tsx",
+  "supabase/functions/mcp/index.ts",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 71977
+}

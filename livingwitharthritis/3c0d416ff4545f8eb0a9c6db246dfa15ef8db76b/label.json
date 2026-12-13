@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3c0d416ff4545f8eb0a9c6db246dfa15ef8db76b",
+ "date": "2026-07-25",
+ "pr": null,
+ "title": "feat: add a Diagnosis section to Gout and RheumatoidArthritis condition pages",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1109 later commits"
+}

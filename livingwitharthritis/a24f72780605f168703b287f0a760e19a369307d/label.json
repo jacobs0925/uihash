@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a24f72780605f168703b287f0a760e19a369307d",
+ "date": "2026-08-11",
+ "pr": null,
+ "title": "Merge origin/main (prerender improvements, hero image, sitemap) into newsletter fix",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1040 later commits"
+}

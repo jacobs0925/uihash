@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "79769d254b6f766e80bc1cd2737072cd27186a8b",
+ "date": "2026-07-31",
+ "pr": null,
+ "title": "Give the font-size accessibility control real headroom (max 125% -> 160%)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1074 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9a5cd177b3043c379b1556c9494ea868d1f9f1f4",
+ "date": "2026-08-11",
+ "pr": null,
+ "title": "fix: newsletter confirmation flow, admin subscriber list, homepage broken links",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1041 later commits"
+}

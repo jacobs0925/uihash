@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "aded3abad33162750522b22c735a60614e3de9ba",
+ "parent": "e00f47ec3b22cff6013ea385918cff5ecf2970b2",
+ "date": "2026-07-23",
+ "subject": "Add FAQPage/Article structured data to BenefitsPIPGuide.tsx via the existing PageSchema component -- the only one of 22 guide/pillar pages missing it. FAQs (PIP rates, eligibility, appeal success rate, etc.) are derived strictly from facts already published on this exact page, nothing invented.",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 86971
+}

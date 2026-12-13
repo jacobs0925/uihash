@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "430bd2954507e633b8f643a518d6260044bfda88",
+ "date": "2026-08-03",
+ "pr": null,
+ "title": "Add accessible FaqAccordion component, roll out sitewide",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1067 later commits"
+}

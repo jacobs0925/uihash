@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7a6533d788053d06151e0e29703e349a14835ca5",
+ "parent": "18da23171ded97bf987520bad88f4a8cac635df6",
+ "date": "2026-07-25",
+ "subject": "fix: real Open Graph/Twitter gap on 7 pages + a canonical audit false positive",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/check-canonicals.mjs",
+  "scripts/check-social-meta.mjs",
+  "src/pages/AiHub.tsx",
+  "src/pages/CorporatePartnerships.tsx",
+  "src/pages/Glossary.tsx",
+  "src/pages/GlossaryTerm.tsx",
+  "src/pages/OAuthConsent.tsx",
+  "src/pages/PetArticle.tsx",
+  "src/pages/PetsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 1,
+ "ms": 70938
+}

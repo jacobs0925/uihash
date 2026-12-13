@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f8b705dd358996c5b9803bd80bbe6c91446c3ce6",
+ "parent": "948b891af919b7091a2a4e092c5405b65dba5596",
+ "date": "2026-07-25",
+ "subject": "Switched to react-router-dom",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/ArticleCard.tsx",
+  "src/components/Navigation/MainNav.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 51404
+}

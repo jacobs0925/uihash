@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "43fa93c34f17b5fc66b4b5773db3e9d36146b58b",
+ "date": "2026-07-24",
+ "pr": null,
+ "title": "Fixed og:image and dark mode",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1149 later commits"
+}

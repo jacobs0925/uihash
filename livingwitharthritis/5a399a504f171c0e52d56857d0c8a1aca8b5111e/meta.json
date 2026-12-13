@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5a399a504f171c0e52d56857d0c8a1aca8b5111e",
+ "parent": "16aa2bad9434ea3e2470ff11dd7cbab6f798e493",
+ "date": "2026-07-28",
+ "subject": "Fix critical crawlability bug: header mega-menu had zero discoverable links",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/Header.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 191247
+}

@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a79c2ffa188c4711224aa12b6754e90fe3133ee1",
+ "parent": "e2a21bac71e5823368c304cb5acfd7081c091eb1",
+ "date": "2026-08-06",
+ "subject": "Self-hosted fonts, trimmed chunks",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/speed-up-the-site-on-desktop-and-mobile-2026-08-06.md",
+  "index.html",
+  "public/_headers",
+  "public/fonts/Anton-400.woff2",
+  "public/fonts/Montserrat.woff2",
+  "public/fonts/OpenSans.woff2",
+  "public/openverse/hero-couple-400.webp",
+  "public/openverse/hero-couple-800.webp",
+  "src/components/landing/OAHero.tsx",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 28,
+ "ms": 76553
+}

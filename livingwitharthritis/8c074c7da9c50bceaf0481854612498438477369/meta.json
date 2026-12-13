@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8c074c7da9c50bceaf0481854612498438477369",
+ "parent": "6953e73ac16423a8de4d5033b1a0689737fea050",
+ "date": "2026-07-21",
+ "subject": "Fix DonationQuickBar: unify 3 conflicting hardcoded reds into design token, fix fixed-width elements breaking layout at 375px",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/DonationQuickBar.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 6,
+ "ms": 197094
+}

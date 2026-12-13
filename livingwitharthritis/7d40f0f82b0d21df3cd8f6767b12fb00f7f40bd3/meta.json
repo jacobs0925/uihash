@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7d40f0f82b0d21df3cd8f6767b12fb00f7f40bd3",
+ "parent": "79769d254b6f766e80bc1cd2737072cd27186a8b",
+ "date": "2026-07-31",
+ "subject": "Compress the homepage hero photo from 1.2MB JPEG to 68KB WebP (-95%)",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/images/diver-movement.webp",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 103385
+}

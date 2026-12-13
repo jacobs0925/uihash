@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a3fa311f427872774147562572c8e81b2832e057",
+ "parent": "6e18869127d407eb6e54aa3985a2ca51383f3df9",
+ "date": "2026-07-26",
+ "subject": "Remove false visitor-count claim; fix sitewide duplicate meta description bug",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "src/components/SeoDefaults.tsx",
+  "src/config/visitorStats.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 38690
+}

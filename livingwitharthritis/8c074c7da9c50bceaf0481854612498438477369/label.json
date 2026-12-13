@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8c074c7da9c50bceaf0481854612498438477369",
+ "date": "2026-07-21",
+ "pr": null,
+ "title": "Fix DonationQuickBar: unify 3 conflicting hardcoded reds into design token, fix fixed-width elements breaking layout at 375px",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1176 later commits"
+}

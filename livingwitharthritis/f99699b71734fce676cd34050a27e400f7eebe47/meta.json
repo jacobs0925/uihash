@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f99699b71734fce676cd34050a27e400f7eebe47",
+ "parent": "da02bf273707045303a05b52e86c8bf7f4c2360f",
+ "date": "2026-07-21",
+ "subject": "Fix: hreflang cluster was emitted globally on every page, linking to non-existent translated routes on ~800+ pages that were never actually translated. Now gated to only the 2 pages (homepage, Osteoarthritis) that have real ES/FR/DE/PT versions.",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/SeoDefaults.tsx",
+  "src/lib/translations.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 60316
+}

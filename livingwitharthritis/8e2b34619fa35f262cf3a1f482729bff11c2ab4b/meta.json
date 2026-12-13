@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8e2b34619fa35f262cf3a1f482729bff11c2ab4b",
+ "parent": "7a6533d788053d06151e0e29703e349a14835ca5",
+ "date": "2026-07-25",
+ "subject": "fix: trim 3 meta descriptions over Google's ~160-char display limit",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/Connect.tsx",
+  "src/pages/guides/MusculoskeletalHealth.tsx",
+  "src/pages/guides/PreventativeMSKHealth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 65763
+}

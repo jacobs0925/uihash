@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a224456d7f11c11f1ce168efbf605b85dff68ab2",
+ "parent": "97a10e5a02d323e01d08d512f2ca270329bdce50",
+ "date": "2026-07-24",
+ "subject": "Phase 2: expand Preventative MSK Health page (320->518 words), add prevention-vs-management + life-course sections, cross-link to full pillar cluster",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/guides/PreventativeMSKHealth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 58308
+}

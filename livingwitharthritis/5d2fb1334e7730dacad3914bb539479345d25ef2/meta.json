@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5d2fb1334e7730dacad3914bb539479345d25ef2",
+ "parent": "a3fa311f427872774147562572c8e81b2832e057",
+ "date": "2026-07-26",
+ "subject": "Merge branch 'main' of https://github.com/Louis-Maxwell/livingwitharthritis",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  "src/components/PetsHub.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 27618
+}

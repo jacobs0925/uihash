@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "45ee683253d506100e87930a5d642aa7ffd7ac77",
+ "date": "2026-07-26",
+ "pr": null,
+ "title": "fix: production-readiness pass — CSP, env hygiene, crash safety, rate limits",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1100 later commits"
+}

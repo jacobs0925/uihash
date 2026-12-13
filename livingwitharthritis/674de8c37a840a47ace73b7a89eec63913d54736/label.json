@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "674de8c37a840a47ace73b7a89eec63913d54736",
+ "date": "2026-07-24",
+ "pr": null,
+ "title": "Fix 2 real PageSpeed issues, both verified: (1) heading-order skip h2->h4 in Footer (site-wide, every page) now h3; (2) recharts (391KB/113KB gzip) was eagerly modulepreloaded on every page including homepage via inconsistent manualChunks config -- removed, verified via real vite build that it's gone from homepage's preload list",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.14) 0px 36px 72px -20px, rgba(0, 0, 0, 0.08) 0px 16px 40px -12px undone by 09f0f9d9 \"feat: Add ArticleCard component for Pets section\"; transform: matrix(1.05, 0, 0, 1.05, 0, 0) → ∅ undone by 09f0f9d9 \"feat: Add ArticleCard component for Pets section\""
+}

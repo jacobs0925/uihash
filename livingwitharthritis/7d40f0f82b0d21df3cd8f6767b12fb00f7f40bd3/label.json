@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7d40f0f82b0d21df3cd8f6767b12fb00f7f40bd3",
+ "date": "2026-07-31",
+ "pr": null,
+ "title": "Compress the homepage hero photo from 1.2MB JPEG to 68KB WebP (-95%)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1073 later commits"
+}

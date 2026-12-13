@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b534c3a751d12f05c4dd19993deab4adbc0290e0",
+ "parent": "87b486a41fe1fc1ca482cfb7e6462d9c923e31b3",
+ "date": "2026-07-28",
+ "subject": "Phase 1 (performance): lazy-load Footer in GuideLayout, cutting initial JS by 32%",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/layouts/GuideLayout.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 1,
+ "ms": 74744
+}

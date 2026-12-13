@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "236fa008a776011baf88a6d8c11afb205dc9e433",
+ "parent": "cc26aa59cd827335a3f96d6f44fe2557c9d7e4b4",
+ "date": "2026-07-31",
+ "subject": "Fixed 2/4 SEO findings",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/App.tsx",
+  "src/components/BookingDiary.tsx",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/supplements/Collagen.tsx",
+  "src/pages/supplements/SupplementsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 60423
+}

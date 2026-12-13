@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "16aa2bad9434ea3e2470ff11dd7cbab6f798e493",
+ "date": "2026-07-28",
+ "pr": null,
+ "title": "Merge Lovable-side fixes (production bundle crash, other work) with the red/white/black rebrand",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1089 later commits"
+}

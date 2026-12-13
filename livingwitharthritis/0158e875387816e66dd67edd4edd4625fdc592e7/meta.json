@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0158e875387816e66dd67edd4edd4625fdc592e7",
+ "parent": "09f0f9d96117305ebd4344562ec5d1a7bb92dc86",
+ "date": "2026-07-25",
+ "subject": "feat: Add PetTypeTag component with pet type icons",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/PetTypeTag.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 180450
+}

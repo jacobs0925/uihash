@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "12d09278ec5a08e2cd494e26f8d28cf0d6685886",
+ "date": "2026-07-24",
+ "pr": null,
+ "title": "Phase 2: expand MSK pillar page (480->1133 words) with symptoms/causes, diagnosis, exercise/diet, NHS self-referral, and cross-links to all 6 sibling pillar pages",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1144 later commits"
+}

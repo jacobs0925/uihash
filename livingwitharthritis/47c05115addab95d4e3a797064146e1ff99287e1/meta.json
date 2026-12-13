@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "47c05115addab95d4e3a797064146e1ff99287e1",
+ "parent": "5d7b4617bb04465852673a924a892636c2136ca6",
+ "date": "2026-07-31",
+ "subject": "Merge remote-tracking branch 'origin/main' (Lovable edits: new CalcificPeriarthritis condition page + sitemap regen)",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/generate-sitemap.ts",
+  "src/App.tsx",
+  "src/components/InternalLinks.tsx",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/Sitemap.tsx",
+  "src/pages/conditions/CalcificPeriarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 8,
+ "ms": 96751
+}

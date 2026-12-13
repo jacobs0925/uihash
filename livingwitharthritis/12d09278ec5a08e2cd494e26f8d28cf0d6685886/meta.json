@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "12d09278ec5a08e2cd494e26f8d28cf0d6685886",
+ "parent": "1db83d4dcc56c673746a6a1b029c5dff5221ff02",
+ "date": "2026-07-24",
+ "subject": "Phase 2: expand MSK pillar page (480->1133 words) with symptoms/causes, diagnosis, exercise/diet, NHS self-referral, and cross-links to all 6 sibling pillar pages",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/guides/MusculoskeletalHealth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 59393
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3dda3b48c81f8f886cd2847d0569795f7992e25b",
+ "date": "2026-07-26",
+ "pr": null,
+ "title": "fix: hooks-order crash risk on 3 programmatic-page families + lint cleanup",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1106 later commits"
+}

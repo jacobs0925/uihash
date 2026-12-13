@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6656d7cef0e4aed370f5d0038d56cbe6aa56fa8b",
+ "parent": "f99699b71734fce676cd34050a27e400f7eebe47",
+ "date": "2026-07-21",
+ "subject": "Fix internal linking: site-wide InternalLinks widget only listed 3 of 15 condition pages as link targets. Added the other 12 (gout, lupus, fibromyalgia, AS, JIA, PMR, reactive arthritis, and joint-specific pages) so cross-linking actually covers the full condition set.",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/InternalLinks.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 61415
+}

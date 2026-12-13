@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4fe153e222abb95986cc81f8dffd02b3c928d38a",
+ "parent": "3c0d416ff4545f8eb0a9c6db246dfa15ef8db76b",
+ "date": "2026-07-26",
+ "subject": "fix: consolidate knee-exercise keyword cannibalization onto one page",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/components/SiteSearch.tsx",
+  "src/components/landing/TestimonialsSection.tsx",
+  "src/data/blog-slugs.generated.json",
+  "src/data/blogRedirects.ts",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/Sitemap.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 3,
+ "ms": 106993
+}

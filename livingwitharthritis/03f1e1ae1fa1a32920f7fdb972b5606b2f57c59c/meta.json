@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "03f1e1ae1fa1a32920f7fdb972b5606b2f57c59c",
+ "parent": "d13cc22d51c4f8d9ce4dac1a2cdfcb525a3ab844",
+ "date": "2026-07-25",
+ "subject": "feat: Update MainNav with Pets toggle (human/pets)",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/Navigation/MainNav.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 177730
+}

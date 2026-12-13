@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8e2b34619fa35f262cf3a1f482729bff11c2ab4b",
+ "date": "2026-07-25",
+ "pr": null,
+ "title": "fix: trim 3 meta descriptions over Google's ~160-char display limit",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1112 later commits"
+}

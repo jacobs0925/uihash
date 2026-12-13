@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e84cc03363f74cb4038217dabbfdda09145c2e81",
+ "parent": "430bd2954507e633b8f643a518d6260044bfda88",
+ "date": "2026-08-03",
+ "subject": "Merge remote Collagen Alternatives page work",
+ "components": [
+  "App.tsx",
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/collagen-alternatives-new-supplements-guide-2026-08-02.md",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "src/App.tsx",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/supplements/Collagen.tsx",
+  "src/pages/supplements/CollagenAlternatives.tsx",
+  "src/pages/supplements/SupplementsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 5,
+ "ms": 73159
+}

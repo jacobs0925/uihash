@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3f52420db5bec131056a5cac0e806e2323529c16",
+ "parent": "5d2fb1334e7730dacad3914bb539479345d25ef2",
+ "date": "2026-07-28",
+ "subject": "Rebrand entire site to confirmed red/white/black palette",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "src/components/ArticleCard.tsx",
+  "src/components/Navigation/MainNav.tsx",
+  "src/components/PetTypeTag.tsx",
+  "src/components/PetsHub.tsx",
+  "src/components/SeoHead.tsx",
+  "src/components/landing/ContactSection.contrast.test.ts",
+  "src/components/landing/GeometricCubeSection.tsx",
+  "src/components/landing/ParticleNetworkSection.tsx",
+  "src/components/tools/ExercisePlanGenerator.tsx",
+  "src/index.css",
+  "src/pages/AdminBacklinks.tsx",
+  "src/pages/CorporatePartnerships.tsx",
+  "src/pages/PetArticle.tsx",
+  "src/pages/PetsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 31883
+}

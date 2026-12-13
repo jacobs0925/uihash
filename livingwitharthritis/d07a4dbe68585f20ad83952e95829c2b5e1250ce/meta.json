@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d07a4dbe68585f20ad83952e95829c2b5e1250ce",
+ "parent": "643a556cd5d0a624e3c153fb8b201c66a2564f14",
+ "date": "2026-07-30",
+ "subject": "Fix ESLint errors: unused expressions, empty catch, prefer-const",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/AccessibilityToolbar.tsx",
+  "src/components/landing/GeometricCubeSection.tsx",
+  "src/components/landing/NewsletterHeroBanner.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 59677
+}

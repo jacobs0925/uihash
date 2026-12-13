@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3dda3b48c81f8f886cd2847d0569795f7992e25b",
+ "parent": "cac16041319a5ee80478a67aa1475a4c255ab7a1",
+ "date": "2026-07-26",
+ "subject": "fix: hooks-order crash risk on 3 programmatic-page families + lint cleanup",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/CityServicePage.tsx",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/ExerciseConditionPage.tsx",
+  "src/pages/__tests__/BlogPost.test.tsx",
+  "src/stores/cartStore.ts",
+  "supabase/functions/_shared/ai-safety.ts",
+  "tailwind.config.ts",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 66549
+}

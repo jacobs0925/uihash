@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "87b486a41fe1fc1ca482cfb7e6462d9c923e31b3",
+ "date": "2026-07-28",
+ "pr": null,
+ "title": "Remove false \"UK's Leading Arthritis Charity\" and \"reach 2M+ patients\" claims",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1085 later commits"
+}

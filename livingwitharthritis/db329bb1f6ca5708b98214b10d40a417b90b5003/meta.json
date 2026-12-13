@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "db329bb1f6ca5708b98214b10d40a417b90b5003",
+ "parent": "45ee683253d506100e87930a5d642aa7ffd7ac77",
+ "date": "2026-07-26",
+ "subject": "fix: make body text actually readable — repairs two silently-broken accessibility features",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/components/landing/ContactSection.contrast.test.ts",
+  "src/index.css",
+  "tailwind.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 27508
+}

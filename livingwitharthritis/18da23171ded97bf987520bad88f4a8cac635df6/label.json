@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "18da23171ded97bf987520bad88f4a8cac635df6",
+ "date": "2026-07-25",
+ "pr": null,
+ "title": "chore: remove two orphaned, superseded .NEW.tsx components",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1114 later commits"
+}

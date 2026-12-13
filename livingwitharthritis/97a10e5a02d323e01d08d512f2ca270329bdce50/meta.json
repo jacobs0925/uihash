@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "97a10e5a02d323e01d08d512f2ca270329bdce50",
+ "parent": "6dda36f0b65aa846301080327e08458301229afc",
+ "date": "2026-07-24",
+ "subject": "Phase 2: expand Bone Density page (294->547 words), add symptoms/risk factors, falls/frailty cross-links, 4 new FAQs",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/guides/BoneDensityOsteoporosis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 54791
+}

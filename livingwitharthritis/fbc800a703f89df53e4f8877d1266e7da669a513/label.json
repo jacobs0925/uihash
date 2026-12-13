@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fbc800a703f89df53e4f8877d1266e7da669a513",
+ "date": "2026-07-30",
+ "pr": null,
+ "title": "Fix missing thumbnails on blog listing/condition cards for articles with no image_url",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1080 later commits"
+}

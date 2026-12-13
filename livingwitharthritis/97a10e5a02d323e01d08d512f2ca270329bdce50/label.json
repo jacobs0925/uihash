@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "97a10e5a02d323e01d08d512f2ca270329bdce50",
+ "date": "2026-07-24",
+ "pr": null,
+ "title": "Phase 2: expand Bone Density page (294->547 words), add symptoms/risk factors, falls/frailty cross-links, 4 new FAQs",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1140 later commits"
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fbc800a703f89df53e4f8877d1266e7da669a513",
+ "parent": "21cd4ff2a48e169d1b0538762b3441f6cc597fa4",
+ "date": "2026-07-30",
+ "subject": "Fix missing thumbnails on blog listing/condition cards for articles with no image_url",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/ConditionBlogStrip.tsx",
+  "src/pages/BlogIndex.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 71893
+}

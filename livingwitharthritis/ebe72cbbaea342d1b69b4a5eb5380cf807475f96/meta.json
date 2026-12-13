@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "ebe72cbbaea342d1b69b4a5eb5380cf807475f96",
+ "parent": "bf1d223ac62baf19ca1c0e0a26d4c132b441a62b",
+ "date": "2026-07-21",
+ "subject": "Applied AEO/SEO to 4 templates",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  "src/pages/CityArthritisPage.tsx",
+  "src/pages/CityConditionPage.tsx",
+  "src/pages/ComparisonPage.tsx",
+  "src/pages/GlossaryTerm.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 6,
+ "ms": 72375
+}

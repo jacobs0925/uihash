@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "bcfca4485a9ff9a8b7e66fedf92780f09bc2ef0f",
+ "date": "2026-07-26",
+ "pr": null,
+ "title": "feat: make the homepage's joint picker actually interactive",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1103 later commits"
+}

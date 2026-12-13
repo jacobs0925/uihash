@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d13cc22d51c4f8d9ce4dac1a2cdfcb525a3ab844",
+ "date": "2026-07-25",
+ "pr": null,
+ "title": "feat: Add PetsHub main page with filtering",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1128 later commits"
+}

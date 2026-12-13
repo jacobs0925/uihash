@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "43fa93c34f17b5fc66b4b5773db3e9d36146b58b",
+ "parent": "195ad78b860acb8d45611955c02cc7c08e0e6ed1",
+ "date": "2026-07-24",
+ "subject": "Fixed og:image and dark mode",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "src/components/landing/StartHereBand.tsx",
+  "src/config/visitorStats.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 8,
+ "ms": 80423
+}

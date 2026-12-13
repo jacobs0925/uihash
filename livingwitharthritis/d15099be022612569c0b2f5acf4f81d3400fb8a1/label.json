@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d15099be022612569c0b2f5acf4f81d3400fb8a1",
+ "date": "2026-07-25",
+ "pr": null,
+ "title": "fix: render visible FAQ content matching existing schema on 4 condition pages",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1111 later commits"
+}

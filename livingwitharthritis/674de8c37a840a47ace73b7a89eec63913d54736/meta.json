@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "674de8c37a840a47ace73b7a89eec63913d54736",
+ "parent": "bc2d8d0ca86ee08cc4a61810cfd078d0ec6f8091",
+ "date": "2026-07-24",
+ "subject": "Fix 2 real PageSpeed issues, both verified: (1) heading-order skip h2->h4 in Footer (site-wide, every page) now h3; (2) recharts (391KB/113KB gzip) was eagerly modulepreloaded on every page including homepage via inconsistent manualChunks config -- removed, verified via real vite build that it's gone from homepage's preload list",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/Footer.tsx",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 8,
+ "ms": 66189
+}

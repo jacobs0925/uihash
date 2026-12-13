@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "707ed10b1dd77bdfd6fa0896ccf00589287fd160",
+ "parent": "84bc5200c5a3255774ecbcb638173181de7ce823",
+ "date": "2026-07-25",
+ "subject": "fix: heading-structure fixes and a Windows path-separator audit bug",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "audit-headings-report.json",
+  "scripts/audit-headings.ts",
+  "src/pages/BlogCategory.tsx",
+  "src/pages/BlogIndex.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 60861
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "cdd5b4589908ff41a7c6d0f8ee00e97fed5cef94",
+ "date": "2026-07-31",
+ "pr": null,
+ "title": "Refine logo mark: smooth curved limbs instead of straight-line stick figure",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1075 later commits"
+}

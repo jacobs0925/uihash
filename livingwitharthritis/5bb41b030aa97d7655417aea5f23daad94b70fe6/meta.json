@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5bb41b030aa97d7655417aea5f23daad94b70fe6",
+ "parent": "fe7908c91a2ae0eb73de76d401b8d1d27e7836a6",
+ "date": "2026-07-26",
+ "subject": "feat: wire dead MedicalPageSchema component, fix AI-crawler policy mismatch, guard against AEO drift",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "audit-sitemap-report.json",
+  "package.json",
+  "public/.well-known/ai.txt",
+  "public/robots.txt",
+  "scripts/check-aeo-sync.mjs",
+  "scripts/seo-audit.ts",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/data/page-aeo.ts",
+  "src/lib/jsonLd.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 66462
+}

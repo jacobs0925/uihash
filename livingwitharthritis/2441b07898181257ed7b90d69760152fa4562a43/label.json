@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2441b07898181257ed7b90d69760152fa4562a43",
+ "date": "2026-07-24",
+ "pr": null,
+ "title": "Fix blog article layout: widen content container (720px->860px) to remove excess side gap; render 3 topic-matched openverse images per article (hero + 2 inline)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1147 later commits"
+}

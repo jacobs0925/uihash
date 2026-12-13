@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "430bd2954507e633b8f643a518d6260044bfda88",
+ "parent": "00c9f3fdac7c73650193c764526ac9a563bdc95e",
+ "date": "2026-08-03",
+ "subject": "Add accessible FaqAccordion component, roll out sitewide",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".gitignore",
+  "src/components/StubPage.tsx",
+  "src/components/ai/AiDisclosureBanner.tsx",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/components/faq/FaqAccordion.tsx",
+  "src/components/faq/RelatedGuides.tsx",
+  "src/pages/ArthritisMentalHealth.tsx",
+  "src/pages/CityServicePage.tsx",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/ExerciseConditionPage.tsx",
+  "src/pages/PetArticle.tsx",
+  "src/pages/WaitingListHelp.tsx",
+  "src/pages/diet/MediterraneanDietForArthritis.tsx",
+  "src/pages/exercises/SeatedTaiChiForArthritis.tsx",
+  "src/pages/exercises/TaiChiForArthritis.tsx",
+  "src/pages/exercises/TaiChiForBeginners.tsx",
+  "src/pages/guides/HipExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx",
+  "src/pages/guides/ShoulderPainRelief.tsx",
+  "src/pages/supplements/Collagen.tsx",
+  "src/pages/supplements/Glucosamine.tsx",
+  "src/pages/supplements/Msm.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 40,
+ "ms": 464475
+}

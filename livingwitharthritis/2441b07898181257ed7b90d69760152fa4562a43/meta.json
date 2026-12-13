@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2441b07898181257ed7b90d69760152fa4562a43",
+ "parent": "e650d74927b088b423605fee9f48f4834e3a8470",
+ "date": "2026-07-24",
+ "subject": "Fix blog article layout: widen content container (720px->860px) to remove excess side gap; render 3 topic-matched openverse images per article (hero + 2 inline)",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 183959
+}

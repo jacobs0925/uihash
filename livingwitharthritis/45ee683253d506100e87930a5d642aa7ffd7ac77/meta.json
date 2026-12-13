@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "45ee683253d506100e87930a5d642aa7ffd7ac77",
+ "parent": "8816040500944ef0138a62c80a50d20af95be952",
+ "date": "2026-07-26",
+ "subject": "fix: production-readiness pass — CSP, env hygiene, crash safety, rate limits",
+ "components": [
+  "main.tsx"
+ ],
+ "files": [
+  ".env",
+  ".env.example",
+  ".gitignore",
+  "index.html",
+  "src/main.tsx",
+  "supabase/functions/notify-patient-status/index.ts",
+  "supabase/functions/send-patient-email/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 10,
+ "ms": 63905
+}

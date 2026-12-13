@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3a0198bb4d1b28c097bd0e622b01201a11b55700",
+ "parent": "5b5898d8a92569d0acaadf0acf807a1081dbb680",
+ "date": "2026-07-30",
+ "subject": "Remove fabricated named-person credentials (reviewers, trustees, expert contributors)",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/ai.txt",
+  "public/articles/001-physiotherapy-arthritis.pdf",
+  "public/articles/002-arthritis-pain-management.pdf",
+  "public/articles/003-anti-inflammatory-diet.pdf",
+  "public/articles/004-oa-vs-ra-comparison.pdf",
+  "public/articles/005-arthritis-flare-management.pdf",
+  "public/articles/007-knee-exercises-arthritis.pdf",
+  "public/articles/009-joint-replacement-surgery.pdf",
+  "public/articles/011-arthritis-medication-guide.pdf",
+  "public/articles/013-arthritis-treatment-hub.pdf",
+  "public/llms.txt",
+  "src/components/seo/RootOrganizationSchema.tsx",
+  "src/data/medical-authors.json",
+  "src/pages/BlogPost.tsx",
+  "src/pages/ExpertArticles.tsx",
+  "src/pages/Governance.tsx",
+  "src/pages/TrustCredibility.tsx",
+  "src/pages/__tests__/BlogPost.test.tsx",
+  "supabase/migrations/20260730143302_remove_placeholder_reviewer_author_names.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 10,
+ "ms": 95981
+}

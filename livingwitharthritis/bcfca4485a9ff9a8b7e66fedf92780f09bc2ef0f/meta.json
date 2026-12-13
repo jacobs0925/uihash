@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "bcfca4485a9ff9a8b7e66fedf92780f09bc2ef0f",
+ "parent": "5bb41b030aa97d7655417aea5f23daad94b70fe6",
+ "date": "2026-07-26",
+ "subject": "feat: make the homepage's joint picker actually interactive",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/JointExerciseSection.tsx",
+  "src/components/JointSelector.tsx",
+  "src/components/landing/JointPicker.tsx",
+  "src/components/landing/StartHereBand.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 12,
+ "ms": 181206
+}

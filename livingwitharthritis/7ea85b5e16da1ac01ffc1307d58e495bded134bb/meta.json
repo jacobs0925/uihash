@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7ea85b5e16da1ac01ffc1307d58e495bded134bb",
+ "parent": "07b62bfdd0170d85d767ad1f87204c30794cd71f",
+ "date": "2026-08-04",
+ "subject": "Fixed duration warnings",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/silence-the-ambiguous-tailwind-duration-warnings-2026-08-04.md",
+  "src/components/HeroSection.tsx",
+  "src/components/landing/FacesStrip.tsx",
+  "src/components/landing/FeaturedStoryBand.tsx",
+  "src/components/landing/ImpactProgressBand.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 65431
+}

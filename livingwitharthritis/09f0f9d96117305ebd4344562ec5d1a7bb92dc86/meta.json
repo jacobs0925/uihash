@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "09f0f9d96117305ebd4344562ec5d1a7bb92dc86",
+ "parent": "bb0cf52aca0c23f77e4af0a0a33b250dd4ed557f",
+ "date": "2026-07-25",
+ "subject": "feat: Add ArticleCard component for Pets section",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/ArticleCard.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 7,
+ "ms": 186858
+}

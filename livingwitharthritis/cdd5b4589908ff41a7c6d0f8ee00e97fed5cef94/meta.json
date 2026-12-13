@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "cdd5b4589908ff41a7c6d0f8ee00e97fed5cef94",
+ "parent": "47c05115addab95d4e3a797064146e1ff99287e1",
+ "date": "2026-07-31",
+ "subject": "Refine logo mark: smooth curved limbs instead of straight-line stick figure",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/SiteLogo.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 69340
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "6656d7cef0e4aed370f5d0038d56cbe6aa56fa8b",
+ "date": "2026-07-21",
+ "pr": null,
+ "title": "Fix internal linking: site-wide InternalLinks widget only listed 3 of 15 condition pages as link targets. Added the other 12 (gout, lupus, fibromyalgia, AS, JIA, PMR, reactive arthritis, and joint-specific pages) so cross-linking actually covers the full condition set.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1173 later commits"
+}

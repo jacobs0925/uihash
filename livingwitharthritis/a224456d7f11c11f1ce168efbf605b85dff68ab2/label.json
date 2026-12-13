@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a224456d7f11c11f1ce168efbf605b85dff68ab2",
+ "date": "2026-07-24",
+ "pr": null,
+ "title": "Phase 2: expand Preventative MSK Health page (320->518 words), add prevention-vs-management + life-course sections, cross-link to full pillar cluster",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1139 later commits"
+}

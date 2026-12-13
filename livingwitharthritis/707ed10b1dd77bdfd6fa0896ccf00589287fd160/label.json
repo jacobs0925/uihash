@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "707ed10b1dd77bdfd6fa0896ccf00589287fd160",
+ "date": "2026-07-25",
+ "pr": null,
+ "title": "fix: heading-structure fixes and a Windows path-separator audit bug",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1116 later commits"
+}

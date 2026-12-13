@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e7cdff6cf593db211022cea0298491246840775a",
+ "parent": "672b42b438d7ef73908d6635cde6748e8a9783b1",
+ "date": "2026-08-11",
+ "subject": "content: remove fabricated testimonials component",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/TestimonialsSection.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 174719
+}

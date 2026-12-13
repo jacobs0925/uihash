@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f46b883f2d5bcbfc27627bc45306ccd6acfbdd70",
+ "parent": "00089b909d323ef1c8a959fe275fbc2e071ab223",
+ "date": "2026-08-05",
+ "subject": "Added layout CSS guard in CI",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".github/workflows/ci.yml",
+  ".github/workflows/tests.yml",
+  ".lovable/plan.md",
+  ".lovable/plan/automated-alerts-for-risky-css-utility-changes-2026-08-05.md",
+  ".preflight-reports/.tw-input.css",
+  ".preflight-reports/.tw-output.css",
+  "lefthook.yml",
+  "package.json",
+  "scripts/check-css-utilities.mjs",
+  "scripts/prepublish-smoke.mjs",
+  "src/components/Header.tsx",
+  "tests/visual/layout-snapshots.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 183335
+}

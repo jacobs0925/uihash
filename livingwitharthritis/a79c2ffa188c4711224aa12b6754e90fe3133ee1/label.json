@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a79c2ffa188c4711224aa12b6754e90fe3133ee1",
+ "date": "2026-08-06",
+ "pr": null,
+ "title": "Self-hosted fonts, trimmed chunks",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1054 later commits"
+}

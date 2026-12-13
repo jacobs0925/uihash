@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "18da23171ded97bf987520bad88f4a8cac635df6",
+ "parent": "54da1dce499f410f933f6d3aca2ac32717d1d778",
+ "date": "2026-07-25",
+ "subject": "chore: remove two orphaned, superseded .NEW.tsx components",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/FAQSection.NEW.tsx",
+  "src/components/SEOHead.NEW.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 56037
+}

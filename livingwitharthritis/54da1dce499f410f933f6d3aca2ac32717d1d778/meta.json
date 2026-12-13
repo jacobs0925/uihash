@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "54da1dce499f410f933f6d3aca2ac32717d1d778",
+ "parent": "707ed10b1dd77bdfd6fa0896ccf00589287fd160",
+ "date": "2026-07-25",
+ "subject": "fix: image CLS/accessibility issues and audit script test-file false positive",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "audit-images-report.json",
+  "scripts/audit-images.ts",
+  "src/pages/AuthorProfile.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 6,
+ "ms": 67415
+}

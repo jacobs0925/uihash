@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "bc2d8d0ca86ee08cc4a61810cfd078d0ec6f8091",
+ "date": "2026-07-24",
+ "pr": null,
+ "title": "Fix PageSpeed Insights findings: replace 2.3MB unoptimized LCP hero image with local 154KB WebP (fixes 27.8s mobile LCP), re-add preload hint, remove opacity reductions on hero band text (WCAG contrast — verified 3.14-3.94:1 -> up to 4.25:1 ceiling on current brand red)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1137 later commits"
+}

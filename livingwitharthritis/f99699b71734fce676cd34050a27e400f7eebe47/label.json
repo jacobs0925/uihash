@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f99699b71734fce676cd34050a27e400f7eebe47",
+ "date": "2026-07-21",
+ "pr": null,
+ "title": "Fix: hreflang cluster was emitted globally on every page, linking to non-existent translated routes on ~800+ pages that were never actually translated. Now gated to only the 2 pages (homepage, Osteoarthritis) that have real ES/FR/DE/PT versions.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1174 later commits"
+}

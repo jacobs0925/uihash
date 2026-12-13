@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7f8ff1b29aa8d0585a8a652c7c78c545add8f32b",
+ "date": "2026-07-14",
+ "pr": null,
+ "title": "Removed sign-in UI",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 1202 later commits"
+}

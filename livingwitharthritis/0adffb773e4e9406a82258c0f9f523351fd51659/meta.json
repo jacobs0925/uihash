@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0adffb773e4e9406a82258c0f9f523351fd51659",
+ "parent": "892688e7cef522311e1350905b2ee90f8228568f",
+ "date": "2026-07-13",
+ "subject": "Added lazy loading and indexes",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  "public/_headers",
+  "src/components/CartDrawer.tsx",
+  "src/pages/DailyTipDetail.tsx",
+  "src/pages/ProductDetail.tsx",
+  "supabase/migrations/20260713192241_e9951112-b45f-40ee-a563-c4a8740606c4.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 82947
+}

@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7f8ff1b29aa8d0585a8a652c7c78c545add8f32b",
+ "parent": "e4773996be198d108a65d8d5680130ce518a1ec7",
+ "date": "2026-07-14",
+ "subject": "Removed sign-in UI",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/Header.tsx",
+  "src/components/PeerSupportForum.tsx",
+  "src/pages/Buddy.tsx",
+  "src/pages/BuddyMatch.tsx",
+  "src/pages/SelfAssessment.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 22,
+ "ms": 296598
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "8a0374aa79969b088792377ceeb5385aeaf8c1ed",
+ "parent": "d67a5a6157a82a63b3c85dbecd883c9f02fac1aa",
+ "date": "2026-12-14",
+ "subject": "Move relationship structure into the optional profile section",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/move-the-relationship-question-into-the-optional-section-2026-12-14.md",
+  "roadmap.md",
+  "src/components/new-personal-questionnaire/components/sections/YourRelationship.test.tsx",
+  "src/components/new-personal-questionnaire/components/sections/YourRelationship.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 85556
+}

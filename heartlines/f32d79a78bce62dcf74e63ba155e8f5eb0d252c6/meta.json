@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "f32d79a78bce62dcf74e63ba155e8f5eb0d252c6",
+ "parent": "03671f6552bd4a4eb6a5af2b478f69f4d99c9166",
+ "date": "2026-12-14",
+ "subject": "Update Kai’s portrait throughout heartlines",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/replace-kai-s-avatar-throughout-heartlines-2026-12-14.md",
+  "AGENTS.md",
+  "index.html",
+  "roadmap.md",
+  "src/assets/brand/kai-warm-portrait.png.asset.json",
+  "src/branding.ts",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/showcase/KaiScreenRecording.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 100585
+}

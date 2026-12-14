@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "a1c21f160e8343ee0ac93d58f627adabba371a4f",
+ "parent": "8a0374aa79969b088792377ceeb5385aeaf8c1ed",
+ "date": "2026-12-14",
+ "subject": "Refine the chat initial with brand color and delicate framing",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "AGENTS.md",
+  "roadmap.md",
+  "src/components/chat/AIChatMessage.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 82908
+}

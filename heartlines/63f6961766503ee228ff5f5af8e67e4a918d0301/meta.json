@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "63f6961766503ee228ff5f5af8e67e4a918d0301",
+ "parent": "41d253448448a90f1af955e871056be1fc913f78",
+ "date": "2026-12-14",
+ "subject": "Replace homepage step numbers with warm Set 1 icons",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/LandingPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 92506
+}

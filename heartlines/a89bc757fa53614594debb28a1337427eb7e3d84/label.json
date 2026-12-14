@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "a89bc757fa53614594debb28a1337427eb7e3d84",
+ "date": "2026-12-14",
+ "pr": null,
+ "title": "Reimagine the mission page as an editorial manifesto",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

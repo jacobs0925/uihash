@@ -1,0 +1,25 @@
+{
+ "repo": "heartlines",
+ "sha": "41d253448448a90f1af955e871056be1fc913f78",
+ "parent": "f32d79a78bce62dcf74e63ba155e8f5eb0d252c6",
+ "date": "2026-12-14",
+ "subject": "Match Kai’s pink portrait and burgundy homepage background",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "index.html",
+  "roadmap.md",
+  "src/assets/brand/kai-pink-portrait.png.asset.json",
+  "src/branding.ts",
+  "src/components/landing/LandingPage.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 92930
+}

@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "7f0f1ea3f763a617e18db2ccba2ea05d6d28da88",
+ "parent": "f0efc9b44ea333e0d25f3b2427b7d41b27479170",
+ "date": "2026-12-14",
+ "subject": "Fit homepage photos in the first screen with wider desktop rooms",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "AGENTS.md",
+  "roadmap.md",
+  "src/assets/hero-carousel/bedroom-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/partners-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/pride-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/privacy-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/women-landscape.jpg.asset.json",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/config/criticalResources.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 90080
+}

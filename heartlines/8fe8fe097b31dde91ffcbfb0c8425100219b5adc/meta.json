@@ -1,0 +1,24 @@
+{
+ "repo": "heartlines",
+ "sha": "8fe8fe097b31dde91ffcbfb0c8425100219b5adc",
+ "parent": "f55354daa2c6d29d68b64b68c0e17311dfc011e7",
+ "date": "2026-12-14",
+ "subject": "Bring 2085 couple closer and place years on homepage photos",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan/closer-2085-framing-and-lettering-on-the-photos-2026-12-14.md",
+  "AGENTS.md",
+  "roadmap.md",
+  "src/assets/hero-carousel/2085-portrait.jpg.asset.json",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/config/criticalResources.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 88819
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "f0efc9b44ea333e0d25f3b2427b7d41b27479170",
+ "parent": "852e4d7f3f8930489bd76af3212147844f735c11",
+ "date": "2026-12-14",
+ "subject": "Move mobile heartlines stamp to photo top right",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "AGENTS.md",
+  "roadmap.md",
+  "src/components/landing/LandingPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 84839
+}

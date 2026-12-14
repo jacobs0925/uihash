@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "bf4b74c86e60347f9eea502260fc3f09c4c618af",
+ "parent": "7b2b759017305077a67d4b01214bb16fe52c2d72",
+ "date": "2026-12-14",
+ "subject": "Show full-body homepage couples with varied natural poses",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan/wider-homepage-photos-with-natural-couple-poses-2026-12-14.md",
+  "AGENTS.md",
+  "roadmap.md",
+  "src/assets/hero-carousel/bedroom-wide.jpg.asset.json",
+  "src/assets/hero-carousel/partners-wide.jpg.asset.json",
+  "src/assets/hero-carousel/privacy-wide.jpg.asset.json",
+  "src/assets/hero-carousel/women-wide.jpg.asset.json",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/config/criticalResources.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 91678
+}

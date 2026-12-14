@@ -1,0 +1,24 @@
+{
+ "repo": "heartlines",
+ "sha": "9a0274b57f201e6c00534defb64ebe938b2c2eeb",
+ "parent": "5ad14b6ed3bddd1bd9cd377e086e15a3ce4f8712",
+ "date": "2026-12-13",
+ "subject": "Keep phone homepage wordmark above photos and off faces",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/keep-the-heartlines-wordmark-off-faces-on-phones-2026-12-13.md",
+  "AGENTS.md",
+  "roadmap.md",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/components/landing/LandingPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 89771
+}

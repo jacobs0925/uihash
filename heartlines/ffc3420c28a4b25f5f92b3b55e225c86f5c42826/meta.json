@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "ffc3420c28a4b25f5f92b3b55e225c86f5c42826",
+ "parent": "0da9fd7fe5b0c19c9dcbcd05984df4c965ed23ad",
+ "date": "2026-12-13",
+ "subject": "Refresh homepage carousel with five campaign photos",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "AGENTS.md",
+  "roadmap.md",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/config/criticalResources.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 89128
+}

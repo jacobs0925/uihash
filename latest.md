@@ -1,4 +1,4 @@
-### uihash learn · round 412 · 2026-12-13 18:48 UTC
+### uihash learn · round 413 · 2026-12-14 01:24 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
 | skilla | 310 | +0 | 12 | 44 | 6 | 248 | 2 |
 | primerate | 1624 | +0 | 48 | 109 | 24 | 1443 | 85 |
-| heartlines | 2544 | +0 | 174 | 210 | 36 | 2124 | 2 |
+| heartlines | 2552 | +8 | 174 | 210 | 36 | 2132 | 2 |
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 204 | +0 | 13 | 73 | 7 | 111 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 8 |

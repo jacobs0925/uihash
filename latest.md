@@ -1,4 +1,4 @@
-### uihash learn · round 416 · 2026-12-14 07:44 UTC
+### uihash learn · round 417 · 2026-12-14 12:55 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | primer-brand | 119 | +0 | 2 | 61 | 30 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 108 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 9 |
-| gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 20 |
+| gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 21 |
 | fuselage | 35 | +0 | 2 | 24 | 1 | 8 | 3 |
 | retail-ui | 49 | +0 | 3 | 15 | 4 | 27 | 3 |
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 23 |

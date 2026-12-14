@@ -1,0 +1,31 @@
+{
+ "repo": "heartlines",
+ "sha": "e9b110368fe6c748cfd2c3b1d3efe4eab462cd8d",
+ "parent": "e54c1c6e4de2f43e18dcaf225bbef5de6b51e29f",
+ "date": "2026-12-14",
+ "subject": "Vary homepage couple poses without repeated hand-holding",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/varied-couple-poses-in-the-homepage-photos-2026-12-14.md",
+  "roadmap.md",
+  "src/assets/hero-carousel/bedroom-varied-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/bedroom-varied.jpg.asset.json",
+  "src/assets/hero-carousel/partners-varied-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/partners-varied.jpg.asset.json",
+  "src/assets/hero-carousel/privacy-varied-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/privacy-varied.jpg.asset.json",
+  "src/assets/hero-carousel/women-varied-landscape.jpg.asset.json",
+  "src/assets/hero-carousel/women-varied.jpg.asset.json",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/config/criticalResources.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 57889
+}

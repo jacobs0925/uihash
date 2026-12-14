@@ -1,15 +1,15 @@
-### uihash learn · round 417 · 2026-12-14 12:55 UTC
+### uihash learn · round 418 · 2026-12-14 18:49 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 558 | +0 | 115 | 278 | 83 | 82 | 571 |
+| livingwitharthritis | 558 | +0 | 115 | 278 | 83 | 82 | 574 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
 | skilla | 310 | +0 | 12 | 44 | 6 | 248 | 2 |
 | primerate | 1624 | +0 | 48 | 109 | 24 | 1443 | 85 |
-| heartlines | 2559 | +0 | 174 | 212 | 36 | 2137 | 2 |
+| heartlines | 2560 | +1 | 174 | 212 | 36 | 2138 | 2 |
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 204 | +0 | 13 | 73 | 7 | 111 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 8 |
@@ -22,7 +22,7 @@
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 23 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
 | spectrum-web-components | 14 | +0 | 0 | 9 | 0 | 5 | 1 |
-| metabase | 89 | +0 | 1 | 25 | 19 | 44 | 6 |
+| metabase | 90 | +1 | 1 | 25 | 19 | 45 | 7 |
 | porsche | 49 | +0 | 0 | 39 | 1 | 9 | 0 |
 
 Held out of training and judged on: 69 regressions, 357 intended changes, 71 mixed. Trained on 1856 labelled commits, no synthetic PRs.

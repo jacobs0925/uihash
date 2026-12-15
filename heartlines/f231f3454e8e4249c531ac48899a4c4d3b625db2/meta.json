@@ -1,0 +1,42 @@
+{
+ "repo": "heartlines",
+ "sha": "f231f3454e8e4249c531ac48899a4c4d3b625db2",
+ "parent": "43d2e92473c574e0f30e54804da52ecb66c0cb8f",
+ "date": "2026-12-14",
+ "subject": "Close access holes, add real account deletion, consent banner, honest privacy wording and partner-safe chat restore",
+ "components": [
+  "App.tsx",
+  "components",
+  "hooks",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "src/App.tsx",
+  "src/components/account/AccountSecurity.tsx",
+  "src/components/chat/ChatEffects.tsx",
+  "src/components/consent/CookieConsent.tsx",
+  "src/components/layout/SiteFooter.tsx",
+  "src/components/privacy/DataFlowCards.tsx",
+  "src/components/privacy/PrivacySettings.tsx",
+  "src/components/privacy/SecurityDeepDive.tsx",
+  "src/components/system/AIInsights.tsx",
+  "src/hooks/useAnalyticsConsent.ts",
+  "src/hooks/useChatHistory.tsx",
+  "src/lib/consent.ts",
+  "src/pages/NotFound.tsx",
+  "src/pages/PrivacySecurity.tsx",
+  "src/utils/authCleanup.ts",
+  "src/utils/chatQueue.ts",
+  "src/utils/chatRecovery.test.ts",
+  "src/utils/chatRecovery.ts",
+  "src/utils/encryption.ts",
+  "supabase/migrations/20261214190228_7c7b70c6-0322-4c3e-81a6-70fbd3a01f0f.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 28,
+ "ms": 206065
+}

@@ -1,0 +1,29 @@
+{
+ "repo": "heartlines",
+ "sha": "43d2e92473c574e0f30e54804da52ecb66c0cb8f",
+ "parent": "a87b0e30ebad5763efc37fc2eafb435e71d10577",
+ "date": "2026-12-14",
+ "subject": "Removed cookie banner",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/account/AccountSecurity.tsx",
+  "src/hooks/useAdminBudgetAnalytics.test.ts",
+  "src/hooks/useAdminBudgetAnalytics.ts",
+  "src/integrations/supabase/types.ts",
+  "supabase/config.toml",
+  "supabase/functions/delete-account/delete_test.ts",
+  "supabase/functions/delete-account/handler.ts",
+  "supabase/functions/delete-account/index.ts",
+  "supabase/functions/stripe-webhook/billing_test.ts",
+  "supabase/functions/stripe-webhook/handler.ts",
+  "supabase/migrations/20261214185853_6c747af7-a29c-487c-aaef-015f9aee1d9a.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 72511
+}

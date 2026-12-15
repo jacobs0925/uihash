@@ -1,0 +1,30 @@
+{
+ "repo": "heartlines",
+ "sha": "5e7b4eb838acf4374e602e136051478ab9cb29b5",
+ "parent": "db398201773d71d6b1326725ee76b9a276b81011",
+ "date": "2026-12-15",
+ "subject": "Remove legacy Kai fallback and browser-supplied prompts",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "AGENTS.md",
+  "evals/README.md",
+  "evals/candidateRequest.test.ts",
+  "evals/display.test.ts",
+  "roadmap.md",
+  "src/components/chat/AICoachEngine.tsx",
+  "src/components/chat/ChatMessageHandler.tsx",
+  "src/services/aiService.ts",
+  "src/utils/aiResponseCoordinator.ts",
+  "supabase/functions/_shared/kaiCandidateRequest.ts",
+  "supabase/functions/_shared/kaiModel.ts",
+  "supabase/functions/anthropic-chat/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 63207
+}

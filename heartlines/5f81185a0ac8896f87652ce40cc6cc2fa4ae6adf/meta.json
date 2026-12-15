@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "5f81185a0ac8896f87652ce40cc6cc2fa4ae6adf",
+ "parent": "7ed541e7e32ba39dc5aed68c1815009c89398ba2",
+ "date": "2026-12-15",
+ "subject": "Tighten tall-desktop homepage spacing and update QA tasks",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/landing/LandingPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 59469
+}

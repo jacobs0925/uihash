@@ -1,0 +1,43 @@
+{
+ "repo": "heartlines",
+ "sha": "7ed541e7e32ba39dc5aed68c1815009c89398ba2",
+ "parent": "a9db00bda6ac1808a7bf9c6dd5c650ec025db2fd",
+ "date": "2026-12-15",
+ "subject": "Complete pre-marketing privacy, chat, delivery, analytics and accessibility fixes",
+ "components": [
+  "components",
+  "hooks",
+  "pages"
+ ],
+ "files": [
+  ".lovable/reviews/launch-qa.md",
+  "AGENTS.md",
+  "index.html",
+  "roadmap.md",
+  "src/components/account/AccountSecurity.tsx",
+  "src/components/consent/CookieConsent.tsx",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/privacy/SecurityDeepDive.tsx",
+  "src/components/system/AIInsights.tsx",
+  "src/components/system/MobileProfileBoundary.tsx",
+  "src/hooks/useChatHistory.tsx",
+  "src/lib/consent.test.ts",
+  "src/pages/Auth.tsx",
+  "src/utils/authCleanup.ts",
+  "src/utils/chatQueue.ts",
+  "src/utils/chatRecovery.test.ts",
+  "src/utils/chatRecovery.ts",
+  "src/utils/productionLogger.ts",
+  "supabase/functions/delete-account/delete_test.ts",
+  "supabase/functions/delete-account/handler.ts",
+  "supabase/functions/delete-account/index.ts",
+  "supabase/migrations/20261215000505_3168de8e-3c56-4714-be9f-b39882883405.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 2,
+ "ms": 124962
+}

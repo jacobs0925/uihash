@@ -1,0 +1,26 @@
+{
+ "repo": "primer-react",
+ "sha": "70c86e6fc0e8a979ef0051e9a06bd8ba9b321691",
+ "parent": "0a1660d8c7178ad385c18edb74fc34c2080d7c9b",
+ "date": "2026-12-14",
+ "subject": "`Label`: Support `as=\"button\"` with hover, active, and focus styles (#9090)",
+ "pr": "9090",
+ "components": [
+  "Label"
+ ],
+ "files": [
+  ".changeset/label-as-button.md",
+  "packages/react/src/Label/Label.docs.json",
+  "packages/react/src/Label/Label.features.stories.tsx",
+  "packages/react/src/Label/Label.module.css",
+  "packages/react/src/Label/Label.test.tsx",
+  "packages/react/src/Label/Label.tsx",
+  "packages/react/src/Label/Label.types.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "---\n'@primer/react': minor\n---\n\nLabel: Support `as=\"button\"` with hover, active, and focus styles\n",
+ "recipe": 1,
+ "stories": 36,
+ "findings": 0,
+ "ms": 61594
+}

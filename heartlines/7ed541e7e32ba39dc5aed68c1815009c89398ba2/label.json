@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "7ed541e7e32ba39dc5aed68c1815009c89398ba2",
+ "date": "2026-12-15",
+ "pr": null,
+ "title": "Complete pre-marketing privacy, chat, delivery, analytics and accessibility fixes",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 9 later commits"
+}

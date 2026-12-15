@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "a9db00bda6ac1808a7bf9c6dd5c650ec025db2fd",
+ "date": "2026-12-14",
+ "pr": null,
+ "title": "Fixed cookie banner placement",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 10 later commits"
+}

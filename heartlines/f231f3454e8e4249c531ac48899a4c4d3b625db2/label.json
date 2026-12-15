@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "f231f3454e8e4249c531ac48899a4c4d3b625db2",
+ "date": "2026-12-14",
+ "pr": null,
+ "title": "Close access holes, add real account deletion, consent banner, honest privacy wording and partner-safe chat restore",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 11 later commits"
+}

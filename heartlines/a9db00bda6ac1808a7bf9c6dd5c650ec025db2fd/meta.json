@@ -1,0 +1,29 @@
+{
+ "repo": "heartlines",
+ "sha": "a9db00bda6ac1808a7bf9c6dd5c650ec025db2fd",
+ "parent": "f231f3454e8e4249c531ac48899a4c4d3b625db2",
+ "date": "2026-12-14",
+ "subject": "Fixed cookie banner placement",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".lovable/events.json",
+  "src/components/admin/AdminBudgetMonitor.tsx",
+  "src/hooks/useAdminBudgetAnalytics.ts",
+  "src/pages/AuthCallback.tsx",
+  "src/pages/BillingSuccess.tsx",
+  "src/pages/Contact.tsx",
+  "src/vite-env.d.ts",
+  "supabase/functions/send-contact-email/delivery.ts",
+  "supabase/functions/send-contact-email/delivery_test.ts",
+  "supabase/functions/send-contact-email/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 8,
+ "ms": 66707
+}

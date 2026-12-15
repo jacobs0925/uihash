@@ -1,0 +1,33 @@
+{
+ "repo": "spectrum-web-components",
+ "sha": "f4fed72c2ae20cc97bd07cbddc4bf8aef41a65d7",
+ "parent": "96f209ad26084ff566206f0f9839027a34aed6bb",
+ "date": "2026-12-15",
+ "subject": "fix(menu, popover, tooltip): match RSP open and close timing (#6922)",
+ "pr": "6922",
+ "components": [
+  "menu",
+  "popover",
+  "tooltip"
+ ],
+ "files": [
+  "CONTRIBUTOR-DOCS/02_style-guide/01_css/07_stylesheets.md",
+  "gen2/.changeset/fix-overlay-motion-timing.md",
+  "gen2/packages/swc/components/menu/Menu.ts",
+  "gen2/packages/swc/components/menu/menu.css",
+  "gen2/packages/swc/components/menu/test/menu.test.ts",
+  "gen2/packages/swc/components/popover/Popover.ts",
+  "gen2/packages/swc/components/popover/popover.css",
+  "gen2/packages/swc/components/popover/test/popover.test.ts",
+  "gen2/packages/swc/components/tooltip/Tooltip.ts",
+  "gen2/packages/swc/components/tooltip/test/tooltip.test.ts",
+  "gen2/packages/swc/components/tooltip/tooltip.css",
+  "gen2/packages/swc/stylesheets/_lit-styles/anchored-overlay.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "---\n'@adobe/spectrum-wc': patch\n---\n\n**fix(menu, popover, tooltip):** Changed the open and close animation of `<swc-menu>`, `<swc-popover>`, and `<swc-tooltip>` to match React Spectrum S2: all three now fade and slide over 200 ms, opening with `ease` and closing with ease-in, so a closing surface no longer drops out abruptly.\n",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 0,
+ "ms": 157264
+}

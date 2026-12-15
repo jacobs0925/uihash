@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "3810a4759f5228219c00bddd6747c27acc19f1e4",
+ "parent": "a98067f2f33db8c52e790185c570b9b7b094bfd5",
+ "date": "2026-12-15",
+ "subject": "Remove the homepage photo pause button",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/HeroCarousel.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 78933
+}

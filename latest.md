@@ -1,9 +1,9 @@
-### uihash learn · round 425 · 2026-12-15 18:57 UTC
+### uihash learn · round 426 · 2026-12-15 19:20 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 558 | +0 | 115 | 278 | 83 | 82 | 583 |
+| livingwitharthritis | 558 | +0 | 115 | 278 | 83 | 82 | 586 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -21,7 +21,7 @@
 | retail-ui | 49 | +0 | 3 | 15 | 4 | 27 | 3 |
 | fluentui | 47 | +0 | 0 | 13 | 0 | 34 | 24 |
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
-| spectrum-web-components | 15 | +1 | 0 | 9 | 0 | 6 | 1 |
+| spectrum-web-components | 15 | +0 | 0 | 9 | 0 | 6 | 1 |
 | metabase | 90 | +0 | 1 | 25 | 19 | 45 | 7 |
 | porsche | 49 | +0 | 0 | 39 | 1 | 9 | 0 |
 

@@ -1,0 +1,28 @@
+{
+ "repo": "retail-ui",
+ "sha": "03ce49a2f0a6dedc97e0794338554ecae5687003",
+ "parent": "beecb28dff4e6b5e1e0918713b0afa28edde875e",
+ "date": "2026-12-15",
+ "subject": "feat(Toast,SingleToast): update layout, typography, icons and action states",
+ "components": [
+  "Toast"
+ ],
+ "files": [
+  "packages/react-ui/components/SingleToast/__docs__/SingleToast.docs.stories.tsx",
+  "packages/react-ui/components/Toast/Toast.tsx",
+  "packages/react-ui/components/Toast/ToastView.styles.ts",
+  "packages/react-ui/components/Toast/ToastView.tsx",
+  "packages/react-ui/components/Toast/__docs__/Toast.docs.stories.tsx",
+  "packages/react-ui/internal/CloseButtonIcon/CloseButtonIcon.styles.tsx",
+  "packages/react-ui/internal/CloseButtonIcon/CloseButtonIcon.tsx",
+  "packages/react-ui/internal/themes/BasicTheme.ts",
+  "packages/react-ui/internal/themes/DarkTheme6_8.ts",
+  "packages/react-ui/internal/themes/LightTheme6_8.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 39,
+ "findings": 12,
+ "ms": 95036
+}

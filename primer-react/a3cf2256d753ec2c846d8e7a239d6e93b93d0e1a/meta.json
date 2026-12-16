@@ -1,0 +1,42 @@
+{
+ "repo": "primer-react",
+ "sha": "a3cf2256d753ec2c846d8e7a239d6e93b93d0e1a",
+ "parent": "8bb71b65d52bfa36e1f2eb2de1ac5bd2fd9db443",
+ "date": "2026-12-16",
+ "subject": "Timeline: align body of items without a badge (#9129)",
+ "pr": "9129",
+ "components": [
+  "Timeline"
+ ],
+ "files": [
+  ".changeset/timeline-badge-less-body-alignment.md",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-colorblind-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-dimmed-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-high-contrast-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-tritanopia-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-colorblind-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-high-contrast-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-tritanopia-linux.png",
+  "packages/react/src/Timeline/Timeline.features.stories.tsx",
+  "packages/react/src/Timeline/Timeline.module.css",
+  "packages/react/src/Timeline/__tests__/Timeline.test.tsx"
+ ],
+ "snapshotsUpdated": [
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-colorblind-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-dimmed-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-high-contrast-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-dark-tritanopia-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-colorblind-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-high-contrast-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-linux.png",
+  ".playwright/snapshots/components/Timeline.test.ts-snapshots/Timeline-Condensed-Items-On-Muted-Surface-light-tritanopia-linux.png"
+ ],
+ "changeset": "---\n'@primer/react': patch\n---\n\nTimeline: Align `Timeline.Body` in items without a `Timeline.Badge` with the body of items that have a badge.\n",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 0,
+ "ms": 135390
+}

@@ -1,0 +1,34 @@
+{
+ "repo": "retail-ui",
+ "sha": "74fec8a4fed7f80d08f8d4cd9789d007b85b1a4f",
+ "parent": "efeb1953e9f8495ac7bf878b759a15df78fe40ce",
+ "date": "2026-12-15",
+ "subject": "feat(Switcher): add separators, animated selection and horizontal scrolling",
+ "components": [
+  "ScrollContainer",
+  "Switcher"
+ ],
+ "files": [
+  "packages/react-ui-testing/SeleniumTesting/Controls/Switcher.cs",
+  "packages/react-ui/components/ScrollContainer/ScrollBar.tsx",
+  "packages/react-ui/components/ScrollContainer/ScrollContainer.styles.ts",
+  "packages/react-ui/components/ScrollContainer/ScrollContainer.tsx",
+  "packages/react-ui/components/ScrollContainer/__tests__/ScrollContainer-test.tsx",
+  "packages/react-ui/components/Switcher/Switcher.styles.ts",
+  "packages/react-ui/components/Switcher/Switcher.tsx",
+  "packages/react-ui/components/Switcher/SwitcherItem.styles.ts",
+  "packages/react-ui/components/Switcher/SwitcherItem.tsx",
+  "packages/react-ui/components/Switcher/__creevey__/Switcher.creevey.mts",
+  "packages/react-ui/components/Switcher/__docs__/Switcher.docs.stories.tsx",
+  "packages/react-ui/components/Switcher/__docs__/Switcher.mdx",
+  "packages/react-ui/components/Switcher/__docs__/SwitcherValidation.docs.stories.tsx",
+  "packages/react-ui/components/Switcher/__stories__/Switcher.stories.tsx",
+  "packages/react-ui/components/Switcher/__tests__/Switcher-test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 57,
+ "findings": 25,
+ "ms": 128287
+}

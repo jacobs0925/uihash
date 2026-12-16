@@ -5,8 +5,8 @@
  "date": "2026-12-04",
  "pr": null,
  "title": "fix(Token): align close button to first line",
- "label": 0,
- "source": "baseline-update",
+ "label": 1,
+ "source": "undo",
  "confidence": 0.7,
- "evidence": "3 visual-test baselines updated"
+ "evidence": "display: block → flex undone by efeb1953 \"feat(TokenInput): update token spacing, validation outlines and close buttons\"; display: block → flex undone by efeb1953 \"feat(TokenInput): update token spacing, validation outlines and close buttons\"; display: block → flex undone by efeb1953 \"feat(TokenInput): update token spacing, validation outlines and close buttons\""
 }

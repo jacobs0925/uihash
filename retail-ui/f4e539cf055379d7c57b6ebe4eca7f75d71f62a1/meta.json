@@ -1,0 +1,34 @@
+{
+ "repo": "retail-ui",
+ "sha": "f4e539cf055379d7c57b6ebe4eca7f75d71f62a1",
+ "parent": "bdae4f53fa76efeb7c122193970ed7afab5d3cdc",
+ "date": "2026-12-15",
+ "subject": "feat(Button): update typography, icon spacing, arrows and square sizing",
+ "components": [
+  "Button"
+ ],
+ "files": [
+  "packages/react-ui/components/Button/ArrowLeftIcon.tsx",
+  "packages/react-ui/components/Button/ArrowRightIcon.tsx",
+  "packages/react-ui/components/Button/Button.styles.ts",
+  "packages/react-ui/components/Button/Button.tsx",
+  "packages/react-ui/components/Button/ButtonArrow.tsx",
+  "packages/react-ui/components/Button/ButtonIcon.styles.ts",
+  "packages/react-ui/components/Button/ButtonIcon.tsx",
+  "packages/react-ui/components/Button/__docs__/Button.docs.stories.tsx",
+  "packages/react-ui/components/Button/__stories__/Button.stories.tsx",
+  "packages/react-ui/components/Button/__tests__/Button-test.tsx",
+  "packages/react-ui/components/Button/helpers/getSizedButtonIcon.ts",
+  "packages/react-ui/internal/icons2022/ArrowALeftIcon/ArrowALeftIcon16Regular.tsx",
+  "packages/react-ui/internal/icons2022/ArrowALeftIcon/ArrowALeftIcon20Regular.tsx",
+  "packages/react-ui/internal/icons2022/ArrowARightIcon/ArrowARightIcon16Regular.tsx",
+  "packages/react-ui/internal/icons2022/ArrowARightIcon/ArrowARightIcon20Regular.tsx",
+  "packages/react-ui/package.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 39,
+ "ms": 285891
+}

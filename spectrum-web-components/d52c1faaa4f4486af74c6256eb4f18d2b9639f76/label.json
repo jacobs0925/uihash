@@ -1,0 +1,12 @@
+{
+ "app": "spectrum-web-components",
+ "group": "spectrum-web-components",
+ "sha": "d52c1faaa4f4486af74c6256eb4f18d2b9639f76",
+ "date": "2026-12-16",
+ "pr": "7017",
+ "title": "feat(linters): enforce gen2 css guidelines with stylelint rules (#7017)",
+ "label": 0,
+ "source": "changeset",
+ "confidence": 0.6,
+ "evidence": "- **Fixed**: `<swc-illustrated-message>` places its actions 24px below the description, per the design spec, and no longer adds an empty gap when there's no description.\n- **Added**: `--swc-illustrated-message-content-to-actions` on `<swc-illustrated-message>` sets the gap above the actions. `<swc-d"
+}

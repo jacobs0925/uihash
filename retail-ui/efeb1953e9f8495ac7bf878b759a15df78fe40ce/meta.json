@@ -1,0 +1,26 @@
+{
+ "repo": "retail-ui",
+ "sha": "efeb1953e9f8495ac7bf878b759a15df78fe40ce",
+ "parent": "03ce49a2f0a6dedc97e0794338554ecae5687003",
+ "date": "2026-12-15",
+ "subject": "feat(TokenInput): update token spacing, validation outlines and close buttons",
+ "components": [
+  "Token",
+  "TokenInput"
+ ],
+ "files": [
+  "packages/react-ui/components/Token/Token.mixins.ts",
+  "packages/react-ui/components/Token/Token.styles.ts",
+  "packages/react-ui/components/Token/Token.tsx",
+  "packages/react-ui/components/Token/TokenView.tsx",
+  "packages/react-ui/components/TokenInput/TokenInput.styles.ts",
+  "packages/react-ui/components/TokenInput/TokenInputMenu.tsx",
+  "packages/react-ui/components/TokenInput/__docs__/TokenInput.docs.stories.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 15,
+ "ms": 179426
+}

@@ -1,0 +1,31 @@
+{
+ "repo": "retail-ui",
+ "sha": "51f36b0341699ebdfd173db87d53b1d32a078f79",
+ "parent": "74fec8a4fed7f80d08f8d4cd9789d007b85b1a4f",
+ "date": "2026-12-15",
+ "subject": "feat(Tabs): update typography and support icons and a divider",
+ "components": [
+  "Tabs"
+ ],
+ "files": [
+  "packages/react-ui/.storybook-docs/preview.tsx",
+  "packages/react-ui/components/Tabs/Tab.styles.ts",
+  "packages/react-ui/components/Tabs/Tab.tsx",
+  "packages/react-ui/components/Tabs/Tabs.styles.ts",
+  "packages/react-ui/components/Tabs/Tabs.tsx",
+  "packages/react-ui/components/Tabs/__creevey__/Tabs.creevey.mts",
+  "packages/react-ui/components/Tabs/__docs__/Tab.docs.stories.tsx",
+  "packages/react-ui/components/Tabs/__docs__/Tabs.docs.stories.tsx",
+  "packages/react-ui/components/Tabs/__docs__/Tabs.mdx",
+  "packages/react-ui/components/Tabs/__stories__/Tabs.stories.tsx",
+  "packages/react-ui/components/Tabs/__tests__/Tab.test.tsx",
+  "packages/react-ui/components/Tabs/__tests__/Tabs-test.tsx",
+  "packages/react-ui/components/Tabs/helpers.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 60,
+ "findings": 37,
+ "ms": 159012
+}

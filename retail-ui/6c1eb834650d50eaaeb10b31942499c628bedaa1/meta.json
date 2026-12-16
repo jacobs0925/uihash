@@ -1,0 +1,25 @@
+{
+ "repo": "retail-ui",
+ "sha": "6c1eb834650d50eaaeb10b31942499c628bedaa1",
+ "parent": "51f36b0341699ebdfd173db87d53b1d32a078f79",
+ "date": "2026-12-15",
+ "subject": "feat(Select): update outline and text states and deprecate legacy variants",
+ "components": [
+  "Select"
+ ],
+ "files": [
+  "packages/react-ui/components/Dropdown/Dropdown.tsx",
+  "packages/react-ui/components/Select/Select.styles.ts",
+  "packages/react-ui/components/Select/Select.tsx",
+  "packages/react-ui/components/Select/__docs__/Select.docs.stories.tsx",
+  "packages/react-ui/components/Select/__stories__/Select.stories.tsx",
+  "packages/react-ui/components/Select/__tests__/Select-test.tsx",
+  "packages/react-ui/components/Select/selectTheme.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 66,
+ "findings": 19,
+ "ms": 164175
+}

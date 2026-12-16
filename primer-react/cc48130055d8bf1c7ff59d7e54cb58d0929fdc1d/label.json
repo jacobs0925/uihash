@@ -1,0 +1,12 @@
+{
+ "app": "primer-react",
+ "group": "primer-react",
+ "sha": "cc48130055d8bf1c7ff59d7e54cb58d0929fdc1d",
+ "date": "2026-12-15",
+ "pr": "9123",
+ "title": "`Blankslate`: Support flexible button and link configurations (#9123)",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "10 visual-test baselines updated"
+}

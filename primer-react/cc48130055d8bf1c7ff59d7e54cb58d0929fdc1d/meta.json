@@ -1,0 +1,52 @@
+{
+ "repo": "primer-react",
+ "sha": "cc48130055d8bf1c7ff59d7e54cb58d0929fdc1d",
+ "parent": "52e6fb8ebac81c583625fdfed2a68bf3d2f6954a",
+ "date": "2026-12-15",
+ "subject": "`Blankslate`: Support flexible button and link configurations (#9123)",
+ "pr": "9123",
+ "components": [
+  "Blankslate"
+ ],
+ "files": [
+  ".changeset/clever-carpets-sink.md",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-colorblind-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-dimmed-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-high-contrast-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-tritanopia-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-colorblind-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-high-contrast-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-tritanopia-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-primer-breakpoint-sm-linux.png",
+  "e2e/components/Blankslate.test.ts",
+  "packages/react/src/Blankslate/Blankslate.dev.stories.module.css",
+  "packages/react/src/Blankslate/Blankslate.dev.stories.tsx",
+  "packages/react/src/Blankslate/Blankslate.docs.json",
+  "packages/react/src/Blankslate/Blankslate.features.stories.module.css",
+  "packages/react/src/Blankslate/Blankslate.features.stories.tsx",
+  "packages/react/src/Blankslate/Blankslate.module.css",
+  "packages/react/src/Blankslate/Blankslate.stories.tsx",
+  "packages/react/src/Blankslate/Blankslate.test.tsx",
+  "packages/react/src/Blankslate/Blankslate.tsx",
+  "packages/react/src/Blankslate/index.tsx"
+ ],
+ "snapshotsUpdated": [
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-colorblind-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-dimmed-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-high-contrast-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-dark-tritanopia-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-colorblind-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-high-contrast-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-light-tritanopia-linux.png",
+  ".playwright/snapshots/components/Blankslate.test.ts-snapshots/Blankslate-With-Link-Only-primer-breakpoint-sm-linux.png"
+ ],
+ "changeset": "---\n\"@primer/react\": minor\n---\n\nBlankslate: Support flexible button and link configurations\n",
+ "recipe": 1,
+ "stories": 27,
+ "findings": 6,
+ "ms": 112902
+}

@@ -1,0 +1,34 @@
+{
+ "repo": "primer-react",
+ "sha": "29beb515eb68d43e8bcd5d901560a3e2ef0760e7",
+ "parent": "cc48130055d8bf1c7ff59d7e54cb58d0929fdc1d",
+ "date": "2026-12-15",
+ "subject": "feat(Tooltip): add composable parts following ADR-026 (#8954)",
+ "pr": "8954",
+ "components": [
+  "TooltipV2"
+ ],
+ "files": [
+  ".changeset/tooltip-composable-parts.md",
+  "eslint-suppressions.json",
+  "packages/react/src/TooltipV2/Tooltip.docs.json",
+  "packages/react/src/TooltipV2/Tooltip.features.stories.tsx",
+  "packages/react/src/TooltipV2/Tooltip.module.css",
+  "packages/react/src/TooltipV2/Tooltip.stories.tsx",
+  "packages/react/src/TooltipV2/Tooltip.tsx",
+  "packages/react/src/TooltipV2/__tests__/Tooltip.test.tsx",
+  "packages/react/src/TooltipV2/__tests__/Tooltip.types.test.tsx",
+  "packages/react/src/TooltipV2/index.ts",
+  "packages/react/src/__tests__/__snapshots__/exports.test.ts.snap",
+  "packages/react/src/__tests__/storybook.test.tsx",
+  "packages/react/src/experimental/index.ts",
+  "packages/react/src/index.ts",
+  "packages/react/src/next/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "---\n'@primer/react': minor\n---\n\nTooltip: Add composable Root, Trigger, and Popup parts for custom triggers, tooltip content, and open-state control.\n",
+ "recipe": 1,
+ "stories": 54,
+ "findings": 0,
+ "ms": 135606
+}

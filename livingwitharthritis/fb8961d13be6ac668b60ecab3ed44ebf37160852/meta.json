@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fb8961d13be6ac668b60ecab3ed44ebf37160852",
+ "parent": "729b306cacca07d7a20a96e63aa6ff9481225f85",
+ "date": "2026-08-24",
+ "subject": "Enhance social media integration with centralized configuration and analytics",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/Footer.tsx",
+  "src/components/HeaderSocial.tsx",
+  "src/components/SocialLinks.tsx",
+  "src/components/seo/RootOrganizationSchema.tsx",
+  "src/config/SOCIAL_MEDIA_SETUP.md",
+  "src/config/social-media.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 193509
+}

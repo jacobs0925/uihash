@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0c1094921abd1283f40d29ee1d8ec66e80e9c221",
+ "parent": "0b70f0c24f12a169be1229c63c4a0356130737bb",
+ "date": "2026-08-24",
+ "subject": "Enhance Google Search Console with advanced monitoring and insights",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/GSCDashboard.tsx",
+  "src/lib/GSC_ADVANCED_SETUP.md",
+  "src/lib/gsc-advanced.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 58118
+}

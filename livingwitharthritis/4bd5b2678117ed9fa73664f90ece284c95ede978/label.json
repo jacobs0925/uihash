@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4bd5b2678117ed9fa73664f90ece284c95ede978",
+ "date": "2026-08-27",
+ "pr": null,
+ "title": "Phase A: Strip all NHS references (Option A) - 59 replacements across 43 files. Also added 10000 keywords + improvement roadmap",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 957 later commits"
+}

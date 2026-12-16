@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7a5fdebfac80d9d0268eef4dcfc889a81bd275f0",
+ "parent": "db62ac335961c1c185d1f64eb9fe4e1ffeff7d96",
+ "date": "2026-08-25",
+ "subject": "Redesigned favicon to match site",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/apple-touch-icon.png",
+  "public/favicon.png",
+  "public/favicon.svg",
+  "src/assets/icons/apple-touch-icon.png",
+  "src/assets/icons/favicon.png",
+  "src/assets/icons/favicon.svg",
+  "src/components/SiteLogo.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 57101
+}

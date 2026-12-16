@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fb8961d13be6ac668b60ecab3ed44ebf37160852",
+ "date": "2026-08-24",
+ "pr": null,
+ "title": "Enhance social media integration with centralized configuration and analytics",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 972 later commits"
+}

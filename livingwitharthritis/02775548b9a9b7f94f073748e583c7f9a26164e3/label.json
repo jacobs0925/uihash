@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "02775548b9a9b7f94f073748e583c7f9a26164e3",
+ "date": "2026-09-03",
+ "pr": null,
+ "title": "Add an interactive start-here path on the homepage.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 926 later commits"
+}

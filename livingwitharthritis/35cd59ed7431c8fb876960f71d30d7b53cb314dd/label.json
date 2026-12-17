@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "35cd59ed7431c8fb876960f71d30d7b53cb314dd",
+ "date": "2026-09-03",
+ "pr": null,
+ "title": "Fixed SEO placeholders & PIP",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 925 later commits"
+}

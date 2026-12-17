@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "35cd59ed7431c8fb876960f71d30d7b53cb314dd",
+ "parent": "02775548b9a9b7f94f073748e583c7f9a26164e3",
+ "date": "2026-09-03",
+ "subject": "Fixed SEO placeholders & PIP",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/inject-canonicals.d.mts",
+  "scripts/prerender-routes.d.mts",
+  "scripts/static-article-html.d.mts",
+  "src/components/landing/ContactSection.test.tsx",
+  "src/data/faqArticles.ts",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/pages/ArthritisMentalHealth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 43986
+}

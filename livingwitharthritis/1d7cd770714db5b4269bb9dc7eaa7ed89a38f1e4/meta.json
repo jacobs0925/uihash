@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1d7cd770714db5b4269bb9dc7eaa7ed89a38f1e4",
+ "parent": "35cd59ed7431c8fb876960f71d30d7b53cb314dd",
+ "date": "2026-09-03",
+ "subject": "Keep contact tiles from overflowing the email address.",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/ContactSection.test.tsx",
+  "src/components/landing/ContactSection.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 36304
+}

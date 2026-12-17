@@ -1,0 +1,37 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7f6dbc92fd218c6f3de06448f589a8f4adabcf87",
+ "parent": "bd650bd28b729a4cc1afb4d7f4effe5c17441726",
+ "date": "2026-09-03",
+ "subject": "Added AI-visibility enhancements",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "package.json",
+  "public/c98cc1e7f04d43b213d256e243f9ddd6.txt",
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "public/robots.txt",
+  "public/sitemap.xml",
+  "scripts/indexnow-ping.mjs",
+  "src/components/PeerSupportForum.tsx",
+  "src/data/blog-slugs.generated.json",
+  "src/data/prerender-routes.generated.json",
+  "src/integrations/supabase/client.ts",
+  "src/integrations/supabase/previewAuthStorage.ts",
+  "src/integrations/supabase/types.ts",
+  "src/pages/AboutUs.tsx",
+  "src/pages/DietHub.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx",
+  "supabase/config.toml"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 7,
+ "ms": 102024
+}

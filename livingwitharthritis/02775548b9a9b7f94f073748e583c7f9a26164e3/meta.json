@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "02775548b9a9b7f94f073748e583c7f9a26164e3",
+ "parent": "4ab0600ec4443d6e8d240c15b6e0c8f3da8bed91",
+ "date": "2026-09-03",
+ "subject": "Add an interactive start-here path on the homepage.",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/JointExerciseSection.tsx",
+  "src/components/landing/InteractiveStartPath.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/InteractiveStartPath.test.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 6,
+ "ms": 161160
+}

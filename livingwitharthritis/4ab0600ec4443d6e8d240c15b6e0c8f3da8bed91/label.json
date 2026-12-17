@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4ab0600ec4443d6e8d240c15b6e0c8f3da8bed91",
+ "date": "2026-09-03",
+ "pr": null,
+ "title": "Improve mobile layout: no overflow, safer sticky bars.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 927 later commits"
+}

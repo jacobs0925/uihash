@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0509e6b8eb1223087aed4967d2a4e074a2d69b43",
+ "parent": "7f6dbc92fd218c6f3de06448f589a8f4adabcf87",
+ "date": "2026-09-03",
+ "subject": "Fixed SEO head & 404s",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "public/llms-full.txt",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/inject-canonicals.mjs",
+  "src/components/SeoDefaults.tsx",
+  "src/components/SeoHead.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 35112
+}

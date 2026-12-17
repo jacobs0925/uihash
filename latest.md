@@ -1,15 +1,15 @@
-### uihash learn · round 434 · 2026-12-17 00:58 UTC
+### uihash learn · round 435 · 2026-12-17 06:47 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 564 | +0 | 115 | 282 | 83 | 84 | 598 |
+| livingwitharthritis | 564 | +0 | 115 | 282 | 83 | 84 | 600 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
 | skilla | 310 | +0 | 12 | 44 | 6 | 248 | 2 |
 | primerate | 1624 | +0 | 48 | 109 | 24 | 1443 | 85 |
-| heartlines | 2567 | +0 | 172 | 217 | 36 | 2142 | 2 |
+| heartlines | 2568 | +1 | 172 | 217 | 37 | 2142 | 2 |
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 210 | +0 | 13 | 74 | 7 | 116 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 10 |

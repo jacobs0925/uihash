@@ -1,0 +1,12 @@
+{
+ "app": "primer-react",
+ "group": "primer-react",
+ "sha": "aa0661fc3b785d73b918e76c8d5267552891b92e",
+ "date": "2026-12-17",
+ "pr": "8841",
+ "title": "[SelectPanel 2/8] Add the composable core and ordinary overlay (#8841)",
+ "label": 0,
+ "source": "changeset",
+ "confidence": 0.6,
+ "evidence": "AnchoredOverlay: Honor the supplied overlay ID in native popover mode so trigger references resolve correctly.\n\n---\n'@primer/react': minor\n---\n\nSelectPanel: Add composable parts for building custom selection panels with shared state and keyboard navigation. Existing message rendering remains the def"
+}

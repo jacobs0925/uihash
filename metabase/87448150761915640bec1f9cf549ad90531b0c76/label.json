@@ -1,0 +1,12 @@
+{
+ "app": "metabase",
+ "group": "metabase",
+ "sha": "87448150761915640bec1f9cf549ad90531b0c76",
+ "date": "2026-12-17",
+ "pr": "89554",
+ "title": "GRO-1238 Upgrade Mantine to v9 (#89554)",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "5 visual-test baselines updated"
+}

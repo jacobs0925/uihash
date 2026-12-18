@@ -1,0 +1,29 @@
+{
+ "repo": "porsche",
+ "sha": "cfeeb373854a03c85f2460e0b3eb94517c04b08e",
+ "parent": "df955cdf4e3b355e946410806de021abbdb4ec9c",
+ "date": "2026-12-18",
+ "subject": "Canvas: animate a sidebar only when the user opens or closes it (#4979)",
+ "pr": "4979",
+ "components": [
+  "canvas"
+ ],
+ "files": [
+  "packages/components-js/tests/e2e/specs/canvas.e2e.ts",
+  "packages/components-js/tests/unit/fixtures/stats.json",
+  "packages/components-react/projects/react-ssr-wrapper/tests/unit/specs/__snapshots__/react-ssr-wrapper.spec.tsx.snap",
+  "packages/components/CHANGELOG.md",
+  "packages/components/src/components/canvas/canvas-styles.ts",
+  "packages/components/src/components/canvas/canvas-utils.spec.ts",
+  "packages/components/src/components/canvas/canvas-utils.ts",
+  "packages/components/src/components/canvas/canvas.spec.ts",
+  "packages/components/src/components/canvas/canvas.tsx",
+  "packages/storefront/tests/e2e/specs/app.e2e.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "- `Canvas` (🧪Experimental): a sidebar opens and closes without an animation when the application changes\n  `sidebar-start-open` or `sidebar-end-open` on its own, e.g. after the page has loaded or when the viewport width\n  crosses 1000px. It is animated as before after a click within the canvas or when the `Escape` key closes it.\n  ([#4979](https://github.com/porsche-design-system/porsche-design-system/pull/4979))",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 2,
+ "ms": 518877
+}

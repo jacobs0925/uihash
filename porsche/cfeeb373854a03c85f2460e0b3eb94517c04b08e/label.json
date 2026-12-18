@@ -1,0 +1,12 @@
+{
+ "app": "porsche",
+ "group": "porsche",
+ "sha": "cfeeb373854a03c85f2460e0b3eb94517c04b08e",
+ "date": "2026-12-18",
+ "pr": "4979",
+ "title": "Canvas: animate a sidebar only when the user opens or closes it (#4979)",
+ "label": 0,
+ "source": "changeset",
+ "confidence": 0.6,
+ "evidence": "- `Canvas` (🧪Experimental): a sidebar opens and closes without an animation when the application changes\n  `sidebar-start-open` or `sidebar-end-open` on its own, e.g. after the page has loaded or when the viewport width\n  crosses 1000px. It is animated as before after a click within the canvas or w"
+}

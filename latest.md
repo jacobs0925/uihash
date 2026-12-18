@@ -1,9 +1,9 @@
-### uihash learn · round 443 · 2026-12-18 06:53 UTC
+### uihash learn · round 444 · 2026-12-18 07:13 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 613 |
+| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 614 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -11,7 +11,7 @@
 | primerate | 1624 | +0 | 48 | 109 | 24 | 1443 | 85 |
 | heartlines | 2568 | +0 | 172 | 217 | 37 | 2142 | 2 |
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
-| primer-react | 212 | +1 | 13 | 76 | 7 | 116 | 0 |
+| primer-react | 212 | +0 | 13 | 76 | 7 | 116 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 10 |
 | primer-brand | 120 | +0 | 2 | 61 | 31 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 111 |

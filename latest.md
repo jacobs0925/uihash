@@ -1,9 +1,9 @@
-### uihash learn · round 440 · 2026-12-17 19:41 UTC
+### uihash learn · round 441 · 2026-12-18 01:01 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 608 |
+| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 610 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -13,7 +13,7 @@
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 211 | +0 | 13 | 75 | 7 | 116 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 10 |
-| primer-brand | 119 | +0 | 2 | 61 | 30 | 26 | 0 |
+| primer-brand | 120 | +1 | 2 | 61 | 31 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 111 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 12 |
 | gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 22 |

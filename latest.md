@@ -1,9 +1,9 @@
-### uihash learn · round 445 · 2026-12-18 13:05 UTC
+### uihash learn · round 446 · 2026-12-18 13:21 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 616 |
+| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 617 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -23,7 +23,7 @@
 | spectrum-web-components-2nd-gen | 54 | +0 | 1 | 14 | 12 | 27 | 2 |
 | spectrum-web-components | 18 | +0 | 0 | 11 | 0 | 7 | 1 |
 | metabase | 91 | +0 | 1 | 26 | 19 | 45 | 7 |
-| porsche | 51 | +2 | 0 | 40 | 1 | 10 | 0 |
+| porsche | 51 | +0 | 0 | 40 | 1 | 10 | 0 |
 
 Held out of training and judged on: 69 regressions, 364 intended changes, 71 mixed. Trained on 1868 labelled commits, no synthetic PRs.
 

@@ -1,0 +1,48 @@
+{
+ "repo": "primer-brand",
+ "sha": "d00ead5b08f6c54c9f47df8a4b1059f8bbfa9ff4",
+ "parent": "18d81c83875b50eff67fbe864f6345a76b01a6c6",
+ "date": "2026-12-18",
+ "subject": "Dark mode form control updates + contact recipes (#1556)",
+ "pr": "1556",
+ "components": [
+  "SubdomainNavBar",
+  "forms",
+  "recipes"
+ ],
+ "files": [
+  ".changeset/centered-subdomain-navbar.md",
+  ".changeset/quiet-dark-control-borders.md",
+  "apps/storybook/static/locales/de/ContactForm.json",
+  "apps/storybook/static/locales/en/ContactForm.json",
+  "apps/storybook/static/locales/es/ContactForm.json",
+  "apps/storybook/static/locales/fr/ContactForm.json",
+  "apps/storybook/static/locales/ja/ContactForm.json",
+  "apps/storybook/static/locales/pt-BR/ContactForm.json",
+  "packages/design-tokens/src/tokens/functional/components/control/colors.js",
+  "packages/e2e/scripts/playwright/playwright.generate-tests.ts",
+  "packages/react/src/SubdomainNavBar/SubdomainNavBar.module.css",
+  "packages/react/src/forms/Select/Select.module.css",
+  "packages/react/src/forms/TextInput/TextInput.module.css",
+  "packages/react/src/forms/Textarea/Textarea.module.css",
+  "packages/react/src/recipes/ContactForm/ContactForm.module.css",
+  "packages/react/src/recipes/ContactForm/ContactForm.module.css.d.ts",
+  "packages/react/src/recipes/ContactForm/ContactForm.stories.tsx",
+  "packages/react/src/recipes/ContactForm/ContactForm.visual.spec.ts",
+  "packages/react/src/recipes/ContactForm/ContactForm.visual.spec.ts-snapshots/Visual-Comparison-ContactForm-ContactForm-Default-1-darwin.png",
+  "packages/react/src/recipes/ContactForm/ContactForm.visual.spec.ts-snapshots/Visual-Comparison-ContactForm-Mobile-viewport-test-for-Narrow-ContactForm-Narrow-1-darwin.png",
+  "packages/react/src/recipes/ContactForm/ContactForm.visual.spec.ts-snapshots/Visual-Comparison-ContactForm-Tablet-viewport-test-for-Tablet-ContactForm-Tablet-1-darwin.png",
+  "packages/react/src/recipes/GitHubResources/shared/PhoneInput/PhoneInput.module.css",
+  "packages/react/src/recipes/GitHubResources/shared/SearchableSelector/SearchableSelector.module.css"
+ ],
+ "snapshotsUpdated": [
+  "packages/react/src/recipes/ContactForm/ContactForm.visual.spec.ts-snapshots/Visual-Comparison-ContactForm-ContactForm-Default-1-darwin.png",
+  "packages/react/src/recipes/ContactForm/ContactForm.visual.spec.ts-snapshots/Visual-Comparison-ContactForm-Mobile-viewport-test-for-Narrow-ContactForm-Narrow-1-darwin.png",
+  "packages/react/src/recipes/ContactForm/ContactForm.visual.spec.ts-snapshots/Visual-Comparison-ContactForm-Tablet-viewport-test-for-Tablet-ContactForm-Tablet-1-darwin.png"
+ ],
+ "changeset": "---\n'@primer/react-brand': patch\n'@primer/brand-css': patch\n---\n\nFixed `SubdomainNavBar` so its content is centered at a maximum width of 1280px when `fullWidth` is `false`.\n\n---\n'@primer/brand-primitives': patch\n'@primer/react-brand': patch\n'@primer/brand-css': patch\n---\n\nUpdated form control states in `TextInput`, `Select` and `Textarea` to match the latest designs.\n\n- Default borders now use `--brand-color-border-default` in light mode. Dark mode uses `gray-3`, which meets 3:1 contrast against the control and surrounding canvas.\n- Added a hover border colour, using the new `--brand-control-color-border-hover` token.\n- Added a subtle error background, using the new `--brand-control-color-canvas-error` token.\n- Updated the disabled border, background and text colours. The text colour changes in dark mode only.\n- Fixed `TextInput` and `Textarea` ignoring `--brand-control-color-border-disabled`.\n- Fixed a gap between the border and the background at the corners of `TextInput`, `Textarea` and `Select`, visible when the control has a tinted background.\n",
+ "recipe": 1,
+ "stories": 63,
+ "findings": 13,
+ "ms": 294164
+}

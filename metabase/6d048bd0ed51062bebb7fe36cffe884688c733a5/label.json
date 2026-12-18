@@ -1,0 +1,12 @@
+{
+ "app": "metabase",
+ "group": "metabase",
+ "sha": "6d048bd0ed51062bebb7fe36cffe884688c733a5",
+ "date": "2026-12-18",
+ "pr": "90295",
+ "title": "Redesign Badge: tinted light variant, new sizes, category colors (#90295)",
+ "label": 0,
+ "source": "baseline-update",
+ "confidence": 0.7,
+ "evidence": "5 visual-test baselines updated"
+}

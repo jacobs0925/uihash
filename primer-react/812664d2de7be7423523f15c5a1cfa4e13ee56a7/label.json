@@ -1,0 +1,12 @@
+{
+ "app": "primer-react",
+ "group": "primer-react",
+ "sha": "812664d2de7be7423523f15c5a1cfa4e13ee56a7",
+ "date": "2026-12-18",
+ "pr": "9184",
+ "title": "fix(datatable): wrap header actions at narrow widths (#9184)",
+ "label": 0,
+ "source": "changeset",
+ "confidence": 0.6,
+ "evidence": "DataTable: Keep header actions in view at narrow widths."
+}

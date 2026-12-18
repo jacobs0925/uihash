@@ -1,0 +1,22 @@
+{
+ "repo": "primer-react",
+ "sha": "812664d2de7be7423523f15c5a1cfa4e13ee56a7",
+ "parent": "dbe3fa48aa2736dba50d93638ae3e1d4a0d95d5b",
+ "date": "2026-12-18",
+ "subject": "fix(datatable): wrap header actions at narrow widths (#9184)",
+ "pr": "9184",
+ "components": [
+  "DataTable"
+ ],
+ "files": [
+  ".changeset/datatable-reflow-header-actions.md",
+  "e2e/components/DataTable.test.ts",
+  "packages/react/src/DataTable/Table.module.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "---\n'@primer/react': patch\n---\n\nDataTable: Keep header actions in view at narrow widths.\n",
+ "recipe": 1,
+ "stories": 72,
+ "findings": 1,
+ "ms": 188253
+}

@@ -1,0 +1,20 @@
+{
+ "repo": "primer-react",
+ "sha": "8257ccf5901586885a9926b06b85a0addca652cc",
+ "parent": "b24552a68f52ce7fccaedad9226176e6385fd719",
+ "date": "2026-12-18",
+ "subject": "fix(LabelGroup): keep resizable story container within the viewport (#9191)",
+ "pr": "9191",
+ "components": [
+  "LabelGroup"
+ ],
+ "files": [
+  "packages/react/src/LabelGroup/LabelGroup.stories.module.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 1,
+ "ms": 51915
+}

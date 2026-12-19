@@ -1,0 +1,21 @@
+{
+ "repo": "primer-react",
+ "sha": "3bb1fe1ff7a3cd1ecc16635513ae53eb8b70412b",
+ "parent": "619ff9c197b4c09d130fcbce59b339588db10af3",
+ "date": "2026-12-18",
+ "subject": "keep the anchored overlay story heading visible (#9150)",
+ "pr": "9150",
+ "components": [
+  "AnchoredOverlay"
+ ],
+ "files": [
+  "e2e/components/AnchoredOverlay.test.ts",
+  "packages/react/src/AnchoredOverlay/AnchoredOverlay.features.stories.module.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 66,
+ "findings": 2,
+ "ms": 138821
+}

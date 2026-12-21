@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "bfa9aaacf1767487f5e3a7f3d18755bad15c8698",
+ "parent": "d1c66cd44b9069cf863bc7de66eeb76a15ee3eae",
+ "date": "2026-12-20",
+ "subject": "Redesign why we're different with editorial cards and text examples",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/landing/LandingPage.tsx",
+  "src/components/ui/timeline.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 75806
+}

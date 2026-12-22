@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "da1829905cba4c708acab4e70f47ccc036646008",
+ "parent": "cd9e75c8f2574095045eaeb73389d0ef033b92c0",
+ "date": "2026-12-22",
+ "subject": "Fit four-message Kai demonstrations on one product tile",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/studio/HeartlinesProductShot.tsx",
+  "src/components/studio/product-shot.css",
+  "src/lib/socialPosts.test.ts",
+  "src/lib/socialPosts.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 65747
+}

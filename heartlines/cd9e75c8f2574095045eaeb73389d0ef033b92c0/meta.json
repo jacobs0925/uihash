@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "cd9e75c8f2574095045eaeb73389d0ef033b92c0",
+ "parent": "b88b158b195cbed528bdf81a5ae7f2dcb9967aca",
+ "date": "2026-12-22",
+ "subject": "Make product shot downloads wait for Kai's portrait and match the preview text",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/studio/HeartlinesProductShot.tsx",
+  "src/pages/Studio.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 72831
+}

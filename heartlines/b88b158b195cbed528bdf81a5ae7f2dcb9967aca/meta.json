@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "b88b158b195cbed528bdf81a5ae7f2dcb9967aca",
+ "parent": "3e148f485c50e87f597d52ea5bd9fab605de715b",
+ "date": "2026-12-22",
+ "subject": "Use authentic full-screen chat for Instagram product demonstrations",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/studio/HeartlinesProductShot.tsx",
+  "src/components/studio/PostCanvas.tsx",
+  "src/components/studio/product-shot.css",
+  "src/lib/postImageFonts.ts",
+  "src/lib/socialPosts.test.ts",
+  "src/lib/socialPosts.ts",
+  "src/pages/Studio.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 8,
+ "ms": 107855
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f3aaf4f09d6840ea6330b6b8125d8593d9a467c8",
+ "date": "2026-09-11",
+ "pr": null,
+ "title": "Compact the landing hero so it reads as one clean viewport band.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 863 later commits"
+}

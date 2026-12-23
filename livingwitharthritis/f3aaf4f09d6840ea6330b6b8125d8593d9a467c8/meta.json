@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f3aaf4f09d6840ea6330b6b8125d8593d9a467c8",
+ "parent": "c6d69fbecc73ccbd6be4e47c9329b9844f0ba4c9",
+ "date": "2026-09-11",
+ "subject": "Compact the landing hero so it reads as one clean viewport band.",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/OAHero.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 14,
+ "ms": 183219
+}

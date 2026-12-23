@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "5fc6747423e65209dcf350a400c72bc6af12d68d",
+ "parent": "374b81641ea5aa425bd16b737c5f38d8a2e718be",
+ "date": "2026-12-23",
+ "subject": "Reveal signup password when email contains an at-sign",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/landing/SignUpModal.test.tsx",
+  "src/components/landing/SignUpModal.tsx",
+  "src/pages/Auth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 0,
+ "ms": 70094
+}

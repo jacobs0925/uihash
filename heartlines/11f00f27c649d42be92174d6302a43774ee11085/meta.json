@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "11f00f27c649d42be92174d6302a43774ee11085",
+ "parent": "ae0f9bb2a35a48ba1e94a05edca3a30699cf646a",
+ "date": "2026-12-23",
+ "subject": "Tighten Instagram preview spacing and soften secondary details",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/InstagramLanding.tsx",
+  "src/pages/instagram-landing.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 11,
+ "ms": 78559
+}

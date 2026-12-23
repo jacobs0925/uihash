@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "b88b158b195cbed528bdf81a5ae7f2dcb9967aca",
+ "date": "2026-12-22",
+ "pr": null,
+ "title": "Use authentic full-screen chat for Instagram product demonstrations",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "user-select: ∅ → none undone by e0c5b01a \"Fast Visual Edit\""
+}

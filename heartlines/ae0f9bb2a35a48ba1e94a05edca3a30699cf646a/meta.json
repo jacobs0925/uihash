@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "ae0f9bb2a35a48ba1e94a05edca3a30699cf646a",
+ "parent": "160455fb6a0d1b39e6b0ff805a95590da9210635",
+ "date": "2026-12-23",
+ "subject": "Fast Visual Edit",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/LandingPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 57668
+}

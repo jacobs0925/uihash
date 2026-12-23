@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "3f12237b4ae0cb3bcc3a8b2adbe3a9e2fc90230c",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Align Instagram and authentication with heartlines homepage identity",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "display: block → flex undone by 4e1090ab \"Refine the /ig page: new headline and subhead, quieter preview conversation, full-width starter rows, restrained button\"; background-size: ∅ → auto undone by 4e1090ab \"Refine the /ig page: new headline and subhead, quieter preview conversation, full-width starter rows, restrained button\"; background-image: linear-gradient(135deg, rgb(244, 156, 124), rgb(236, 122, 81)) → linear-gradient(135deg, rgb(236, 122, 81) 0%, rgb(255, 102, 127) 100%) undone by 4e1090ab \"Refine the /ig page: new headline and subhead, quieter preview conversation, full-width starter rows, restrained button\""
+}

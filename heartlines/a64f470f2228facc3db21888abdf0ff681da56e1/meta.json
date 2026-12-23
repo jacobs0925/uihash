@@ -1,0 +1,40 @@
+{
+ "repo": "heartlines",
+ "sha": "a64f470f2228facc3db21888abdf0ff681da56e1",
+ "parent": "4686fb84ab3fdc2d0e149b4b4991390de1790a8d",
+ "date": "2026-12-23",
+ "subject": "Sign in with an emailed six-digit code, password kept as an option",
+ "components": [
+  "components",
+  "contexts",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/sign-in-with-an-emailed-code-password-kept-as-an-option-2026-12-23.md",
+  "AGENTS.md",
+  "roadmap.md",
+  "src/components/account/AccountSecurity.tsx",
+  "src/components/auth/EmailCodeStep.test.tsx",
+  "src/components/auth/EmailCodeStep.tsx",
+  "src/components/landing/SignUpModal.test.tsx",
+  "src/components/landing/SignUpModal.tsx",
+  "src/contexts/AuthContext.tsx",
+  "src/index.css",
+  "src/lib/emailCode.test.ts",
+  "src/lib/emailCode.ts",
+  "src/pages/Auth.tsx",
+  "src/pages/AuthCallback.tsx",
+  "supabase/functions/delete-account/index.ts",
+  "supabase/functions/send-auth-email/_templates/email-confirmation.tsx",
+  "supabase/functions/send-auth-email/_templates/magic-link.tsx",
+  "supabase/functions/send-auth-email/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 13,
+ "ms": 83042
+}

@@ -1,0 +1,31 @@
+{
+ "repo": "heartlines",
+ "sha": "6b6ef66b4c565fbbc4525d4f4a52ba4bead0ae21",
+ "parent": "e0c5b01a6d2f28ce523726424e5777b8f20ccba4",
+ "date": "2026-12-23",
+ "subject": "Add Instagram entry page at /ig with draft-only starter prompts and consent-gated campaign events",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".lovable/events.json",
+  "AGENTS.md",
+  "roadmap.md",
+  "src/App.tsx",
+  "src/components/chat/AIChatInput.test.tsx",
+  "src/components/chat/AIChatInput.tsx",
+  "src/lib/igEntry.test.ts",
+  "src/lib/igEntry.ts",
+  "src/pages/AuthCallback.tsx",
+  "src/pages/InstagramLanding.tsx",
+  "src/pages/instagram-landing.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 66024
+}

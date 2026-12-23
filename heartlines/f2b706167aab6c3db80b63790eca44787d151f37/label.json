@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "f2b706167aab6c3db80b63790eca44787d151f37",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Polish the /ig page: headline hierarchy, shorter subhead, privacy link under the button, tappable preview card, third starter updated",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 9 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "374b81641ea5aa425bd16b737c5f38d8a2e718be",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Temporarily hide unavailable Google sign-in and keep email signup",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text-align: start → ∅ undone by a64f470f \"Sign in with an emailed six-digit code, password kept as an option\"; line-height: 1.6 → ∅ undone by a64f470f \"Sign in with an emailed six-digit code, password kept as an option\"; font-size: 16px → ∅ undone by a64f470f \"Sign in with an emailed six-digit code, password kept as an option\""
+}

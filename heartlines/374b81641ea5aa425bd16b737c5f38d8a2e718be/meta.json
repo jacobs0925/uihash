@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "374b81641ea5aa425bd16b737c5f38d8a2e718be",
+ "parent": "8b395c2ec96d35f6c0cf9fb9d8c4986c149e5f33",
+ "date": "2026-12-23",
+ "subject": "Temporarily hide unavailable Google sign-in and keep email signup",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/auth/GoogleSignInButton.tsx",
+  "src/components/landing/SignUpModal.test.tsx",
+  "src/components/landing/SignUpModal.tsx",
+  "src/pages/Auth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 4,
+ "ms": 71723
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "4e1090ab3fb5ae29061c85f6185c8fcb0db4ec31",
+ "parent": "ac4136624b3c00de262a3563ba488921c0f408ec",
+ "date": "2026-12-23",
+ "subject": "Refine the /ig page: new headline and subhead, quieter preview conversation, full-width starter rows, restrained button",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/components/chat/AIChatInput.test.tsx",
+  "src/lib/igEntry.test.ts",
+  "src/lib/igEntry.ts",
+  "src/pages/InstagramLanding.tsx",
+  "src/pages/instagram-landing.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 47,
+ "ms": 96818
+}

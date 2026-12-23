@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "6fec671d5d13a47458f7707161a80cf03e32fa1f",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Let visitors build their profile before signing up and show the sign-up pop-up on the chat screen",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 22 later commits"
+}

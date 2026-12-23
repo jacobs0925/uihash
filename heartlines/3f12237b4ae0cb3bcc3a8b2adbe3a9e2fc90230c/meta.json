@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "3f12237b4ae0cb3bcc3a8b2adbe3a9e2fc90230c",
+ "parent": "7b5e215bf6e3ca6aef912bc848f645ba54fcaf71",
+ "date": "2026-12-23",
+ "subject": "Align Instagram and authentication with heartlines homepage identity",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/landing/SignUpModal.tsx",
+  "src/index.css",
+  "src/pages/Auth.tsx",
+  "src/pages/AuthCallback.tsx",
+  "src/pages/InstagramLanding.tsx",
+  "src/pages/instagram-landing.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 10,
+ "ms": 86970
+}

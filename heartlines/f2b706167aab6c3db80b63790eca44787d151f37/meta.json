@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "f2b706167aab6c3db80b63790eca44787d151f37",
+ "parent": "4e1090ab3fb5ae29061c85f6185c8fcb0db4ec31",
+ "date": "2026-12-23",
+ "subject": "Polish the /ig page: headline hierarchy, shorter subhead, privacy link under the button, tappable preview card, third starter updated",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/lib/igEntry.test.ts",
+  "src/lib/igEntry.ts",
+  "src/pages/InstagramLanding.tsx",
+  "src/pages/instagram-landing.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 26,
+ "ms": 116957
+}

@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "139a445d3b071832e56a7e40790dc4be0737bea2",
+ "parent": "5c258b696a8247b0ba92acb2a372b1d343f15095",
+ "date": "2026-12-23",
+ "subject": "Fast Visual Edit",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/SignUpModal.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 8,
+ "ms": 82802
+}

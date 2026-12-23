@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "8b395c2ec96d35f6c0cf9fb9d8c4986c149e5f33",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Simplify sign-up with Google and an email-first password step",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 19 later commits"
+}

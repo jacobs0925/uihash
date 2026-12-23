@@ -1,0 +1,42 @@
+{
+ "repo": "heartlines",
+ "sha": "6fec671d5d13a47458f7707161a80cf03e32fa1f",
+ "parent": "ab9bfad7c64db6debe36cc549fa5d20e6ff17e54",
+ "date": "2026-12-23",
+ "subject": "Let visitors build their profile before signing up and show the sign-up pop-up on the chat screen",
+ "components": [
+  "components",
+  "hooks",
+  "pages"
+ ],
+ "files": [
+  "AGENTS.md",
+  "roadmap.md",
+  "src/components/auth/AuthGuard.tsx",
+  "src/components/auth/ProgressiveAccessWrapper.tsx",
+  "src/components/chat/ChatInputSection.tsx",
+  "src/components/landing/HeroPhoneScroll.tsx",
+  "src/components/landing/HowItWorksSwipe.tsx",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/landing/SignUpModal.tsx",
+  "src/components/new-personal-questionnaire/index.tsx",
+  "src/components/profile/PartnerProfileManager.tsx",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/components/ui/dialog.tsx",
+  "src/hooks/useDashboardModalHandlers.tsx",
+  "src/hooks/useDashboardModals.tsx",
+  "src/hooks/useProfileStoreV2.tsx",
+  "src/hooks/useProgressiveAccess.tsx",
+  "src/lib/guestProfile.test.ts",
+  "src/lib/guestProfile.ts",
+  "src/pages/AuthCallback.tsx",
+  "src/pages/Dashboard.tsx",
+  "src/pages/Mission.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 16,
+ "ms": 123421
+}

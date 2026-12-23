@@ -1,0 +1,26 @@
+{
+ "repo": "heartlines",
+ "sha": "8b395c2ec96d35f6c0cf9fb9d8c4986c149e5f33",
+ "parent": "b34aa7b5c94923f83dc133cdc1f19a834ae45212",
+ "date": "2026-12-23",
+ "subject": "Simplify sign-up with Google and an email-first password step",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/auth/GoogleSignInButton.tsx",
+  "src/components/landing/SignUpModal.test.tsx",
+  "src/components/landing/SignUpModal.tsx",
+  "src/index.css",
+  "src/pages/Auth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 29,
+ "ms": 147997
+}

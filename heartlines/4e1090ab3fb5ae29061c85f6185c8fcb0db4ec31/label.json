@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "4e1090ab3fb5ae29061c85f6185c8fcb0db4ec31",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Refine the /ig page: new headline and subhead, quieter preview conversation, full-width starter rows, restrained button",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 10 later commits"
+}

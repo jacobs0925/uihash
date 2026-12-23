@@ -1,9 +1,9 @@
-### uihash learn · round 469 · 2026-12-23 06:51 UTC
+### uihash learn · round 470 · 2026-12-23 12:50 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 652 |
+| livingwitharthritis | 570 | +0 | 115 | 286 | 83 | 86 | 653 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -12,7 +12,7 @@
 | heartlines | 2575 | +0 | 172 | 219 | 37 | 2147 | 2 |
 | dapsiwow | 939 | +0 | 129 | 159 | 30 | 621 | 103 |
 | primer-react | 215 | +0 | 13 | 76 | 9 | 117 | 0 |
-| eui | 109 | +0 | 3 | 21 | 41 | 44 | 10 |
+| eui | 109 | +0 | 3 | 21 | 41 | 44 | 11 |
 | primer-brand | 121 | +0 | 2 | 61 | 32 | 26 | 0 |
 | siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 113 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 12 |

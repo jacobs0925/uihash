@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5f89dc67bf3d24975a9ee1b4c95afb9ff47fbccf",
+ "parent": "033b4a0a69a3268677064aa8666ac5452a3a164d",
+ "date": "2026-09-15",
+ "subject": "Gold-pass SEO champions 16–20 and ship research fund creative draft.",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "docs/RESEARCH-FUND-CAMPAIGN-CREATIVE.md",
+  "src/data/topicClusters.ts",
+  "src/pages/conditions/HipArthritis.tsx",
+  "src/pages/conditions/RheumatoidArthritis.tsx",
+  "src/pages/guides/CanExerciseMakeOsteoarthritisWorse.tsx",
+  "src/pages/guides/ShoulderPainRelief.tsx",
+  "src/pages/pillar/PainkillersNsaidsGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 16,
+ "ms": 130339
+}

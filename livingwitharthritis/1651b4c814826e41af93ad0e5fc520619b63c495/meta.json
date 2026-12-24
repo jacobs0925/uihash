@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1651b4c814826e41af93ad0e5fc520619b63c495",
+ "parent": "3ac1e284182b7875333a6d35f8624960baa5fc65",
+ "date": "2026-09-15",
+ "subject": "Ship Phase 1 Week-1 homepage trust, a11y foundations and hub aggregators.",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/strategy/WEEK1-SHIP-NOTES.md",
+  "scripts/prerender-routes.mjs",
+  "src/App.tsx",
+  "src/components/Footer.tsx",
+  "src/components/Header.tsx",
+  "src/components/landing/ContactSection.tsx",
+  "src/components/landing/HomeQuickPathways.tsx",
+  "src/components/landing/HomeToolsBand.tsx",
+  "src/components/landing/HomeTrustStrip.tsx",
+  "src/components/landing/HomeZakatLink.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/pages/HealthcareProfessionals.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/ResourceCentre.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 16,
+ "ms": 200254
+}

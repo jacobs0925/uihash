@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "1651b4c814826e41af93ad0e5fc520619b63c495",
+ "date": "2026-09-15",
+ "pr": null,
+ "title": "Ship Phase 1 Week-1 homepage trust, a11y foundations and hub aggregators.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 830 later commits"
+}

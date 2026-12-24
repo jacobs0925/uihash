@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3ce2aa03f537f01d70dbbda4c5434fb97d0b1fc6",
+ "parent": "6bcfc9102327f9bfdd9218c4dcaf6e41ed96b09d",
+ "date": "2026-09-14",
+ "subject": "Gold-pass SEO champions 11–15 and ship M2 social/clinical packs.",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/CLINICAL-REVIEW-CHECKLIST.md",
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "docs/SOCIAL-CADENCE-SOPS.md",
+  "src/pages/DietHub.tsx",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/WaitingListHelp.tsx",
+  "src/pages/guides/DisabilitySupport.tsx",
+  "src/pages/pillar/SteroidsGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 6,
+ "ms": 109851
+}

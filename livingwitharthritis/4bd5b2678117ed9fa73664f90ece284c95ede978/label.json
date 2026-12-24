@@ -5,8 +5,8 @@
  "date": "2026-08-27",
  "pr": null,
  "title": "Phase A: Strip all NHS references (Option A) - 59 replacements across 43 files. Also added 10000 keywords + improvement roadmap",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 1034 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Hip osteoarthritis is one of the most co\" → \"Hip osteoarthritis is one of the most co\" undone by 5f89dc67 \"Gold-pass SEO champions 16–20 and ship research fund creative draft.\"; text: \"Hip osteoarthritis is one of the most co\" → \"Hip osteoarthritis is one of the most co\" undone by 5f89dc67 \"Gold-pass SEO champions 16–20 and ship research fund creative draft.\"; text: \"Hip osteoarthritis is one of the most co\" → \"Hip osteoarthritis is one of the most co\" undone by 5f89dc67 \"Gold-pass SEO champions 16–20 and ship research fund creative draft.\""
 }

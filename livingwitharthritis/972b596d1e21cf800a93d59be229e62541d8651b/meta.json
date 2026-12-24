@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "972b596d1e21cf800a93d59be229e62541d8651b",
+ "parent": "85344863033490d215f2999fcf5ce5b9fd2ca5a9",
+ "date": "2026-10-29",
+ "subject": "Remove Supabase client/config/dependency re-added by Lovable (#294)",
+ "pr": "294",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".env.development",
+  ".github/workflows/lint-and-test.yml",
+  ".github/workflows/tests.yml",
+  ".gitignore",
+  "bun.lock",
+  "package-lock.json",
+  "package.json",
+  "src/components/SeoDefaults.tsx",
+  "src/integrations/supabase/client.ts",
+  "src/integrations/supabase/previewAuthStorage.ts",
+  "src/integrations/supabase/types.ts",
+  "src/pages/__tests__/BlogPost.test.tsx",
+  "supabase/config.toml"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53561
+}

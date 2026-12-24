@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3759f4127962f69d855fc7315e252ee87efa3d01",
+ "parent": "fe6ee1b2657b031d2fb950df94bf75bc430dfd66",
+ "date": "2026-10-18",
+ "subject": "Improve supporter intent metadata and volunteer measurement",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/ga-events.ts",
+  "src/pages/WaysToHelp.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 52158
+}

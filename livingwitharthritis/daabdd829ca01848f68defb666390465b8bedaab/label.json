@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "daabdd829ca01848f68defb666390465b8bedaab",
+ "date": "2026-10-13",
+ "pr": "188",
+ "title": "Add site-wide daily clinical review commitment banner (#188)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 699 later commits"
+}

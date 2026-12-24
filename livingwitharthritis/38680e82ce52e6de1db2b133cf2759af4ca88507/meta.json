@@ -1,0 +1,33 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "38680e82ce52e6de1db2b133cf2759af4ca88507",
+ "parent": "4a32c53b229b46f922aa8a6f907e79c0fc01cd3d",
+ "date": "2026-09-25",
+ "subject": "feat(home): customer-first hero, visitor-job router and trust strip (#91)",
+ "pr": "91",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/CUSTOMER-FIRST.md",
+  "index.html",
+  "src/components/Header.tsx",
+  "src/components/MobileNextStepBar.tsx",
+  "src/components/SiteAnnouncementBanner.tsx",
+  "src/components/landing/HomeJobRouter.tsx",
+  "src/components/landing/HomeQuickPathways.tsx",
+  "src/components/landing/HomeTrustStrip.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/HomeJobRouter.test.tsx",
+  "src/components/landing/__tests__/HomeQuickPathways.test.tsx",
+  "src/components/landing/homeJobs.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 36,
+ "ms": 162361
+}

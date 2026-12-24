@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7189cee1dc1c94ba97277871c21a10f959877d60",
+ "parent": "1a88670d0b93e459914b6268c345158ad6150c53",
+ "date": "2026-10-11",
+ "subject": "Fix analytics URL privacy and truthful clinical review defaults; add enterprise SEO audit (#172)",
+ "pr": "172",
+ "components": [
+  "App.tsx",
+  "components"
+ ],
+ "files": [
+  "docs/seo/enterprise-2026-10-11/README.md",
+  "docs/seo/enterprise-2026-10-11/built-site-summary.json",
+  "docs/seo/enterprise-2026-10-11/clinical-review-queue.csv",
+  "docs/seo/enterprise-2026-10-11/ga4-report-definitions.json",
+  "docs/seo/enterprise-2026-10-11/historical-gsc-quick-wins.csv",
+  "docs/seo/enterprise-2026-10-11/live-foundations.json",
+  "docs/seo/enterprise-2026-10-11/live-page-summary.json",
+  "docs/seo/enterprise-2026-10-11/verification.json",
+  "index.html",
+  "src/App.tsx",
+  "src/components/EngagementTracker.tsx",
+  "src/components/landing/ImpactProgressBand.tsx",
+  "src/components/landing/InteractiveStartPath.tsx",
+  "src/data/libraryReview.ts",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/analytics-monitor.test.ts",
+  "src/lib/__tests__/analytics-url.test.ts",
+  "src/lib/analytics-monitor.ts",
+  "src/lib/analytics-url.ts",
+  "src/lib/analytics.ts",
+  "src/pages/__tests__/LibraryTopic.review-status.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 42297
+}

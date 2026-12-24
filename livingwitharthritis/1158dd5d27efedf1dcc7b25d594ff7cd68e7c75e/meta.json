@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1158dd5d27efedf1dcc7b25d594ff7cd68e7c75e",
+ "parent": "5776614ea3b54f25212d619b11d3b2c751a9aad2",
+ "date": "2026-09-21",
+ "subject": "M1: checker→email CTA + FAQ hub customer-job CRO (#68)",
+ "pr": "68",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "src/components/tools/SymptomQuiz.tsx",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/lib/__tests__/checker-faq-email-cro.test.ts",
+  "src/pages/FAQ.tsx",
+  "src/pages/SymptomChecker.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 7,
+ "ms": 59032
+}

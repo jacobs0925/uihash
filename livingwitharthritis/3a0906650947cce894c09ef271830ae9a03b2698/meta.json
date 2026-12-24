@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3a0906650947cce894c09ef271830ae9a03b2698",
+ "parent": "9352f8b8793c81d8b0b3ee71827b66a5fe49b152",
+ "date": "2026-09-24",
+ "subject": "seo: strengthen internal links to knee OA and free-resources guides (#83)",
+ "pr": "83",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/CrossLinkBanner.tsx",
+  "src/components/landing/HomeQuickPathways.tsx",
+  "src/components/landing/InteractiveStartPath.tsx",
+  "src/components/landing/__tests__/HomeQuickPathways.test.tsx",
+  "src/components/landing/__tests__/InteractiveStartPath.test.tsx",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/GuidesHub.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/conditions/Osteoarthritis.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 11,
+ "ms": 86705
+}

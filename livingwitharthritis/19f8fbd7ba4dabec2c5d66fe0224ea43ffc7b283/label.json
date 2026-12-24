@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "19f8fbd7ba4dabec2c5d66fe0224ea43ffc7b283",
+ "date": "2026-10-31",
+ "pr": "327",
+ "title": "Clinical governance: review dates, governance + corrections pages, CI gate, MedicalWebPage publisher (#327)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 613 later commits"
+}

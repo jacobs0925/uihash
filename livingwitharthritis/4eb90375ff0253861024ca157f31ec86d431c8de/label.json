@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4eb90375ff0253861024ca157f31ec86d431c8de",
+ "date": "2026-10-21",
+ "pr": "242",
+ "title": "a11y: fix WCAG 2.2 AA issues found by axe (landmarks, label-in-name, heading order, list roles) (#242)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 668 later commits"
+}

@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1d6b8755718b4021cd518ccd976eafa49897acbb",
+ "parent": "9d747bb6c3d351828335511ae17138b886838702",
+ "date": "2026-10-23",
+ "subject": "Add slim dismissible site-wide GoFundMe donate banner (#260)",
+ "pr": "260",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/Header.tsx",
+  "src/components/SiteDonateBanner.tsx",
+  "src/components/__tests__/SiteDonateBanner.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 169146
+}

@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5cb76bfcfda06fb08c39f5fc2fc6b6d9dbcdf7e4",
+ "parent": "e3c8ac7fa3f8b3c5a8849cbe95889b269fc36f7c",
+ "date": "2026-09-20",
+ "subject": "Visibility sprint: shoes/turmeric gold-pass + customer-job hubs (#51)",
+ "pr": "51",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/.well-known/ai.txt",
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/__tests__/generate-blog-head-data.test.ts",
+  "scripts/blog-head-data.json",
+  "scripts/generate-blog-head-data.mjs",
+  "scripts/indexnow-ping.mjs",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/data/blogArticles.json",
+  "src/data/blogList.json",
+  "src/data/contentStats.generated.json",
+  "src/lib/__tests__/blog-catalog-integrity.test.ts",
+  "src/lib/__tests__/visibility-sprint-shoes-turmeric.test.ts",
+  "src/pages/BenefitsPipHub.tsx",
+  "src/pages/BlogPost.tsx",
+  "src/pages/guides/ArthritisPainRelief.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 28,
+ "ms": 58157
+}

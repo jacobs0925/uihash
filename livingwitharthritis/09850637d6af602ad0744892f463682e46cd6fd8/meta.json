@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "09850637d6af602ad0744892f463682e46cd6fd8",
+ "parent": "4a99d4f13b3877c2837a2651db05423e05c2889b",
+ "date": "2026-10-13",
+ "subject": "Reflect completed expert article reviews and improve homepage exercise/PIP support (#186)",
+ "pr": "186",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "src/components/landing/HomeTopicGuides.tsx",
+  "src/components/landing/HomeTrustStrip.tsx",
+  "src/lib/__tests__/m2-trust-sweep-12-oct.test.ts",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/pages/ExpertArticles.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 7,
+ "ms": 54055
+}

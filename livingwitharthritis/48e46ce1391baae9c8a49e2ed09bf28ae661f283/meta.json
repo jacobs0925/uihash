@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "48e46ce1391baae9c8a49e2ed09bf28ae661f283",
+ "parent": "e0b20a8aae6c58784626a80bcacd923de136c273",
+ "date": "2026-10-11",
+ "subject": "Fix static accessibility landmarks and reduce mobile LCP contention (#170)",
+ "pr": "170",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "docs/backlinko-audit-2026-10-11.md",
+  "index.html",
+  "scripts/static-article-html.mjs",
+  "src/components/landing/OAHero.tsx",
+  "src/index.css",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 36494
+}

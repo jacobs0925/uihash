@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9f834369e8eeaa1ee3d3bee16c611ac9b72a8f0f",
+ "parent": "76463eae9cc6a044dae33a1a8e1933a5ae1fddd0",
+ "date": "2026-10-13",
+ "subject": "Add accessible right-to-left motivational homepage banner (#191)",
+ "pr": "191",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "src/components/landing/MotivationMarquee.tsx",
+  "src/index.css",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 165899
+}

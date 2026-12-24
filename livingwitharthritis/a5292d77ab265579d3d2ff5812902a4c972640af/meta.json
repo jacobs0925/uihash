@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a5292d77ab265579d3d2ff5812902a4c972640af",
+ "parent": "61d1561b0267ca204d4eb8abe7e89f001083837b",
+ "date": "2026-10-29",
+ "subject": "Restore rendering compatibility and working ankle exercise downloads (#293)",
+ "pr": "293",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".github/dependabot.yml",
+  "bun.lock",
+  "e2e/ankle-resource.spec.ts",
+  "package-lock.json",
+  "package.json",
+  "public/resources/ankle-exercise-programme.html",
+  "public/resources/ankle-exercise-programme.pdf",
+  "public/serve.json",
+  "src/pages/exercises/AnkleArthritisExercises.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 5,
+ "ms": 70019
+}

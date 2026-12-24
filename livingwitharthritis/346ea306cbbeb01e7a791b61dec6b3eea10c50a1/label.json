@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "346ea306cbbeb01e7a791b61dec6b3eea10c50a1",
+ "date": "2026-10-28",
+ "pr": "285",
+ "title": "SEO: improve ankle exercise PDF discoverability (#285)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "color: ∅ → rgb(0, 0, 0) undone by a5292d77 \"Restore rendering compatibility and working ankle exercise downloads (#293)\"; font-weight: ∅ → 400 undone by a5292d77 \"Restore rendering compatibility and working ankle exercise downloads (#293)\"; font-style: ∅ → normal undone by a5292d77 \"Restore rendering compatibility and working ankle exercise downloads (#293)\""
+}

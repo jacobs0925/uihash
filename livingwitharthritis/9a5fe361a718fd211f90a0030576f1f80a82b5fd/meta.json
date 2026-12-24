@@ -1,0 +1,35 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9a5fe361a718fd211f90a0030576f1f80a82b5fd",
+ "parent": "e3b8c234d78c49577ac9131117217003267aa954",
+ "date": "2026-10-31",
+ "subject": "Indexing + AEO: hub spotlight links to 331 discovered-not-indexed pages, noindex 25 thin variants (out of sitemap), NHS/NICE answer-first intros + FAQ/HowTo schema for knee, diet, exercises, RA; lift 60 pages to 300+ words (#325)",
+ "pr": "325",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/check-route-words.mjs",
+  "scripts/generate-sitemap.ts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/write-city-hub-html.mjs",
+  "src/components/Footer.tsx",
+  "src/components/HubSpotlight.tsx",
+  "src/data/hub-spotlight.json",
+  "src/data/page-aeo.ts",
+  "src/data/route-noindex.json",
+  "src/pages/CityArthritisPage.tsx",
+  "src/pages/LibraryTopic.tsx",
+  "src/pages/conditions/RheumatoidArthritis.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 10,
+ "ms": 89636
+}

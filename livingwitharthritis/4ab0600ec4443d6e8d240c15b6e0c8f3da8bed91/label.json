@@ -5,8 +5,8 @@
  "date": "2026-09-03",
  "pr": null,
  "title": "Improve mobile layout: no overflow, safer sticky bars.",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 997 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "flex-wrap: nowrap → wrap undone by 38680e82 \"feat(home): customer-first hero, visitor-job router and trust strip (#91)\"; flex-wrap: nowrap → wrap undone by 38680e82 \"feat(home): customer-first hero, visitor-job router and trust strip (#91)\"; flex-wrap: nowrap → wrap undone by 38680e82 \"feat(home): customer-first hero, visitor-job router and trust strip (#91)\""
 }

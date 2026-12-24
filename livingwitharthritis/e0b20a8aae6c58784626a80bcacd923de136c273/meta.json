@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e0b20a8aae6c58784626a80bcacd923de136c273",
+ "parent": "5e0853206c2b16fead7744029b58bb67372937c6",
+ "date": "2026-10-11",
+ "subject": "Connect keyword coverage to complete site search and contextual article links (#169)",
+ "pr": "169",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/seo/keyword-implementation-2026-10-11/README.md",
+  "docs/seo/keyword-implementation-2026-10-11/coverage-summary.json",
+  "package.json",
+  "public/search-index.json",
+  "scripts/audit-built-site.mjs",
+  "scripts/audit-live-pages.py",
+  "scripts/generate-keyword-coverage.mjs",
+  "scripts/generate-search-index.mjs",
+  "scripts/keyword-related-links.mjs",
+  "scripts/static-article-html.mjs",
+  "scripts/tests/keyword-coverage.test.mjs",
+  "src/components/SiteSearch.tsx",
+  "src/components/seo/KeywordRelatedLinks.tsx",
+  "src/content/blog/posts/best-plantar-fasciitis-shoes-women-uk.json",
+  "src/data/keywordRelatedLinks.generated.json",
+  "src/data/keywordSearchAliases.generated.json",
+  "src/data/keywordSearchPages.generated.json",
+  "src/lib/siteSearchCatalog.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 42750
+}

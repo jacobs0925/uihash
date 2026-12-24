@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e3c8ac7fa3f8b3c5a8849cbe95889b269fc36f7c",
+ "parent": "e45d03221d5dcb3cdcea15c5244c109e4a293e41",
+ "date": "2026-09-20",
+ "subject": "Customer-first homepage: help jobs before donate. (#49)",
+ "pr": "49",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/CUSTOMER-FIRST.md",
+  "src/components/landing/HomeQuickPathways.tsx",
+  "src/components/landing/MobileBottomCTA.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/HomeQuickPathways.test.tsx",
+  "src/lib/ga-events.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 20,
+ "ms": 156288
+}

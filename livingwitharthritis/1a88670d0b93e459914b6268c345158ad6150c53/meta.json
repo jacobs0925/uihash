@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1a88670d0b93e459914b6268c345158ad6150c53",
+ "parent": "48e46ce1391baae9c8a49e2ed09bf28ae661f283",
+ "date": "2026-10-11",
+ "subject": "Update homepage hero wording to include arthritis and frailty (#171)",
+ "pr": "171",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/OAHero.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 41915
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a5292d77ab265579d3d2ff5812902a4c972640af",
+ "date": "2026-10-29",
+ "pr": "293",
+ "title": "Restore rendering compatibility and working ankle exercise downloads (#293)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 624 later commits"
+}

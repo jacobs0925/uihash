@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a9eb582e50a34c6e5c66cc07daa61816a679bbcf",
+ "date": "2026-09-28",
+ "pr": "106",
+ "title": "Perf: cut initial JS on home/articles, fix article LCP, compact mobile chrome (#106)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 759 later commits"
+}

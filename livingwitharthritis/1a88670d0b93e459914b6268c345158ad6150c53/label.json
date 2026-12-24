@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "1a88670d0b93e459914b6268c345158ad6150c53",
+ "date": "2026-10-11",
+ "pr": "171",
+ "title": "Update homepage hero wording to include arthritis and frailty (#171)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 718 later commits"
+}

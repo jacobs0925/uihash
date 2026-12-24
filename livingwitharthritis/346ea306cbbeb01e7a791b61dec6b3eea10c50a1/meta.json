@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "346ea306cbbeb01e7a791b61dec6b3eea10c50a1",
+ "parent": "31626d0cee5cad985449a2d5bec440283b41a158",
+ "date": "2026-10-28",
+ "subject": "SEO: improve ankle exercise PDF discoverability (#285)",
+ "pr": "285",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "README.md",
+  "SEO-AI-VISIBILITY-IMPLEMENTATION-PLAN.md",
+  "bun.lock",
+  "package-lock.json",
+  "package.json",
+  "public/resources/ankle-exercise-programme.html",
+  "scripts/audit-built-site.mjs",
+  "scripts/inject-canonicals.mjs",
+  "src/data/exerciseGuides/footAnkleExercisesContent.ts",
+  "src/lib/analytics.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/exercises/AnkleArthritisExercises.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 66214
+}

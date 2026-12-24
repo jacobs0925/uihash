@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "15c15363e64180e618432f6bd396546c4345e33c",
+ "parent": "04599c7e09131345dff4fc6148065ace104d2f7d",
+ "date": "2026-10-13",
+ "subject": "Increase AI visibility signals (#197)",
+ "pr": "197",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/.well-known/ai.txt",
+  "public/ai.txt",
+  "public/answer-engine.json",
+  "public/llms.txt",
+  "public/robots.txt",
+  "public/sitemap.xml",
+  "scripts/generate-sitemap.ts",
+  "scripts/validate-ai-identity.mjs",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/pages/AiHub.tsx",
+  "src/pages/about/AccessibilityForAi.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 5,
+ "ms": 56959
+}

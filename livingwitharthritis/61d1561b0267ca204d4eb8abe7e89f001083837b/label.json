@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "61d1561b0267ca204d4eb8abe7e89f001083837b",
+ "date": "2026-10-29",
+ "pr": "297",
+ "title": "Guide images: branded fallback, lazy/sized body images, image policy check (#297)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 625 later commits"
+}

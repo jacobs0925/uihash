@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "549e6c0cc11feea5429d4ea67a4c2930d44530f2",
+ "parent": "a840b39a3f7b6be519df1caf18146e0a4da88e91",
+ "date": "2026-10-22",
+ "subject": "Add accessible PDF download buttons to blog articles",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "package-lock.json",
+  "package.json",
+  "src/components/BlogPdfDownload.tsx",
+  "src/pages/__tests__/BlogPost.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49821
+}

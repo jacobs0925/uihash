@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "09850637d6af602ad0744892f463682e46cd6fd8",
+ "date": "2026-10-13",
+ "pr": "186",
+ "title": "Reflect completed expert article reviews and improve homepage exercise/PIP support (#186)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 701 later commits"
+}

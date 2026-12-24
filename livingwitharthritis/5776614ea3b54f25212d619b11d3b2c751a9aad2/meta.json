@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5776614ea3b54f25212d619b11d3b2c751a9aad2",
+ "parent": "1f9af03ea57b20ea76d3e80ddeaa014b0552e6b5",
+ "date": "2026-09-21",
+ "subject": "Fix homepage title/H1 to Evidence-Based Health Guides. (#66)",
+ "pr": "66",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "scripts/ai-head-data.json",
+  "src/components/landing/OAHero.tsx",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 42676
+}

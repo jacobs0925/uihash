@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "1158dd5d27efedf1dcc7b25d594ff7cd68e7c75e",
+ "date": "2026-09-21",
+ "pr": "68",
+ "title": "M1: checker→email CTA + FAQ hub customer-job CRO (#68)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 794 later commits"
+}

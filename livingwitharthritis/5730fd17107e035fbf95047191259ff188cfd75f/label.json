@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5730fd17107e035fbf95047191259ff188cfd75f",
+ "date": "2026-09-28",
+ "pr": "105",
+ "title": "Remove dead code, paused pages, unused deps and fabricated donor data (#105)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 760 later commits"
+}

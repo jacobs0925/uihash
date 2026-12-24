@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "74e645b9538a0091dcb1e0930a1ac60d36cc62fd",
+ "parent": "2a4d517c107a7b82b37f0c473726c027d1080b6e",
+ "date": "2026-09-23",
+ "subject": "polish(evening): gold-pass PIP + omega-3 blogs; AEO/a11y/GEO hygiene (#79)",
+ "pr": "79",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "src/components/Header.tsx",
+  "src/components/article/ArticleVoiceover.tsx",
+  "src/data/blog-slugs.generated.json",
+  "src/data/blogArticles.json",
+  "src/data/blogList.json",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/gsc-blog-gold-pass-23-sep-evening.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 152869
+}

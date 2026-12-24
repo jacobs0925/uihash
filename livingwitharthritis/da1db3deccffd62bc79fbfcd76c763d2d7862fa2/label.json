@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "da1db3deccffd62bc79fbfcd76c763d2d7862fa2",
+ "date": "2026-10-02",
+ "pr": "118",
+ "title": "chore: SEO pass for lastmod, broken links and campaign headings (#118)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 748 later commits"
+}

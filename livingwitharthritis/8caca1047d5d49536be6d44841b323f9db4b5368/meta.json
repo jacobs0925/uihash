@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8caca1047d5d49536be6d44841b323f9db4b5368",
+ "parent": "d55c2704c8dc03f19d666e0ceb4f4e221ab269a9",
+ "date": "2026-10-27",
+ "subject": "trust: remove last 'pending clinical review' labels; add 27 Oct review-labelling gate (#286)",
+ "pr": "286",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "ENTERPRISE_WEBSITE_AUDIT.md",
+  "docs/ADDING-A-BLOG-GUIDE.md",
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "docs/M2-FRAILTY-TEMPLATE-TRIAGE.md",
+  "public/ai.txt",
+  "public/llms.txt",
+  "scripts/enterprise-audit.mjs",
+  "src/lib/__tests__/review-labelling-27-oct.test.ts",
+  "src/pages/conditions/Arthritis.tsx",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/HipArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 64705
+}

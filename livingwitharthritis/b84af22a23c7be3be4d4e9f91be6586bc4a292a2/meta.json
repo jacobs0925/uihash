@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b84af22a23c7be3be4d4e9f91be6586bc4a292a2",
+ "parent": "130458e8ad5a87c5d4db3afd24943328d45d1d23",
+ "date": "2026-10-13",
+ "subject": "Keep viewport checks accurate for clipped animation tracks (#193)",
+ "pr": "193",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/index.css",
+  "tests/visual/layout-snapshots.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 35319
+}

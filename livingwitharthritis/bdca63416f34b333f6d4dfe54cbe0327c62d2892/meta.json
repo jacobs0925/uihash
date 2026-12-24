@@ -1,0 +1,37 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "bdca63416f34b333f6d4dfe54cbe0327c62d2892",
+ "parent": "080be3525237e02828107120aea0756112dd28e8",
+ "date": "2026-10-02",
+ "subject": "fix: knee, PIP and flare canonicals for AI visibility (#117)",
+ "pr": "117",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/_redirects",
+  "src/components/CrossLinkBanner.tsx",
+  "src/components/Footer.tsx",
+  "src/components/landing/__tests__/HomeJobRouter.test.tsx",
+  "src/components/landing/homeJobs.ts",
+  "src/data/blogRedirects.ts",
+  "src/data/libraryExpansions.ts",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/__tests__/visibility-sprint-shoes-turmeric.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/ArthritisFlareUps.tsx",
+  "src/pages/BenefitsPipHub.tsx",
+  "src/pages/GuidesHub.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx",
+  "src/pages/resources/FlareActionPlan.tsx",
+  "src/pages/resources/PipEvidenceDiary.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 28,
+ "ms": 87922
+}

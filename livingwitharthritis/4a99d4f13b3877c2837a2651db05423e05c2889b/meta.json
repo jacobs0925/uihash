@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4a99d4f13b3877c2837a2651db05423e05c2889b",
+ "parent": "1407fa60aaf61d33d0018b5c1945c73538b84e0c",
+ "date": "2026-10-13",
+ "subject": "Remove site-wide updating notice from React and crawler-visible HTML (#185)",
+ "pr": "185",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "src/components/Header.tsx",
+  "src/components/SiteAnnouncementBanner.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 166337
+}

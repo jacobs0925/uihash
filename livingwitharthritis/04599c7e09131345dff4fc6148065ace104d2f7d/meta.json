@@ -1,0 +1,42 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "04599c7e09131345dff4fc6148065ace104d2f7d",
+ "parent": "b1d6518edc5772d2928e9fc46adf566231064e3a",
+ "date": "2026-10-13",
+ "subject": "Fix crawl metadata, mobile help navigation and donation tracking (#194)",
+ "pr": "194",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/ci.yml",
+  ".github/workflows/lint-and-test.yml",
+  ".github/workflows/tests.yml",
+  "docs/technical-fixes-2026-10-13.md",
+  "scripts/audit-built-site.mjs",
+  "scripts/inject-canonicals.d.mts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/seo-redirect-map.mjs",
+  "scripts/tests/built-site-audit.test.mjs",
+  "src/components/SeoDefaults.tsx",
+  "src/components/SeoHead.tsx",
+  "src/components/__tests__/SeoDefaults.test.tsx",
+  "src/components/landing/FinalDonateBand.tsx",
+  "src/components/landing/HomeJobRouter.tsx",
+  "src/components/landing/ImpactProgressBand.tsx",
+  "src/components/landing/MobileBottomCTA.tsx",
+  "src/components/landing/__tests__/HomeJobRouter.test.tsx",
+  "src/components/landing/__tests__/MobileBottomCTA.test.tsx",
+  "src/lib/__tests__/host-redirects.test.ts",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/lib/ga-events.ts",
+  "src/pages/SearchPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 48988
+}

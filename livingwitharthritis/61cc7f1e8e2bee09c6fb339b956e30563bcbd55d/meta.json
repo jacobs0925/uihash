@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "61cc7f1e8e2bee09c6fb339b956e30563bcbd55d",
+ "parent": "0637077f479c6819217b0f401af4a2058198bfba",
+ "date": "2026-10-10",
+ "subject": "Keep safety sections and article FAQs visible (#147)",
+ "pr": "147",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/blog-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/best-supplement-for-knee-joint.json",
+  "src/content/blog/posts/tens-machines-arthritis-uk.json",
+  "src/data/contentStats.generated.json",
+  "src/pages/BlogPost.tsx",
+  "src/pages/__tests__/BlogPost.faq-visibility.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 40705
+}

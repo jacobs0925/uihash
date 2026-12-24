@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9a5fe361a718fd211f90a0030576f1f80a82b5fd",
+ "date": "2026-10-31",
+ "pr": "325",
+ "title": "Indexing + AEO: hub spotlight links to 331 discovered-not-indexed pages, noindex 25 thin variants (out of sitemap), NHS/NICE answer-first intros + FAQ/HowTo schema for knee, diet, exercises, RA; lift 60 pages to 300+ words (#325)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 615 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8806f59cc34abb58e3297557384697829efb2394",
+ "date": "2026-09-25",
+ "pr": "94",
+ "title": "Quick wins: fix thin blog HTML root cause, real hub guides, library expansions, meta titles (#94)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 771 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e3995c28de551417bb817e4a875e7f492af26072",
+ "date": "2026-09-29",
+ "pr": "110",
+ "title": "Growth M1: Champions 49–52 gold-pass (29 Sep) (#110)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 755 later commits"
+}

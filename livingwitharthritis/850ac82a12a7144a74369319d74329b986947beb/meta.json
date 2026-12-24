@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "850ac82a12a7144a74369319d74329b986947beb",
+ "parent": "35c7ddd7011f2477ed71a70e3422b075b72cb2dc",
+ "date": "2026-10-04",
+ "subject": "Show the homepage hero text in the first HTML",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "index.html",
+  "public/fonts/Inter.woff2",
+  "src/assets/fonts/Inter.woff2",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/index.css",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 17,
+ "ms": 166580
+}

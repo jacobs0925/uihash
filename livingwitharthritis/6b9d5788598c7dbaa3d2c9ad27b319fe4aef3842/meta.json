@@ -1,0 +1,43 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6b9d5788598c7dbaa3d2c9ad27b319fe4aef3842",
+ "parent": "bbdd3fca4f0dd44ee2f49a6f7bca76fa29dd9e63",
+ "date": "2026-10-11",
+ "subject": "Add condition reading pathways, media sitemap and qualified white-hat SEO maps (#167)",
+ "pr": "167",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".github/workflows/ci.yml",
+  "docs/seo/growth-2026-10-11/100-backlink-prospects.csv",
+  "docs/seo/growth-2026-10-11/100-blog-briefs.csv",
+  "docs/seo/growth-2026-10-11/20-pillar-briefs.csv",
+  "docs/seo/growth-2026-10-11/50-faq-briefs.csv",
+  "docs/seo/growth-2026-10-11/OUTREACH.md",
+  "docs/seo/growth-2026-10-11/README.md",
+  "docs/seo/growth-2026-10-11/built-schema-summary.json",
+  "docs/seo/growth-2026-10-11/internal-link-map.csv",
+  "docs/seo/growth-2026-10-11/keyword-map.csv",
+  "docs/seo/growth-2026-10-11/live-foundations.json",
+  "docs/seo/growth-2026-10-11/summary.json",
+  "package.json",
+  "public/sitemap-images.xml",
+  "public/sitemap-index.xml",
+  "scripts/condition-topic-links.mjs",
+  "scripts/generate-growth-map.mjs",
+  "scripts/generate-media-sitemap.mjs",
+  "scripts/static-article-html.mjs",
+  "scripts/tests/growth-seo.test.mjs",
+  "src/components/blog/ClusterRelatedLinks.tsx",
+  "src/data/__tests__/topicClusters.test.ts",
+  "src/data/conditionTopicClusters.json",
+  "src/data/topicClusters.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44137
+}

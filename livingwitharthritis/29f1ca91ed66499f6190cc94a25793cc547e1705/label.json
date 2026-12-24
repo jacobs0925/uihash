@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "29f1ca91ed66499f6190cc94a25793cc547e1705",
+ "date": "2026-10-13",
+ "pr": "195",
+ "title": "Keep contact action arrows visible before hover (#195)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 693 later commits"
+}

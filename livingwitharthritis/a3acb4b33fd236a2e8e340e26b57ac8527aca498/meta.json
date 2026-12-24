@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a3acb4b33fd236a2e8e340e26b57ac8527aca498",
+ "parent": "98f2ff10e8cdbd792e16bf527f649e4467bbc081",
+ "date": "2026-10-31",
+ "subject": "Visibility: /self-assessment 229→300+ sourced body, /exercise-hub links → /exercises, word gate 250, llms.txt best-page map (#322)",
+ "pr": "322",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/llms.txt",
+  "scripts/check-route-words.mjs",
+  "scripts/data/rendered-bodies.json",
+  "src/components/landing/HomeTopicGuides.tsx",
+  "src/content/blog/posts/prehabilitation-how-pre-op-exercise-speeds-recovery.json",
+  "src/content/blog/posts/strength-training-on-biologics-is-it-safe.json",
+  "src/content/blog/posts/why-exercise-makes-your-arthritis-medication-work-better.json",
+  "src/data/keywords.generated.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 48982
+}

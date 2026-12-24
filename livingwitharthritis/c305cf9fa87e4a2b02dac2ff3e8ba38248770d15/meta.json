@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c305cf9fa87e4a2b02dac2ff3e8ba38248770d15",
+ "parent": "1158dd5d27efedf1dcc7b25d594ff7cd68e7c75e",
+ "date": "2026-09-23",
+ "subject": "Fix blog Listen / audio transcript not playing (#75)",
+ "pr": "75",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/article/ArticleVoiceover.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 37834
+}

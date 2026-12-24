@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9352f8b8793c81d8b0b3ee71827b66a5fe49b152",
+ "parent": "a564e5ad0cfa8d722a01612e931e2376e2745e87",
+ "date": "2026-09-24",
+ "subject": "growth(m1): Champions 45–46 — disability benefits FAQ + RA diet gold-pass (#82)",
+ "pr": "82",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "src/data/blogArticles.json",
+  "src/data/blogList.json",
+  "src/data/faqArticles.ts",
+  "src/lib/__tests__/gsc-champions-45-46-24-sep.test.ts",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/pages/DietHub.tsx",
+  "src/pages/FaqArticle.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 50844
+}

@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fe6ee1b2657b031d2fb950df94bf75bc430dfd66",
+ "parent": "7fd115a3dbca7aa71bbc133894dd6280bb09d754",
+ "date": "2026-10-18",
+ "subject": "Improve PIP search visibility and supporter conversions",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/seo/SEARCH-CONVERSION-IMPROVEMENTS.md",
+  "e2e/donations.spec.ts",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/lib/ga-events.ts",
+  "src/pages/Donate.tsx",
+  "src/pages/WaysToHelp.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 52267
+}

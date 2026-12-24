@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "130458e8ad5a87c5d4db3afd24943328d45d1d23",
+ "date": "2026-10-13",
+ "pr": "192",
+ "title": "Refine contact cards with spacious minimal typography (#192)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "border-top-left-radius: 8px → 14px undone by b1d6518e \"Restore pre-xAI website styling and visible keyboard focus on red hero (#196)\"; border-top-right-radius: 8px → 14px undone by b1d6518e \"Restore pre-xAI website styling and visible keyboard focus on red hero (#196)\"; border-bottom-right-radius: 8px → 14px undone by b1d6518e \"Restore pre-xAI website styling and visible keyboard focus on red hero (#196)\""
+}

@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "76463eae9cc6a044dae33a1a8e1933a5ae1fddd0",
+ "parent": "58394caca59c19c274f6ab07350938ba468cfa21",
+ "date": "2026-10-13",
+ "subject": "Keep long helpline email addresses inside their contact cards (#190)",
+ "pr": "190",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/HelplineWidget.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 47027
+}

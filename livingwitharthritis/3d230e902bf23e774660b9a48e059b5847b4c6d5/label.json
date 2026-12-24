@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3d230e902bf23e774660b9a48e059b5847b4c6d5",
+ "date": "2026-09-23",
+ "pr": "76",
+ "title": "fix(seo): Semrush soft-404 alias redirects (#76)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 792 later commits"
+}

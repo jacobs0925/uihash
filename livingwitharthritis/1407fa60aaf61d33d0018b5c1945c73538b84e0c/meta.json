@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1407fa60aaf61d33d0018b5c1945c73538b84e0c",
+ "parent": "6ec0e3fb9dfe6e692e36b4ac077f46c296c78cb7",
+ "date": "2026-10-13",
+ "subject": "Improve search CTR and topic-matched article pathways (#184)",
+ "pr": "184",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/blog-head-data.json",
+  "src/components/article/ArticleClosingCTA.tsx",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/anti-inflammatory-diet-rheumatoid-arthritis.json",
+  "src/content/blog/posts/best-supplement-for-knee-joint.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 37900
+}

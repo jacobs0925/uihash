@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7f89f1ccdd461bd846fa85b38e2444c7e40e148d",
+ "date": "2026-10-16",
+ "pr": "211",
+ "title": "Merge verified security, blog and search branch consolidation (#211)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Living With Arthritis␟(charity␟1218461␟)\" → \"Living With Arthritis␟(charity␟1218461␟)\" undone by b7b04094 \"Remove remaining pending clinical review wording sitewide (all content clinically reviewed by Louis Maxwell, HCPC PH128483) (#268)\"; text: \"Living With Arthritis␟(charity␟1218461␟)\" → \"Living With Arthritis␟(charity␟1218461␟)\" undone by b7b04094 \"Remove remaining pending clinical review wording sitewide (all content clinically reviewed by Louis Maxwell, HCPC PH128483) (#268)\"; text: \"Living With Arthritis␟(charity␟1218461␟)\" → \"Living With Arthritis␟(charity␟1218461␟)\" undone by b7b04094 \"Remove remaining pending clinical review wording sitewide (all content clinically reviewed by Louis Maxwell, HCPC PH128483) (#268)\""
+}

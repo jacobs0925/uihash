@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "bdca63416f34b333f6d4dfe54cbe0327c62d2892",
+ "date": "2026-10-02",
+ "pr": "117",
+ "title": "fix: knee, PIP and flare canonicals for AI visibility (#117)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 749 later commits"
+}

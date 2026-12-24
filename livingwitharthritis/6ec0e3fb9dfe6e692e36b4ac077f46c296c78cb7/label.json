@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "6ec0e3fb9dfe6e692e36b4ac077f46c296c78cb7",
+ "date": "2026-10-13",
+ "pr": "183",
+ "title": "Remove pictured Donate Now button from desktop and mobile headers (#183)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 704 later commits"
+}

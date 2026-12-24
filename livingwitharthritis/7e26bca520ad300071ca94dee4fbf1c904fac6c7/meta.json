@@ -1,0 +1,35 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7e26bca520ad300071ca94dee4fbf1c904fac6c7",
+ "parent": "df742e48357678d7315cd60d86f3289567d3aed9",
+ "date": "2026-09-28",
+ "subject": "a11y: AA contrast, no nested controls in FAQ, one popup at a time, axe smoke in CI (#108)",
+ "pr": "108",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  ".github/workflows/lint-and-test.yml",
+  "e2e/a11y-smoke.spec.ts",
+  "src/components/AccessibilityToolbar.tsx",
+  "src/components/ChatBotWidget.tsx",
+  "src/components/DonationQuickBar.tsx",
+  "src/components/Header.tsx",
+  "src/components/ResourceLibraryDrawer.tsx",
+  "src/components/StripeDonationModal.tsx",
+  "src/components/faq/FaqAccordion.tsx",
+  "src/components/landing/CookieBanner.tsx",
+  "src/hooks/useExclusiveOverlay.ts",
+  "src/index.css",
+  "src/lib/__tests__/overlayCoordinator.test.tsx",
+  "src/lib/overlayCoordinator.ts",
+  "tailwind.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 20,
+ "ms": 160590
+}

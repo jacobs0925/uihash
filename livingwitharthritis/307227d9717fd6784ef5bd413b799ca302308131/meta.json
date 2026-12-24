@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "307227d9717fd6784ef5bd413b799ca302308131",
+ "parent": "f1e330cc2be5fe0f2b791749f3ddadbcb1611f93",
+ "date": "2026-10-25",
+ "subject": "fix(seo): allow public site index to be indexed",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/Sitemap.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 45130
+}

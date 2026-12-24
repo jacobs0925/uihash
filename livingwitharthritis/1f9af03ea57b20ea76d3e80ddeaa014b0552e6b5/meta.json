@@ -1,0 +1,36 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1f9af03ea57b20ea76d3e80ddeaa014b0552e6b5",
+ "parent": "e7515f665649adad21e25aa75f277c56f6c6151c",
+ "date": "2026-09-20",
+ "subject": "Branded search Phases 0–2: own Living With Arthritis UK",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/BRANDED-ENTITY-OFFSITE-CHECKLIST.md",
+  "docs/BRANDED-SEARCH-FIRST-PLAN.md",
+  "index.html",
+  "public/.well-known/ai.txt",
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "scripts/ai-head-data.json",
+  "scripts/check-blog-html.mjs",
+  "src/components/landing/HomeTrustStrip.tsx",
+  "src/config/__tests__/contact.test.ts",
+  "src/config/contact.ts",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/pages/AboutUs.tsx",
+  "src/pages/CityPageOptimized.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 6,
+ "ms": 48544
+}

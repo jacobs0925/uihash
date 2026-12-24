@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6590a469618ae38e283d65d4a146c3b515343eb4",
+ "parent": "6e8567833033f1ed7ae6d157b130e532ab77474d",
+ "date": "2026-09-20",
+ "subject": "Polish blog listing UX and add Copy link success state. (#55)",
+ "pr": "55",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/SocialShareButtons.tsx",
+  "src/components/blog/BlogCard.tsx",
+  "src/lib/__tests__/blogShareUrl.test.ts",
+  "src/lib/blogShareUrl.ts",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/__tests__/BlogPost.share-buttons.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 38172
+}

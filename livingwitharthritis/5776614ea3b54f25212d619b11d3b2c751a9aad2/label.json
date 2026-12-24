@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5776614ea3b54f25212d619b11d3b2c751a9aad2",
+ "date": "2026-09-21",
+ "pr": "66",
+ "title": "Fix homepage title/H1 to Evidence-Based Health Guides. (#66)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 795 later commits"
+}

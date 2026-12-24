@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "c830f068491d55a4c6852a074bd1287a8e8bac2a",
+ "date": "2026-10-12",
+ "pr": "176",
+ "title": "Growth M2: remove unnamed reviewer labels (74 posts + /expert-articles) and M1 close-out (#176)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 713 later commits"
+}

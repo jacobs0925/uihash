@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fe6ee1b2657b031d2fb950df94bf75bc430dfd66",
+ "date": "2026-10-18",
+ "pr": null,
+ "title": "Improve PIP search visibility and supporter conversions",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 677 later commits"
+}

@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f6cd83328a99e9f67bc3165740e049cdc3ec639c",
+ "parent": "02454be5eb7916f664a4df18872384581d669b55",
+ "date": "2026-10-26",
+ "subject": "fix(blog): render Reviewed-by badge for Louis Maxwell; all guides reviewed by default (#279)",
+ "pr": "279",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "bun.lock",
+  "docs/ADDING-A-BLOG-GUIDE.md",
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "docs/M2-FRAILTY-TEMPLATE-TRIAGE.md",
+  "package-lock.json",
+  "package.json",
+  "public/llms-full.txt",
+  "scripts/blog-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/blood-test-transport-arthritis-frailty-uk.json",
+  "src/content/blog/posts/ra-fatigue-frailty-energy-envelope-uk.json",
+  "src/content/blog/posts/rheumatology-clinic-frail-older-adult-uk.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/lib/__tests__/gsc-champions-99-101-26-oct.test.ts",
+  "src/lib/__tests__/m2-trust-sweep-12-oct.test.ts",
+  "src/lib/blog/__tests__/review.test.ts",
+  "src/lib/blog/review.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/CorporateGiving.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 49302
+}

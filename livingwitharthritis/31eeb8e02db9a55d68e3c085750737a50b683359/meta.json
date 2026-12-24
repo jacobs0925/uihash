@@ -1,0 +1,37 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "31eeb8e02db9a55d68e3c085750737a50b683359",
+ "parent": "d88a5b534a6c1e7c4dbb5d81ec5bd22d381aca50",
+ "date": "2026-10-02",
+ "subject": "Evidence fixes: pain hub, trust URLs, overclaims, capsaicin (#115)",
+ "pr": "115",
+ "components": [
+  "App.tsx",
+  "pages"
+ ],
+ "files": [
+  "package-lock.json",
+  "public/_redirects",
+  "src/App.tsx",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/AboutUs.tsx",
+  "src/pages/AiHub.tsx",
+  "src/pages/EditorialStandards.tsx",
+  "src/pages/ExpertArticles.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/about/AITransparency.tsx",
+  "src/pages/guides/ArthritisPainRelief.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx",
+  "src/pages/supplements/CollagenAlternatives.tsx",
+  "src/pages/supplements/SupplementsHub.tsx",
+  "src/pages/supplements/Turmeric.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 6,
+ "ms": 74037
+}

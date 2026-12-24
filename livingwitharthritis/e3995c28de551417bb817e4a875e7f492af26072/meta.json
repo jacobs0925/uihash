@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e3995c28de551417bb817e4a875e7f492af26072",
+ "parent": "3aeec58b6a43243c644177d3a21fd102386c7245",
+ "date": "2026-09-29",
+ "subject": "Growth M1: Champions 49–52 gold-pass (29 Sep) (#110)",
+ "pr": "110",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/access-to-work-scheme-arthritis-guide.json",
+  "src/content/blog/posts/walking-with-arthritis-start-build-up-keep-going.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/data/topicClusters.ts",
+  "src/lib/__tests__/blog-review-status.test.tsx",
+  "src/lib/__tests__/evening-visibility-pass.test.ts",
+  "src/lib/__tests__/gsc-champions-49-52-29-sep.test.ts",
+  "src/lib/__tests__/visibility-sprint-shoes-turmeric.test.ts",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/pages/AboutUs.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 12,
+ "ms": 41678
+}

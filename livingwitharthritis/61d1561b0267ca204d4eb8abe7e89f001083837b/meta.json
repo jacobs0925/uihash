@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "61d1561b0267ca204d4eb8abe7e89f001083837b",
+ "parent": "95693d2d52c931cb71fe0a2c77da1e185e77eb42",
+ "date": "2026-10-29",
+ "subject": "Guide images: branded fallback, lazy/sized body images, image policy check (#297)",
+ "pr": "297",
+ "components": [
+  "components",
+  "main.tsx",
+  "pages"
+ ],
+ "files": [
+  "public/images/guide-fallback.svg",
+  "public/search-index.json",
+  "scripts/generate-blog-catalog.ts",
+  "src/components/RelatedArticles.tsx",
+  "src/lib/__tests__/guide-images.test.ts",
+  "src/lib/blog/imagePolicy.ts",
+  "src/lib/coverFallback.ts",
+  "src/lib/imageFallback.ts",
+  "src/main.tsx",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 49288
+}

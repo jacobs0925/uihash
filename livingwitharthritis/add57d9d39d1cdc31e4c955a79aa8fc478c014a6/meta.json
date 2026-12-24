@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "add57d9d39d1cdc31e4c955a79aa8fc478c014a6",
+ "parent": "933a2cdff74fed04a8b109f379aa64356c91048a",
+ "date": "2026-10-31",
+ "subject": "Soft-404 fix at scale, GA4 auto events + page_location, noindex locale pages (#319)",
+ "pr": "319",
+ "components": [
+  "components",
+  "main.tsx",
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/ci.yml",
+  "package.json",
+  "public/search-index.json",
+  "public/sitemap.xml",
+  "scripts/check-route-words.mjs",
+  "scripts/data/rendered-bodies.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/lib/route-words.mjs",
+  "scripts/snapshot-rendered-bodies.mjs",
+  "scripts/write-city-hub-html.mjs",
+  "src/components/SocialShareButtons.tsx",
+  "src/lib/__tests__/auto-events.test.ts",
+  "src/lib/__tests__/search-tracking-privacy.test.ts",
+  "src/lib/analytics.ts",
+  "src/lib/auto-events.ts",
+  "src/main.tsx",
+  "src/pages/LocalizedHome.tsx",
+  "src/pages/LocalizedOsteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 0,
+ "ms": 51764
+}

@@ -1,0 +1,42 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0637077f479c6819217b0f401af4a2058198bfba",
+ "parent": "8375fac9b1a33efa06e0d4702b81eacde7aa509f",
+ "date": "2026-10-10",
+ "subject": "Improve five low-CTR pages and protect site-search analytics (#145)",
+ "pr": "145",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/anti-inflammatory-diet-rheumatoid-arthritis.json",
+  "src/content/blog/posts/best-supplement-for-knee-joint.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/content/blog/posts/tens-machines-arthritis-uk.json",
+  "src/data/blog-slugs.generated.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/lib/__tests__/blog-review-status.test.tsx",
+  "src/lib/__tests__/gsc-blog-gold-pass-23-sep-evening.test.ts",
+  "src/lib/__tests__/gsc-blog-gold-pass-23-sep.test.ts",
+  "src/lib/__tests__/gsc-champions-45-46-24-sep.test.ts",
+  "src/lib/__tests__/search-tracking-privacy.test.ts",
+  "src/lib/analytics.ts",
+  "src/lib/ga-events.ts",
+  "src/pages/SearchPage.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 18,
+ "ms": 192896
+}

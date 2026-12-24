@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "38680e82ce52e6de1db2b133cf2759af4ca88507",
+ "date": "2026-09-25",
+ "pr": "91",
+ "title": "feat(home): customer-first hero, visitor-job router and trust strip (#91)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "flex-wrap: wrap → nowrap undone by a9eb582e \"Perf: cut initial JS on home/articles, fix article LCP, compact mobile chrome (#106)\"; flex-wrap: wrap → nowrap undone by a9eb582e \"Perf: cut initial JS on home/articles, fix article LCP, compact mobile chrome (#106)\"; flex-wrap: wrap → nowrap undone by a9eb582e \"Perf: cut initial JS on home/articles, fix article LCP, compact mobile chrome (#106)\""
+}

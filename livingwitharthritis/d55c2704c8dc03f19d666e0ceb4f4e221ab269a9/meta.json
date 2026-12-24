@@ -1,0 +1,35 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d55c2704c8dc03f19d666e0ceb4f4e221ab269a9",
+ "parent": "419518546e18b83954500c301916ec34f2f54c7b",
+ "date": "2026-10-26",
+ "subject": "Increase guide visibility: Guides nav, homepage showcases, related guides, topic prev/next, breadcrumbs, RSS, orphan test (#283)",
+ "pr": "283",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "package.json",
+  "public/rss.xml",
+  "scripts/generate-rss.mjs",
+  "src/components/Footer.tsx",
+  "src/components/Header.tsx",
+  "src/components/blog/GuideCards.tsx",
+  "src/components/blog/HomeGuidesShowcase.tsx",
+  "src/components/blog/RelatedGuidesBlock.tsx",
+  "src/components/blog/TopicPrevNext.tsx",
+  "src/lib/__tests__/guide-orphans.test.ts",
+  "src/lib/blog/guideLinks.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/__tests__/BlogPost.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 5,
+ "ms": 178469
+}

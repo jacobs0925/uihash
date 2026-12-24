@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "cdf73b847d5512ec5439e6b43ffec1532ca9ec34",
+ "parent": "70b39cde5273c8b28da3fee7f07cfe9c01bfc640",
+ "date": "2026-10-15",
+ "subject": "Clarify clinical review and evidence transparency (#207)",
+ "pr": "207",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/Header.tsx",
+  "src/lib/__tests__/m2-trust-sweep-12-oct.test.ts",
+  "src/pages/EditorialStandards.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 59294
+}

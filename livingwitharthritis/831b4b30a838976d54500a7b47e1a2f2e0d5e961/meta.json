@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "831b4b30a838976d54500a7b47e1a2f2e0d5e961",
+ "parent": "a711c15c0a14a094cc6ed671ddddb8ccbf549c17",
+ "date": "2026-10-12",
+ "subject": "Improve homepage topic discovery using landing-page research (#180)",
+ "pr": "180",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/landing/HomeTopicGuides.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/pillar/PainkillersNsaidsGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 7,
+ "ms": 58044
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "ddcff796db4e01b079d06d372e8df149860043ea",
+ "parent": "7971e4e3477f0ab9fc94b0c5ce8da27c7df89d4f",
+ "date": "2026-10-19",
+ "subject": "Prioritise useful search landing pages and prepare measured reader campaign (#237)",
+ "pr": "237",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/marketing/reader-discovery-baseline.json",
+  "docs/marketing/reader-discovery-campaign.csv",
+  "src/pages/BlogHub.tsx",
+  "src/pages/BlogIndex.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 39320
+}

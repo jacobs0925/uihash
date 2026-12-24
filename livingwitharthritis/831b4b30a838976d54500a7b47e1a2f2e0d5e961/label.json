@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "831b4b30a838976d54500a7b47e1a2f2e0d5e961",
+ "date": "2026-10-12",
+ "pr": "180",
+ "title": "Improve homepage topic discovery using landing-page research (#180)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 707 later commits"
+}

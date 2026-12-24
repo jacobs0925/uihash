@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5bf7e4602cdb98e5b6e9c4103d58f769fd69f3a9",
+ "parent": "c830f068491d55a4c6852a074bd1287a8e8bac2a",
+ "date": "2026-10-12",
+ "subject": "Remove floating accessibility icon (#175)",
+ "pr": "175",
+ "components": [
+  "App.tsx"
+ ],
+ "files": [
+  "e2e/a11y-smoke.spec.ts",
+  "src/App.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 47154
+}

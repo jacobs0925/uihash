@@ -1,0 +1,43 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "02454be5eb7916f664a4df18872384581d669b55",
+ "parent": "75414404d8f55f75922b2ab37c2da74affdd8101",
+ "date": "2026-10-26",
+ "subject": "Growth M2: Champions 99–101 rewrites (RA fatigue, blood-test transport, rheumatology appointments), pending clinical review (26 Oct) (#278)",
+ "pr": "278",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "docs/M2-FRAILTY-TEMPLATE-TRIAGE.md",
+  "docs/seo/keyword-implementation-2026-10-11/coverage-summary.json",
+  "public/ai.txt",
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "public/search-index.json",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/blood-test-transport-arthritis-frailty-uk.json",
+  "src/content/blog/posts/ra-fatigue-frailty-energy-envelope-uk.json",
+  "src/content/blog/posts/rheumatology-clinic-frail-older-adult-uk.json",
+  "src/data/blog-slugs.generated.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/data/keywordRelatedLinks.generated.json",
+  "src/data/keywordSearchAliases.generated.json",
+  "src/data/topicClusters.ts",
+  "src/lib/__tests__/gsc-champions-99-101-26-oct.test.ts",
+  "src/lib/__tests__/m2-trust-sweep-12-oct.test.ts",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 37802
+}

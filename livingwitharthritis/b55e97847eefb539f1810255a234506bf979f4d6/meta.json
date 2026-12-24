@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b55e97847eefb539f1810255a234506bf979f4d6",
+ "parent": "6429b63c8d4f6170277162ea2d90a5677d2000d7",
+ "date": "2026-09-24",
+ "subject": "fix(blog): space FAQ plain text at HTML block boundaries (#85)",
+ "pr": "85",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/__tests__/htmlToPlainText.test.ts",
+  "src/lib/sanitize.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 37088
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "82be04e1fa5071f0a63c88ee9a1f63cfbcc8988b",
+ "date": "2026-10-21",
+ "pr": "247",
+ "title": "blog: 9 categories, category hubs, start-here row, consolidate 46 near-duplicates, noindex 78 thin archive posts (#247)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 663 later commits"
+}

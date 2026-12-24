@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "31eeb8e02db9a55d68e3c085750737a50b683359",
+ "date": "2026-10-02",
+ "pr": "115",
+ "title": "Evidence fixes: pain hub, trust URLs, overclaims, capsaicin (#115)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 751 later commits"
+}

@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3b8317a48120c3c6254696b8888d15f3f68c8be1",
+ "parent": "8a75932ad4ba67f7d27d5d0d2db3cc6ec24d1e85",
+ "date": "2026-10-12",
+ "subject": "Correct condition titles and charity attribution to Living With Arthritis (#173)",
+ "pr": "173",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/AiHub.tsx",
+  "src/pages/MedicalDisclaimer.tsx",
+  "src/pages/conditions/ElbowArthritis.tsx",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/KneeArthritis.tsx",
+  "src/pages/conditions/PsoriaticArthritis.tsx",
+  "src/pages/conditions/ShoulderArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 1,
+ "ms": 75031
+}

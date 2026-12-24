@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5bf7e4602cdb98e5b6e9c4103d58f769fd69f3a9",
+ "date": "2026-10-12",
+ "pr": "175",
+ "title": "Remove floating accessibility icon (#175)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 712 later commits"
+}

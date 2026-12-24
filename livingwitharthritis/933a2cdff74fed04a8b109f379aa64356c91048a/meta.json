@@ -1,0 +1,33 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "933a2cdff74fed04a8b109f379aa64356c91048a",
+ "parent": "c9926f522788d68ef6e94165a5b78a41b09d0202",
+ "date": "2026-10-31",
+ "subject": "PIP consolidation + CTR titles/meta for top-impression pages (#320)",
+ "pr": "320",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/editorial-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/arthritis-in-older-adults.json",
+  "src/content/blog/posts/best-plantar-fasciitis-shoes-women-uk.json",
+  "src/content/blog/posts/best-supplement-for-knee-joint.json",
+  "src/content/blog/posts/cycling-with-arthritis.json",
+  "src/content/blog/posts/omega-3-foods-for-joints.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/content/blog/posts/swimming-exercises-hip-osteoarthritis.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/contentStats.generated.json",
+  "src/pages/pillar/ExerciseGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 59571
+}

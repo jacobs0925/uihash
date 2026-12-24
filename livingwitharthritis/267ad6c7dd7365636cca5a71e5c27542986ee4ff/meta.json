@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "267ad6c7dd7365636cca5a71e5c27542986ee4ff",
+ "parent": "28a8d365141cc2385169d7c8a9afe10cfbdcf5a4",
+ "date": "2026-09-27",
+ "subject": "Library: per-topic reviewStatus (libraryReviewStatus.json); 9 expanded topics show pending, no review claim; library:mark-reviewed (#100)",
+ "pr": "100",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/ADDING-A-BLOG-GUIDE.md",
+  "package.json",
+  "scripts/lib/library-review.d.mts",
+  "scripts/lib/library-review.mjs",
+  "scripts/mark-library-reviewed.mjs",
+  "src/components/seo/EducationalDisclaimerBox.tsx",
+  "src/data/libraryExpansions.ts",
+  "src/data/libraryReview.ts",
+  "src/data/libraryReviewStatus.json",
+  "src/pages/LibraryTopic.tsx",
+  "src/pages/__tests__/LibraryTopic.review-status.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 48831
+}

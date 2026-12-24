@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4a32c53b229b46f922aa8a6f907e79c0fc01cd3d",
+ "date": "2026-09-25",
+ "pr": "92",
+ "title": "perf: split blog catalog, homepage-only hero preload, reserve donation bar height (#92)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 774 later commits"
+}

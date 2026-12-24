@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b1d6518edc5772d2928e9fc46adf566231064e3a",
+ "date": "2026-10-13",
+ "pr": "196",
+ "title": "Restore pre-xAI website styling and visible keyboard focus on red hero (#196)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 692 later commits"
+}

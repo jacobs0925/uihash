@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "262c990c7fc8e5c66792e42dd959de2e05634d82",
+ "date": "2026-10-06",
+ "pr": "128",
+ "title": "Make our name and content clearly distinct from Arthritis UK (#128)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 739 later commits"
+}

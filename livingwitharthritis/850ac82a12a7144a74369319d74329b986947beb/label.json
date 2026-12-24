@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "850ac82a12a7144a74369319d74329b986947beb",
+ "date": "2026-10-04",
+ "pr": null,
+ "title": "Show the homepage hero text in the first HTML",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 744 later commits"
+}

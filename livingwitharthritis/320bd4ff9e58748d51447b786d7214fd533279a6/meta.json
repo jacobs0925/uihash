@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "320bd4ff9e58748d51447b786d7214fd533279a6",
+ "parent": "6590a469618ae38e283d65d4a146c3b515343eb4",
+ "date": "2026-09-20",
+ "subject": "Disable CodeRabbit; use Grok Bot for review (#58)",
+ "pr": "58",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".coderabbit.yaml",
+  "docs/CI-KEEP-GREEN.md",
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/.well-known/ai.txt",
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/generate-sitemap.ts",
+  "scripts/indexnow-ping.mjs",
+  "scripts/seo-redirect-map.mjs",
+  "src/data/blog-slugs.generated.json",
+  "src/lib/__tests__/evening-visibility-pass.test.ts",
+  "src/lib/__tests__/host-redirects.test.ts",
+  "src/pages/BenefitsPipHub.tsx",
+  "src/pages/diet/MediterraneanDietForArthritis.tsx",
+  "src/pages/guides/ArthritisPainRelief.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx",
+  "src/pages/supplements/Turmeric.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 10,
+ "ms": 76512
+}

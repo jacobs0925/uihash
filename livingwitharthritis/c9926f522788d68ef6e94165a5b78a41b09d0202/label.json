@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "c9926f522788d68ef6e94165a5b78a41b09d0202",
+ "date": "2026-10-30",
+ "pr": "318",
+ "title": "Add Trusted local services page (Tragus – The Ear Specialists) (#318)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 621 later commits"
+}

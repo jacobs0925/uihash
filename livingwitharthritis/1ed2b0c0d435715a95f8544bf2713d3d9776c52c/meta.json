@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1ed2b0c0d435715a95f8544bf2713d3d9776c52c",
+ "parent": "d5a4b7edbfb41023acba04c8a75533a2f627b06a",
+ "date": "2026-09-23",
+ "subject": "SEO/AEO: visitor-job hubs — foot/ankle, Access to Work, falls (#70)",
+ "pr": "70",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/generate-sitemap.ts",
+  "scripts/prerender-routes.mjs",
+  "src/App.tsx",
+  "src/components/InternalLinks.tsx",
+  "src/data/conditionSubpages.ts",
+  "src/data/exerciseConditionRecommendations.ts",
+  "src/data/libraryTopicSeo.ts",
+  "src/data/page-aeo.ts",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/BenefitsPipHub.tsx",
+  "src/pages/LibraryTopic.tsx",
+  "src/pages/Sitemap.tsx",
+  "src/pages/conditions/FootAndAnkleArthritis.tsx",
+  "src/pages/exercises/AnkleArthritisExercises.tsx",
+  "src/pages/guides/DisabilitySupport.tsx",
+  "src/pages/guides/FallPreventionOlderAdults.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 12,
+ "ms": 88488
+}

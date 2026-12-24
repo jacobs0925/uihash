@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c4837b593d7d6fa28329af41b21d4148a00d192b",
+ "parent": "e9b3fd718d2665c6def47d57919ec55ffacaa5be",
+ "date": "2026-10-23",
+ "subject": "Fix donate banner CLS and thin crawler HTML (#263)",
+ "pr": "263",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "src/components/SiteDonateBanner.tsx",
+  "src/components/__tests__/SiteDonateBanner.test.tsx",
+  "src/pages/resources/FlareActionPlan.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 47664
+}

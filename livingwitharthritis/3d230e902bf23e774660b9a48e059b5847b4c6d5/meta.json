@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3d230e902bf23e774660b9a48e059b5847b4c6d5",
+ "parent": "c305cf9fa87e4a2b02dac2ff3e8ba38248770d15",
+ "date": "2026-09-23",
+ "subject": "fix(seo): Semrush soft-404 alias redirects (#76)",
+ "pr": "76",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/_redirects",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/conditions/ElbowArthritis.tsx",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/HipArthritis.tsx",
+  "src/pages/conditions/KneeArthritis.tsx",
+  "src/pages/conditions/ShoulderArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 1,
+ "ms": 81032
+}

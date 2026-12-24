@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5cb76bfcfda06fb08c39f5fc2fc6b6d9dbcdf7e4",
+ "date": "2026-09-20",
+ "pr": "51",
+ "title": "Visibility sprint: shoes/turmeric gold-pass + customer-job hubs (#51)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "text: \"Clinically reviewed ·␟Louis Maxwell, HCP\" → \"Clinically reviewed ·␟Louis Maxwell, HCP\" undone by 17abfae1 \"growth(M1): Champions 47–48 early M3 pillar deepen (28 Sep) (#103)\"; text: \"Clinically reviewed ·␟Louis Maxwell, HCP\" → \"Clinically reviewed ·␟Louis Maxwell, HCP\" undone by 17abfae1 \"growth(M1): Champions 47–48 early M3 pillar deepen (28 Sep) (#103)\"; text: \"Clinically reviewed ·␟Louis Maxwell, HCP\" → \"Clinically reviewed ·␟Louis Maxwell, HCP\" undone by 17abfae1 \"growth(M1): Champions 47–48 early M3 pillar deepen (28 Sep) (#103)\""
+}

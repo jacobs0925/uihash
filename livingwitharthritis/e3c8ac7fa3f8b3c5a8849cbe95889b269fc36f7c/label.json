@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e3c8ac7fa3f8b3c5a8849cbe95889b269fc36f7c",
+ "date": "2026-09-20",
+ "pr": "49",
+ "title": "Customer-first homepage: help jobs before donate. (#49)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "display: block → flex undone by 38680e82 \"feat(home): customer-first hero, visitor-job router and trust strip (#91)\"; display: block → flex undone by 38680e82 \"feat(home): customer-first hero, visitor-job router and trust strip (#91)\"; display: block → flex undone by 38680e82 \"feat(home): customer-first hero, visitor-job router and trust strip (#91)\""
+}

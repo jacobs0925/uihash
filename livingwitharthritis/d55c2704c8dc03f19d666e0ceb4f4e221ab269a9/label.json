@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d55c2704c8dc03f19d666e0ceb4f4e221ab269a9",
+ "date": "2026-10-26",
+ "pr": "283",
+ "title": "Increase guide visibility: Guides nav, homepage showcases, related guides, topic prev/next, breadcrumbs, RSS, orphan test (#283)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 640 later commits"
+}

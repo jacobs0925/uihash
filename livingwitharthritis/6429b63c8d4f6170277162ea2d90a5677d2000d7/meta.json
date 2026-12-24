@@ -1,0 +1,37 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6429b63c8d4f6170277162ea2d90a5677d2000d7",
+ "parent": "3a0906650947cce894c09ef271830ae9a03b2698",
+ "date": "2026-09-24",
+ "subject": "polish(seo): Tony Jung checklist — breadcrumbs, GBP map hook, Bing env (#84)",
+ "pr": "84",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".env.example",
+  ".htaccess",
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "docs/seo/INDEXING-CHECKLIST.md",
+  "index.html",
+  "public/_headers",
+  "src/components/SeoDefaults.tsx",
+  "src/components/contact/GbpMapSection.tsx",
+  "src/components/contact/__tests__/GbpMapSection.test.tsx",
+  "src/config/__tests__/gbpMaps.test.ts",
+  "src/config/gbpMaps.ts",
+  "src/lib/__tests__/tony-jung-checklist-24-sep.test.ts",
+  "src/pages/BenefitsPipHub.tsx",
+  "src/pages/Contact.tsx",
+  "src/pages/FaqArticle.tsx",
+  "src/pages/GuidesHub.tsx",
+  "src/pages/LibraryTopic.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 7,
+ "ms": 64632
+}

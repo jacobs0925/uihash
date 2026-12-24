@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8375fac9b1a33efa06e0d4702b81eacde7aa509f",
+ "parent": "0ef633c6cfbbef2782133f28797e3ab2478a00e3",
+ "date": "2026-10-09",
+ "subject": "Add Shop button linked to the Living With Arthritis store (#142)",
+ "pr": "142",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".github/workflows/lint-and-test.yml",
+  ".nvmrc",
+  "bun.lock",
+  "e2e/donations.spec.ts",
+  "package-lock.json",
+  "package.json",
+  "scripts/test-braces-security.cjs",
+  "src/components/Header.tsx",
+  "vendor/braces/LICENSE",
+  "vendor/braces/SECURITY-PATCH.md",
+  "vendor/braces/index.js",
+  "vendor/braces/lib/compile.js",
+  "vendor/braces/lib/constants.js",
+  "vendor/braces/lib/depth.js",
+  "vendor/braces/lib/expand.js",
+  "vendor/braces/lib/parse.js",
+  "vendor/braces/lib/stringify.js",
+  "vendor/braces/lib/utils.js",
+  "vendor/braces/package.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 171685
+}

@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4a755b334e016cf6dddff20d3975047e637768c4",
+ "parent": "b55e97847eefb539f1810255a234506bf979f4d6",
+ "date": "2026-09-24",
+ "subject": "feat(blog): /blog/archive — browse all guides by date and topic (#86)",
+ "pr": "86",
+ "components": [
+  "App.tsx",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/prerender-routes.mjs",
+  "src/App.tsx",
+  "src/data/blog-slugs.generated.json",
+  "src/lib/__tests__/blogArchive.test.ts",
+  "src/lib/blogArchive.ts",
+  "src/pages/BlogArchive.tsx",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/__tests__/BlogArchive.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 38057
+}

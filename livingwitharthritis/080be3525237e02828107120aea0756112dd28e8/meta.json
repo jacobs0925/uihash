@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "080be3525237e02828107120aea0756112dd28e8",
+ "parent": "31eeb8e02db9a55d68e3c085750737a50b683359",
+ "date": "2026-10-02",
+ "subject": "chore: rate limit forms and improve AI SEO visibility (#116)",
+ "pr": "116",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/_headers",
+  "public/_redirects",
+  "public/robots.txt",
+  "src/components/BlogComments.tsx",
+  "src/components/EmailSignupForm.tsx",
+  "src/components/StripeDonationModal.tsx",
+  "src/components/landing/ContactSection.tsx",
+  "src/components/landing/MobileBottomCTA.tsx",
+  "src/components/landing/homeJobs.ts",
+  "src/hooks/__tests__/useAppointment.test.ts",
+  "src/hooks/useAppointment.ts",
+  "src/lib/__tests__/backendSubmit.test.ts",
+  "src/lib/backendSubmit.ts",
+  "src/lib/formRateLimit.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/ArthritisFlareUps.tsx",
+  "src/pages/CorporateGiving.tsx",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/Partners.tsx",
+  "src/pages/WaysToHelp.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 8,
+ "ms": 75284
+}

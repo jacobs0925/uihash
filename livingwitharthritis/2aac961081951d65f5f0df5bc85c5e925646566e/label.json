@@ -5,8 +5,8 @@
  "date": "2026-09-17",
  "pr": null,
  "title": "Gold-pass Champions 31–35 from GSC: subpage template, condition chrome, diet/exercise CTR.",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 812 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Clinically reviewed ·␟Louis Maxwell, HCP\" → \"Clinically reviewed ·␟Louis Maxwell, HCP\" undone by 5cb76bfc \"Visibility sprint: shoes/turmeric gold-pass + customer-job hubs (#51)\"; text: \"Clinically reviewed ·␟Louis Maxwell, HCP\" → \"Clinically reviewed ·␟Louis Maxwell, HCP\" undone by 5cb76bfc \"Visibility sprint: shoes/turmeric gold-pass + customer-job hubs (#51)\"; text: \"Clinically reviewed ·␟Louis Maxwell, HCP\" → \"Clinically reviewed ·␟Louis Maxwell, HCP\" undone by 5cb76bfc \"Visibility sprint: shoes/turmeric gold-pass + customer-job hubs (#51)\""
 }

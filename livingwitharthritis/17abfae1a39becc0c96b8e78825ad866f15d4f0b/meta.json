@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "17abfae1a39becc0c96b8e78825ad866f15d4f0b",
+ "parent": "775432420b10a4811aadc447e5a0bf53eafe7792",
+ "date": "2026-09-28",
+ "subject": "growth(M1): Champions 47–48 early M3 pillar deepen (28 Sep) (#103)",
+ "pr": "103",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/data/topicClusters.ts",
+  "src/lib/__tests__/evening-visibility-pass.test.ts",
+  "src/lib/__tests__/gsc-champions-47-48-28-sep.test.ts",
+  "src/lib/__tests__/visibility-sprint-shoes-turmeric.test.ts",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/pages/BenefitsPipHub.tsx",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/conditions/Osteoarthritis.tsx",
+  "src/pages/guides/ArthritisPainRelief.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 25,
+ "ms": 82885
+}

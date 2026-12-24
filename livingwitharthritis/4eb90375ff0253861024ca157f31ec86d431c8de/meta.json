@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4eb90375ff0253861024ca157f31ec86d431c8de",
+ "parent": "a866e73f3f2b183b918d30a0de57679fab251804",
+ "date": "2026-10-21",
+ "subject": "a11y: fix WCAG 2.2 AA issues found by axe (landmarks, label-in-name, heading order, list roles) (#242)",
+ "pr": "242",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/Header.tsx",
+  "src/components/ScrollProgress.tsx",
+  "src/components/SiteSearch.tsx",
+  "src/components/SocialLinks.tsx",
+  "src/components/SocialShareButtons.tsx",
+  "src/components/blog/ArticleBookmarkButton.tsx",
+  "src/components/blog/BlogCard.tsx",
+  "src/components/graphics/InfographicElements.tsx",
+  "src/pages/BlogPost.tsx",
+  "src/pages/__tests__/BlogPost.share-buttons.test.tsx",
+  "src/utils/sanitizeHtml.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 8,
+ "ms": 57023
+}

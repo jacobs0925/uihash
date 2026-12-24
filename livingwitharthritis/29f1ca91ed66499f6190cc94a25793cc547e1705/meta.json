@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "29f1ca91ed66499f6190cc94a25793cc547e1705",
+ "parent": "b84af22a23c7be3be4d4e9f91be6586bc4a292a2",
+ "date": "2026-10-13",
+ "subject": "Keep contact action arrows visible before hover (#195)",
+ "pr": "195",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/HelplineWidget.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 41470
+}

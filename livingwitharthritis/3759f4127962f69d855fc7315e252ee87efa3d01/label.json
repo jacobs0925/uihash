@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3759f4127962f69d855fc7315e252ee87efa3d01",
+ "date": "2026-10-18",
+ "pr": null,
+ "title": "Improve supporter intent metadata and volunteer measurement",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 676 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b97311e822c0eb9e568a3c04e2a74d32cb3b58a9",
+ "date": "2026-10-04",
+ "pr": null,
+ "title": "Send donations to the Arthritis Research Fund GoFundMe",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 743 later commits"
+}

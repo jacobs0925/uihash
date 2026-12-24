@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "70b39cde5273c8b28da3fee7f07cfe9c01bfc640",
+ "parent": "d88ea5753a41237f5e658e9d1cb0df4b3ad29257",
+ "date": "2026-10-15",
+ "subject": "Add Arthritis - How's Life Living With Arthritis? article (#205)",
+ "pr": "205",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/llms.txt",
+  "public/_redirects",
+  "public/answer-engine.json",
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "src/components/ChatBot.tsx",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/arthritis-hows-life-living-with-arthritis.json",
+  "src/data/blog-cover-map.generated.json",
+  "src/data/blog-slugs.generated.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/lib/chatbot/optimizedChatService.ts",
+  "src/pages/BlogHub.tsx",
+  "src/pages/LivingWithArthritis.tsx",
+  "src/pages/about/AICitations.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 6,
+ "ms": 178388
+}

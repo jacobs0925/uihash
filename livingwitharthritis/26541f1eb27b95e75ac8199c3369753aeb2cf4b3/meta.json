@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "26541f1eb27b95e75ac8199c3369753aeb2cf4b3",
+ "parent": "252d0fed6e8d6f3f702f1e75f3bd026d15f48226",
+ "date": "2026-09-18",
+ "subject": "Publish Mediterranean SEO meta, FormSubmit newsletter, lock dormant Supabase reads.",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/gitleaks.yml",
+  ".htaccess",
+  "docs/SECURITY-FIXES-2026-09-18.md",
+  "index.html",
+  "public/_headers",
+  "scripts/ai-head-data.json",
+  "seo-metadata.json",
+  "src/App.tsx",
+  "src/components/EmailSignupForm.tsx",
+  "src/lib/__tests__/backendSubmit.test.ts",
+  "src/lib/backendSubmit.ts",
+  "src/pages/diet/MediterraneanDietForArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 57399
+}

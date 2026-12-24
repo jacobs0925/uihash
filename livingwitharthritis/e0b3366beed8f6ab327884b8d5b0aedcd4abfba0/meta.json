@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e0b3366beed8f6ab327884b8d5b0aedcd4abfba0",
+ "parent": "7b93e4407935600f7d0dc3f29701e5059cd5d1f1",
+ "date": "2026-10-21",
+ "subject": "seo: CTR titles <=55 / descriptions <=150 on 10 top-impression pages, prerendered heads in sync (#246)",
+ "pr": "246",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap-images.xml",
+  "public/sitemap-index.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/editorial-head-data.json",
+  "scripts/library-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/anti-inflammatory-diet-rheumatoid-arthritis.json",
+  "src/content/blog/posts/best-supplement-for-knee-joint.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/content/blog/posts/swimming-exercises-hip-osteoarthritis.json",
+  "src/content/blog/posts/tens-machines-arthritis-uk.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/faqArticles.ts",
+  "src/data/keywordRelatedLinks.generated.json",
+  "src/data/keywordSearchAliases.generated.json",
+  "src/data/libraryTopicSeo.ts",
+  "src/pages/conditions/Osteoarthritis.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 68244
+}

@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2aac961081951d65f5f0df5bc85c5e925646566e",
+ "parent": "57a644b761999db3e7d0bccfbf2e466e2dc7bae6",
+ "date": "2026-09-17",
+ "subject": "Gold-pass Champions 31–35 from GSC: subpage template, condition chrome, diet/exercise CTR.",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/data/conditionSubpages.ts",
+  "src/data/topicClusters.ts",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/pages/ArthritisFlareUps.tsx",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/conditions/AnkylosingSpondylitis.tsx",
+  "src/pages/guides/ArthritisPainRelief.tsx",
+  "src/pages/pillar/DietGuide.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 11,
+ "ms": 174541
+}

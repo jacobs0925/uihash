@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6732f958f05b817c81aa4ec70d5905ed954b1307",
+ "parent": "84e780a4c7503c6014ba7bedb6013f4acb490984",
+ "date": "2026-09-16",
+ "subject": "Lock Year 0 B₁ baseline and gold-pass GSC Champions 21–25 / treatment spokes.",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "docs/YEAR-0-ANALYTICS-BASELINE.md",
+  "src/data/topicClusters.ts",
+  "src/pages/ArthritisMentalHealth.tsx",
+  "src/pages/BlogPost.tsx",
+  "src/pages/FaqArticle.tsx",
+  "src/pages/conditions/Arthritis.tsx",
+  "src/pages/conditions/ShoulderArthritis.tsx",
+  "src/pages/diet/FoodsToAvoidWithArthritis.tsx",
+  "src/pages/pillar/AzathioprineGuide.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx",
+  "src/pages/pillar/FebuxostatGoutGuide.tsx",
+  "src/pages/pillar/HealthServicesGuide.tsx",
+  "src/pages/pillar/KneeReplacementSurgeryGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 13,
+ "ms": 161301
+}

@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c0d67efea67307a5b86ec14c77bc0fafdb37737d",
+ "parent": "0bfca93bd4c734791e050b5497ecc179eee03dda",
+ "date": "2026-09-16",
+ "subject": "Index city hubs, drop Vercel/Supabase leftovers, and green CI gates.",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/tests.yml",
+  "SUPABASE_REMOVAL_NOTES.md",
+  "database-optimizations.sql",
+  "public/sitemap.xml",
+  "scripts/check-prerender-meta.mjs",
+  "scripts/generate-sitemap.ts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/seo-redirect-map.mjs",
+  "scripts/sync-host-redirects.mjs",
+  "scripts/write-city-hub-html.mjs",
+  "src/components/ui/__tests__/badge.test.tsx",
+  "src/lib/__tests__/analytics-monitor.test.ts",
+  "src/lib/__tests__/conversion-tracking.test.ts",
+  "src/lib/__tests__/no-removed-backends.test.ts",
+  "src/lib/__tests__/seo-build-safety.test.ts",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/pages/CityArthritisPage.tsx",
+  "src/pages/CityConditionPage.tsx",
+  "tests/visual/contact-section-e2e.spec.ts",
+  "tests/visual/contact-section.spec.ts",
+  "tests/visual/managing-arthritis-dropdown.spec.ts",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54168
+}

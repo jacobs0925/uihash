@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "0bfca93bd4c734791e050b5497ecc179eee03dda",
+ "date": "2026-09-16",
+ "pr": null,
+ "title": "Harden soft-404, Gift Aid honesty, and CI after Lovable Supabase restore.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 818 later commits"
+}

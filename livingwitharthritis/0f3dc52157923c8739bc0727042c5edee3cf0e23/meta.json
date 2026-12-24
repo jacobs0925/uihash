@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0f3dc52157923c8739bc0727042c5edee3cf0e23",
+ "parent": "6732f958f05b817c81aa4ec70d5905ed954b1307",
+ "date": "2026-09-16",
+ "subject": "Gold-pass Champions 26–30 and densify GSC cluster/CRO links from B₁.",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/_redirects",
+  "src/components/tools/SymptomQuiz.tsx",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/data/__tests__/symptomChecker.test.ts",
+  "src/data/__tests__/topicClusters.test.ts",
+  "src/data/clinical/ukCitations.ts",
+  "src/data/faqArticles.ts",
+  "src/data/symptomChecker.ts",
+  "src/data/topicClusters.ts",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/AboutUs.tsx",
+  "src/pages/BenefitsPipHub.tsx",
+  "src/pages/FAQ.tsx",
+  "src/pages/FaqArticle.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/SymptomChecker.tsx",
+  "src/pages/conditions/Osteoarthritis.tsx",
+  "src/pages/supplements/Glucosamine.tsx",
+  "src/pages/supplements/SupplementsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 35,
+ "ms": 152393
+}

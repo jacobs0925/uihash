@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "6732f958f05b817c81aa4ec70d5905ed954b1307",
+ "date": "2026-09-16",
+ "pr": null,
+ "title": "Lock Year 0 B₁ baseline and gold-pass GSC Champions 21–25 / treatment spokes.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 823 later commits"
+}

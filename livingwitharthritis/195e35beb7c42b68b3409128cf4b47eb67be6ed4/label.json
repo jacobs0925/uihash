@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "195e35beb7c42b68b3409128cf4b47eb67be6ed4",
+ "date": "2026-09-16",
+ "pr": null,
+ "title": "Harden shipped Week 1 surfaces: route error isolation, one disclaimer strip, cluster href checks.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 821 later commits"
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "5953764d0977fb5fe7e1cb225de6c1b2f1e6d142",
+ "parent": "3e6efc024b3095ff3f40eb50a23876313bcc3cdb",
+ "date": "2026-12-24",
+ "subject": "Sharpen profile headline and coaching pill contrast",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/profile-contrast-refinement-2026-12-24.md",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 85883
+}

@@ -1,0 +1,19 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "490ad6137e9960517589668806d3025bd1ab9626",
+ "parent": "cf26c2ff7eca6bdfa39f13601a19fe1f1610b54c",
+ "date": "2026-09-12",
+ "subject": "Stop /blog/:slug crashing when the article query resolves.",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54042
+}

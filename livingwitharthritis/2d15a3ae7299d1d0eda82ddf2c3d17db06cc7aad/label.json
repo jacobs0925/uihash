@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2d15a3ae7299d1d0eda82ddf2c3d17db06cc7aad",
+ "date": "2026-09-12",
+ "pr": null,
+ "title": "Stop form submits crashing when a live Supabase insert throws.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 855 later commits"
+}

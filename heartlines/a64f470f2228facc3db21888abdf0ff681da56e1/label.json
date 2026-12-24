@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "a64f470f2228facc3db21888abdf0ff681da56e1",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Sign in with an emailed six-digit code, password kept as an option",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 9 later commits"
+}

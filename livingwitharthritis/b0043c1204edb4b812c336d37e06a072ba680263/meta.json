@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b0043c1204edb4b812c336d37e06a072ba680263",
+ "parent": "081b381f72452b3e2778d4d7db191b7b7a785a81",
+ "date": "2026-09-12",
+ "subject": "Fix GSC indexing rejections on library stubs and thin condition pages. (#27)",
+ "pr": "27",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GSC-INDEXING-FIX.md",
+  "package.json",
+  "scripts/__tests__/generate-library-head-data.test.ts",
+  "scripts/condition-head-data.json",
+  "scripts/generate-condition-head-data.ts",
+  "scripts/generate-library-head-data.ts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/library-head-data.json",
+  "src/data/__tests__/libraryTopicSeo.test.ts",
+  "src/data/conditionSubpageFaqs.ts",
+  "src/data/conditionSubpages.ts",
+  "src/data/libraryTopicSeo.ts",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/LibraryTopic.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 69731
+}

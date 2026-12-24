@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "03de38a19016868882f80bdaaaa405b8efdc7711",
+ "parent": "082f19e94c17716472adedeca1aabdeabb6fde98",
+ "date": "2026-09-12",
+ "subject": "Stop /exercises crashing on a second React copy.",
+ "components": [
+  "App.tsx",
+  "components"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/components/exercises/SafeExerciseDemo.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45295
+}

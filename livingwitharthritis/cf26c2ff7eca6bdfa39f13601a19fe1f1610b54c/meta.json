@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "cf26c2ff7eca6bdfa39f13601a19fe1f1610b54c",
+ "parent": "b0043c1204edb4b812c336d37e06a072ba680263",
+ "date": "2026-09-12",
+ "subject": "Replace pasted meta descriptions on hub and joint tip cards.",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/CommunityHub.tsx",
+  "src/pages/DietHub.tsx",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/conditions/ElbowArthritis.tsx",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/HipArthritis.tsx",
+  "src/pages/conditions/KneeArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 3,
+ "ms": 144300
+}

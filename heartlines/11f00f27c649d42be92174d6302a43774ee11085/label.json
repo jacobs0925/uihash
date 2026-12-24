@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "11f00f27c649d42be92174d6302a43774ee11085",
+ "date": "2026-12-23",
+ "pr": null,
+ "title": "Tighten Instagram preview spacing and soften secondary details",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 6 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "cf26c2ff7eca6bdfa39f13601a19fe1f1610b54c",
+ "date": "2026-09-12",
+ "pr": null,
+ "title": "Replace pasted meta descriptions on hub and joint tip cards.",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 857 later commits"
+}

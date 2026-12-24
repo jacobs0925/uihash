@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2d15a3ae7299d1d0eda82ddf2c3d17db06cc7aad",
+ "parent": "490ad6137e9960517589668806d3025bd1ab9626",
+ "date": "2026-09-12",
+ "subject": "Stop form submits crashing when a live Supabase insert throws.",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/ContactSection.tsx",
+  "src/lib/__tests__/backendSubmit.test.ts",
+  "src/lib/backendSubmit.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 56942
+}

@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "e16994e77b2e9a383d3a11c9d3bc007f44d398b3",
+ "parent": "5953764d0977fb5fe7e1cb225de6c1b2f1e6d142",
+ "date": "2026-12-24",
+ "subject": "Restore original profile headline glow with cream lettering",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 66968
+}

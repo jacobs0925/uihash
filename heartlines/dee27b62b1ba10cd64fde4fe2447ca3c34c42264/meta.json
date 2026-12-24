@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "dee27b62b1ba10cd64fde4fe2447ca3c34c42264",
+ "parent": "32753c3143ba44c42631a09eb85bd25a7f8f166c",
+ "date": "2026-12-24",
+ "subject": "Send Instagram visitors to profile builder before sign-up",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan/instagram-profile-first-flow-2026-12-24.md",
+  "roadmap.md",
+  "src/lib/igEntry.test.ts",
+  "src/lib/igEntry.ts",
+  "src/pages/InstagramLanding.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 68772
+}

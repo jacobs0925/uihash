@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "34d0f062d4e2162af7a1be05853242d573babe91",
+ "parent": "1725b349e82feff59506a47d49dde9af1781ad70",
+ "date": "2026-12-25",
+ "subject": "Fix GSC indexing issues (24 Dec audit) (#1014)",
+ "pr": "1014",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GSC-INDEXING-24-DEC-2026.md",
+  "public/_redirects",
+  "public/llms-full.txt",
+  "public/sitemap.xml",
+  "scripts/generate-sitemap.ts",
+  "scripts/inject-canonicals.mjs",
+  "src/data/prerender-routes.generated.json",
+  "src/lib/__tests__/chunkRecovery.test.ts",
+  "src/lib/__tests__/search-maintenance-truth.test.ts",
+  "src/lib/__tests__/seo-build-safety.test.ts",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/chunkRecovery.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/BlogCategory.tsx",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 77219
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "63a8f43e3e94226186c990f26631b4c00ebc2bb9",
+ "parent": "bebecb773f461e130c3fc12d49ba4935388d0c85",
+ "date": "2026-11-30",
+ "subject": "Remove war-injury rehabilitation line from donate hero (#705)",
+ "pr": "705",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/data/rendered-bodies.json",
+  "src/pages/Donate.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53163
+}

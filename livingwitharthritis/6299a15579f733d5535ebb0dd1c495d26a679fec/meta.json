@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6299a15579f733d5535ebb0dd1c495d26a679fec",
+ "parent": "9a7ce53b4530dcef51fbd95cd88018bbeb33d88b",
+ "date": "2026-11-19",
+ "subject": "Defer article navigation catalog until readers approach it (#563)",
+ "pr": "563",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52470
+}

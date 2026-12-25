@@ -5,8 +5,8 @@
  "date": "2026-10-23",
  "pr": "268",
  "title": "Remove remaining pending clinical review wording sitewide (all content clinically reviewed by Louis Maxwell, HCPC PH128483) (#268)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 651 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "text: \"Written by the␟Living With Arthritis␟tea\" → \"Written by the␟Living With Arthritis␟tea\" undone by fe189bab \"Fix flare action plan urgent-care wording (owner-approved) (#597)\"; text: \"Written by the␟Living With Arthritis␟tea\" → \"Written by the␟Living With Arthritis␟tea\" undone by fe189bab \"Fix flare action plan urgent-care wording (owner-approved) (#597)\"; text: \"Written by the␟Living With Arthritis␟tea\" → \"Written by the␟Living With Arthritis␟tea\" undone by fe189bab \"Fix flare action plan urgent-care wording (owner-approved) (#597)\""
 }

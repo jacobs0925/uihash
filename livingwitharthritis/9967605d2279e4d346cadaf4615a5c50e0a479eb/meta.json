@@ -1,0 +1,42 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9967605d2279e4d346cadaf4615a5c50e0a479eb",
+ "parent": "e38d278bc7526241dd2e11a202372f466dbc8104",
+ "date": "2026-11-22",
+ "subject": "Apply reviewed homepage, safety and PIP wording (#594)",
+ "pr": "594",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "scripts/__tests__/generate-blog-head-data.test.ts",
+  "scripts/ai-head-data.json",
+  "scripts/generate-blog-head-data.mjs",
+  "src/components/landing/HomeTrustStrip.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/data/page-aeo.ts",
+  "src/data/reviewedPublicCopy.ts",
+  "src/lib/__tests__/medicalDisclaimer.test.ts",
+  "src/lib/__tests__/reviewed-public-copy.test.tsx",
+  "src/lib/medicalDisclaimer.ts",
+  "src/lib/plainText.d.mts",
+  "src/lib/plainText.mjs",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/lib/sanitize.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/Index.tsx",
+  "src/pages/MedicalDisclaimer.tsx",
+  "src/pages/__tests__/BlogPost.faq-visibility.test.tsx",
+  "src/pages/__tests__/MedicalDisclaimer.reviewed-copy.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 14,
+ "ms": 74305
+}

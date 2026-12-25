@@ -1,0 +1,35 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "cf46819e099d5738aff8a85c0ed713ee3b3a7a23",
+ "parent": "4d33fcd16302137d57864b7005072e9ffa0f97bf",
+ "date": "2026-11-29",
+ "subject": "Upgrade 9 P0 standalone pages: citations, safer claims and unique images (#684)",
+ "pr": "684",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/guide-upgrade-batches.json",
+  "scripts/ai-head-data.json",
+  "scripts/condition-head-data.json",
+  "scripts/pip-head-overrides.json",
+  "src/data/approvedClinicalRewrites.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/clinical/ukCitations.ts",
+  "src/data/geo-page-schema.json",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/conditions/HipArthritis.tsx",
+  "src/pages/conditions/KneeArthritis.tsx",
+  "src/pages/conditions/RheumatoidArthritis.tsx",
+  "src/pages/guides/CanExerciseMakeOsteoarthritisWorse.tsx",
+  "src/pages/guides/HipExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 12,
+ "ms": 266825
+}

@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4935185fd3960696c6054cd01581e69eca9484b9",
+ "parent": "3b55af4f8002c18c220e306ac8fc325e6b386349",
+ "date": "2026-12-01",
+ "subject": "Add cardiac-friendly exercise booklet resource page (#709)",
+ "pr": "709",
+ "components": [
+  "App.tsx",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/prerender-routes.mjs",
+  "src/App.tsx",
+  "src/data/cardiacBookletCover.ts",
+  "src/data/cardiacBookletPdfA.ts",
+  "src/data/cardiacBookletPdfB.ts",
+  "src/data/cardiacBookletPdfC.ts",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/resources/CardiacFriendlyExerciseBooklet.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53130
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "844e54feb623f4d4cf8868387e2f95ac94cf2e41",
+ "date": "2026-11-22",
+ "pr": "590",
+ "title": "Integrate reviewed website improvements and illustrated resources (#590)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 376 later commits"
+}

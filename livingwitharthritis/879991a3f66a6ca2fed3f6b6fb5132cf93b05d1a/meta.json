@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "879991a3f66a6ca2fed3f6b6fb5132cf93b05d1a",
+ "parent": "abedfde101b24a34dd498e0948afa3463115127d",
+ "date": "2026-11-19",
+ "subject": "Keep article sitemap specific and correct seated/standing clip mismatch (#555)",
+ "pr": "555",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/generate-article-sitemap.mjs",
+  "src/lib/__tests__/search-maintenance-truth.test.ts",
+  "src/pages/exercises/TaiChiForBalance.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 75217
+}

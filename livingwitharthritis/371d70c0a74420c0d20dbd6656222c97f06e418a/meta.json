@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "371d70c0a74420c0d20dbd6656222c97f06e418a",
+ "parent": "c27daad36da3b8d07f0139b9a9924d1a1da186bd",
+ "date": "2026-11-17",
+ "subject": "Make blog search easier to reach and align browse counts (#525)",
+ "pr": "525",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/BlogArchive.tsx",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/__tests__/BlogArchive.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 61669
+}

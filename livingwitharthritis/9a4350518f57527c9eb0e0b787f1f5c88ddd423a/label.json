@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9a4350518f57527c9eb0e0b787f1f5c88ddd423a",
+ "date": "2026-11-28",
+ "pr": "680",
+ "title": "Separate UK geography from owned arthritis titles (#680)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 285 later commits"
+}

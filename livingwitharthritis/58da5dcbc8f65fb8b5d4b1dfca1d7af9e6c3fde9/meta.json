@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "58da5dcbc8f65fb8b5d4b1dfca1d7af9e6c3fde9",
+ "parent": "9588f3de85df5cf2c789a6b8177fa6ebac9d681b",
+ "date": "2026-11-28",
+ "subject": "Harden cover signatures and shared accessible controls; fix async test warnings (#675)",
+ "pr": "675",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/__tests__/cover-container.test.ts",
+  "scripts/generate-blog-catalog.ts",
+  "src/components/ui/button.tsx",
+  "src/components/ui/dialog.tsx",
+  "src/components/ui/engineering-verify.test.tsx",
+  "src/components/ui/sheet.tsx",
+  "src/components/ui/tabs.tsx",
+  "src/pages/HealthTools.tsx",
+  "src/pages/ResourceDirectory.tsx",
+  "src/pages/__tests__/BlogPost.share-buttons.test.tsx",
+  "src/pages/__tests__/BlogPost.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 9,
+ "ms": 227031
+}

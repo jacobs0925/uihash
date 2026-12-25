@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "083981947608629ccf32b7fb85a47217b405c858",
+ "date": "2026-11-28",
+ "pr": "666",
+ "title": "Align schema identities and honest update labels on priority pages (#666)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 298 later commits"
+}

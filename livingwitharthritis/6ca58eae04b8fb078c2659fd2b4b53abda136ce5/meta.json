@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6ca58eae04b8fb078c2659fd2b4b53abda136ce5",
+ "parent": "a592493acea5c8cca6f60d69fb92bd9ade65442e",
+ "date": "2026-11-18",
+ "subject": "Add accessible sitewide CSS 3D depth and motion (#551)",
+ "pr": "551",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "docs/design/sitewide-depth-motion-18nov.md",
+  "src/components/motion/SiteMotion.tsx",
+  "src/components/motion/__tests__/site-motion.test.tsx",
+  "src/index.css",
+  "src/lib/siteMotion.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 51335
+}

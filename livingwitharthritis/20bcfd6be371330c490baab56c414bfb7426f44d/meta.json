@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "20bcfd6be371330c490baab56c414bfb7426f44d",
+ "parent": "a54687c9921248e84567d3417dbafb09a89da8e3",
+ "date": "2026-11-27",
+ "subject": "Publish approved fatigue and menopause corrections and NG226 reference fix (#657)",
+ "pr": "657",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/content/blog/posts/arthritis-fatigue-explained.json",
+  "src/content/blog/posts/glucosamine-vs-collagen.json",
+  "src/content/blog/posts/menopause-hrt-and-joint-pain.json",
+  "src/index.css",
+  "src/lib/__tests__/blog-title-meta-guards.test.ts",
+  "src/lib/__tests__/confusion-template-safety.test.ts",
+  "src/lib/__tests__/m2-trust-sweep-12-oct.test.ts",
+  "src/lib/__tests__/review-labelling-27-oct.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53859
+}

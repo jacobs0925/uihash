@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "aec1f312fe71e047af08c5324a353937400ef51e",
+ "parent": "cd4a6b3a0481958b91bb59bb6d1ae12aeccc04ed",
+ "date": "2026-11-17",
+ "subject": "Replace two glossary placeholders with source-checked definitions (#529)",
+ "pr": "529",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/editorial-quality/glossary-source-check-17nov.md",
+  "scripts/generate-editorial-head-data.ts",
+  "scripts/inject-canonicals.mjs",
+  "src/data/glossary-content.ts",
+  "src/lib/__tests__/glossary-source-checked.test.ts",
+  "src/pages/GlossaryTerm.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 58914
+}

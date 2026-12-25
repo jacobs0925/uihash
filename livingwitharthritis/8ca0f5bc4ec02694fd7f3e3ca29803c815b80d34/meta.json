@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8ca0f5bc4ec02694fd7f3e3ca29803c815b80d34",
+ "parent": "9a4350518f57527c9eb0e0b787f1f5c88ddd423a",
+ "date": "2026-11-29",
+ "subject": "Visually hide shared crawlable resource navigation (#681)",
+ "pr": "681",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/seo/CrawlableResourceLinks.tsx",
+  "src/components/seo/__tests__/CrawlableResourceLinks.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 191342
+}

@@ -5,8 +5,8 @@
  "date": "2026-10-02",
  "pr": "115",
  "title": "Evidence fixes: pain hub, trust URLs, overclaims, capsaicin (#115)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 752 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"is the public name of␟, a␟Charitable Inc\" → \"is the public name of␟, a␟Charitable Inc\" undone by 45681a1e \"Clarify charity services and governance evidence (#697)\"; text: \"is the public name of␟, a␟Charitable Inc\" → \"is the public name of␟, a␟Charitable Inc\" undone by 45681a1e \"Clarify charity services and governance evidence (#697)\"; text: \"is the public name of␟, a␟Charitable Inc\" → \"is the public name of␟, a␟Charitable Inc\" undone by 45681a1e \"Clarify charity services and governance evidence (#697)\""
 }

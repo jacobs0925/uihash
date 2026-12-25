@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "dbdd30f18c9ea0287def67cfb7be9756995e334d",
+ "parent": "bf643dd24c7ef3b95845286cc3af8ca5385a14d2",
+ "date": "2026-11-23",
+ "subject": "Repair verified Semrush schema, duplicate pages and crawler snapshots (#604)",
+ "pr": "604",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/__tests__/semrush-23nov.test.mjs",
+  "scripts/data/rendered-bodies.overrides.json",
+  "scripts/editorial-head-data.json",
+  "scripts/generate-editorial-head-data.ts",
+  "scripts/route-head-curated.json",
+  "scripts/write-city-hub-html.mjs",
+  "src/data/dailyTips.ts",
+  "src/pages/AuthorsIndex.tsx",
+  "src/pages/CityArthritisPage.tsx",
+  "src/pages/CorporateGiving.tsx",
+  "src/pages/DailyTipDetail.tsx",
+  "src/pages/Sitemap.tsx",
+  "src/pages/__tests__/CorporateGiving.test.tsx",
+  "src/pages/conditions/PsoriaticArthritis.tsx",
+  "src/pages/conditions/RheumatoidArthritis.tsx",
+  "src/pages/exercises/TaiChiForBeginners.tsx",
+  "src/pages/regions/RegionHub.tsx",
+  "src/pages/supplements/Glucosamine.tsx",
+  "src/pages/supplements/Msm.tsx",
+  "src/pages/supplements/Turmeric.tsx",
+  "src/pages/tools/WaitingTimeCalculator.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 2,
+ "ms": 250312
+}

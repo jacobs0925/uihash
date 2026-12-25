@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "984b5127b8cf13c986584b94797df371784c3f96",
+ "parent": "e42d79e157e38cd2c800442f6ec0b369df5c5e31",
+ "date": "2026-11-28",
+ "subject": "Homepage: split head and summary into landing components, lazy below-the-fold sections, a11y checks (#678)",
+ "pr": "678",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/check-social-meta.mjs",
+  "src/components/landing/HomeAnswerSummary.tsx",
+  "src/components/landing/HomeHead.tsx",
+  "src/components/landing/__tests__/home-structure.test.ts",
+  "src/components/ui/__tests__/touch-target-classes.test.ts",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 5,
+ "ms": 182000
+}

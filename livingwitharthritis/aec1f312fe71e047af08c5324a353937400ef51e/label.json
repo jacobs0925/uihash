@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "aec1f312fe71e047af08c5324a353937400ef51e",
+ "date": "2026-11-17",
+ "pr": "529",
+ "title": "Replace two glossary placeholders with source-checked definitions (#529)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 431 later commits"
+}

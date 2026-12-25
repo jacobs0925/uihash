@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a592493acea5c8cca6f60d69fb92bd9ade65442e",
+ "parent": "46ae8950578ccc075688671ff76c47cd5b9dbc55",
+ "date": "2026-11-18",
+ "subject": "Restore requested red homepage with white text (#550)",
+ "pr": "550",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "index.html",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 12,
+ "ms": 179092
+}

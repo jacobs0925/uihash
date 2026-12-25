@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fe189babeea904f68e8c7998f5f3f8cdf512314d",
+ "parent": "49e36059e2e172b70b9f009bb6362f47f899dd44",
+ "date": "2026-11-22",
+ "subject": "Fix flare action plan urgent-care wording (owner-approved) (#597)",
+ "pr": "597",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/clinical-head-overrides.json",
+  "scripts/inject-canonicals.mjs",
+  "src/data/resources/flareActionPlanContent.ts",
+  "src/lib/__tests__/dmard-classification.test.ts",
+  "src/lib/__tests__/flare-action-plan-safety.test.ts",
+  "src/pages/resources/FlareActionPlan.css",
+  "src/pages/resources/FlareActionPlan.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 16,
+ "ms": 100047
+}

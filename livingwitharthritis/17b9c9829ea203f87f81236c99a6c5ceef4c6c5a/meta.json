@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "17b9c9829ea203f87f81236c99a6c5ceef4c6c5a",
+ "parent": "dbdd30f18c9ea0287def67cfb7be9756995e334d",
+ "date": "2026-11-23",
+ "subject": "Add topic-related navigation with matching crawler HTML (#605)",
+ "pr": "605",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/__tests__/semrush-related-navigation.test.ts",
+  "scripts/inject-canonicals.mjs",
+  "src/data/relatedNavigationLinks.json",
+  "src/pages/ComparisonPage.tsx",
+  "src/pages/FaqArticle.tsx",
+  "src/pages/GlossaryTerm.tsx",
+  "src/pages/PetArticle.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53567
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "46c64596731f29d6eb838275dd1183575a03d6dc",
+ "date": "2026-11-19",
+ "pr": "558",
+ "title": "Refresh Connect cards with quiet accessible motion (#558)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 403 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "58da5dcbc8f65fb8b5d4b1dfca1d7af9e6c3fde9",
+ "date": "2026-11-28",
+ "pr": "675",
+ "title": "Harden cover signatures and shared accessible controls; fix async test warnings (#675)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 291 later commits"
+}

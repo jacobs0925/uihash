@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "45681a1e75033712e2bfb1c87740a8ed290034e1",
+ "date": "2026-11-29",
+ "pr": "697",
+ "title": "Clarify charity services and governance evidence (#697)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 268 later commits"
+}

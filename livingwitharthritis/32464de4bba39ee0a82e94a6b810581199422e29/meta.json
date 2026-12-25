@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "32464de4bba39ee0a82e94a6b810581199422e29",
+ "parent": "c9575d0fb66a394a30732fd1505ab7c8c9c9ce76",
+ "date": "2026-11-25",
+ "subject": "Clarify NICE/NHS scope in knee osteoarthritis PIP guidance (#634)",
+ "pr": "634",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/content/blog/posts/pip-osteoarthritis-both-knees.json",
+  "src/index.css",
+  "src/lib/__tests__/catalogue-quality-batch2.test.ts",
+  "src/lib/__tests__/pip-knees-source-scope.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53570
+}

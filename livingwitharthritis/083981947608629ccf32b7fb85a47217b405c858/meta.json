@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "083981947608629ccf32b7fb85a47217b405c858",
+ "parent": "ab4fa35d27cf51363281b00cba4d2b65c30d2068",
+ "date": "2026-11-28",
+ "subject": "Align schema identities and honest update labels on priority pages (#666)",
+ "pr": "666",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "scripts/data/priority-rendered-bodies.json",
+  "scripts/inject-canonicals.mjs",
+  "src/components/SeoDefaults.tsx",
+  "src/components/seo/AeoEnhancement.tsx",
+  "src/components/seo/PriorityTechnicalSchema.tsx",
+  "src/data/benefitsGuides/pipDiaryContent.ts",
+  "src/data/page-aeo.ts",
+  "src/data/priorityPageFaqs.json",
+  "src/data/priorityPageTechnical.json",
+  "src/data/routeTitleOverrides.ts",
+  "src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts",
+  "src/lib/__tests__/passage-semantics.test.ts",
+  "src/lib/__tests__/priority-page-schema.test.ts",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/lib/routeSchema.ts",
+  "src/pages/ArthritisFlareUps.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx",
+  "src/pages/resources/PipEvidenceDiary.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 59,
+ "ms": 394371
+}

@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6235dd9920b28788295bf2bf757c477175446d8a",
+ "parent": "d422dc192e38fef9df5dff34cc575ed38ffd0ba3",
+ "date": "2026-12-02",
+ "subject": "Round 3: Arthritis diagnosis topic guide + first rheumatology appointment how-to guide (#716)",
+ "pr": "716",
+ "components": [
+  "App.tsx",
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/llms.txt",
+  "public/_redirects",
+  "public/ai.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/__tests__/llms-current-content.test.ts",
+  "scripts/ai-head-data.json",
+  "scripts/generate-ai-discovery.mjs",
+  "scripts/prerender-routes.mjs",
+  "scripts/sync-support-head.ts",
+  "src/App.tsx",
+  "src/data/prerender-routes.generated.json",
+  "src/data/round3Guides.ts",
+  "src/lib/__tests__/round3-guides.test.ts",
+  "src/lib/guideRegistry.ts",
+  "src/pages/conditions/Osteoarthritis.tsx",
+  "src/pages/conditions/RheumatoidArthritis.tsx",
+  "src/pages/guides/ArthritisDiagnosisGuide.tsx",
+  "src/pages/guides/FirstRheumatologyAppointment.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx",
+  "src/pages/guides/WhatCausesJointPain.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 7,
+ "ms": 131937
+}

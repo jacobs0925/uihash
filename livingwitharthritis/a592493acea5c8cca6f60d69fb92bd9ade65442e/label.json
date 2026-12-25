@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a592493acea5c8cca6f60d69fb92bd9ade65442e",
+ "date": "2026-11-18",
+ "pr": "550",
+ "title": "Restore requested red homepage with white text (#550)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 411 later commits"
+}

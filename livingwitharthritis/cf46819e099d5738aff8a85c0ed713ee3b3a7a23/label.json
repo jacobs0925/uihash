@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "cf46819e099d5738aff8a85c0ed713ee3b3a7a23",
+ "date": "2026-11-29",
+ "pr": "684",
+ "title": "Upgrade 9 P0 standalone pages: citations, safer claims and unique images (#684)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 281 later commits"
+}

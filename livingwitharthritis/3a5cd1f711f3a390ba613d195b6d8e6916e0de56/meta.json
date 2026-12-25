@@ -1,0 +1,33 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3a5cd1f711f3a390ba613d195b6d8e6916e0de56",
+ "parent": "b442851825b749bbfa2ff38a39948e8296ab628e",
+ "date": "2026-11-25",
+ "subject": "Approved naproxen and gout keyword openings with honest revision status (#637)",
+ "pr": "637",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/nice-safety-overrides.json",
+  "src/data/libraryAnswerCapsules.ts",
+  "src/data/libraryCopyCorrections.ts",
+  "src/data/libraryKeyword25.json",
+  "src/data/libraryReview.ts",
+  "src/data/libraryReviewStatus.json",
+  "src/data/libraryTopicSeo.ts",
+  "src/data/routeTitleOverrides.ts",
+  "src/lib/__tests__/clinical-governance-gate.test.ts",
+  "src/lib/__tests__/library-keywords-25nov.test.ts",
+  "src/lib/__tests__/passage-semantics.test.ts",
+  "src/lib/__tests__/routeSchema.test.ts",
+  "src/pages/LibraryTopic.tsx",
+  "src/pages/__tests__/LibraryTopic.review-status.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52868
+}

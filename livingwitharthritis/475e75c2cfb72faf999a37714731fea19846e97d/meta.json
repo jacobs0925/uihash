@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "475e75c2cfb72faf999a37714731fea19846e97d",
+ "parent": "a0cf1f226558a4ff30cd49f2ac3eb7c9f179011a",
+ "date": "2026-11-20",
+ "subject": "Fix search URL state, invalid filters and accessible reset controls (#582)",
+ "pr": "582",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/__tests__/siteSearchFilters.test.ts",
+  "src/lib/siteSearchFilters.ts",
+  "src/pages/SearchPage.tsx",
+  "src/pages/__tests__/Search.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 7,
+ "ms": 82444
+}

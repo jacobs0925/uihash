@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7e9a5ce6a9bfcfc09b4398487c86730b564ce380",
+ "date": "2026-11-29",
+ "pr": "702",
+ "title": "Harden newsletter consent, local chat and privacy disclosures (#702)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 263 later commits"
+}

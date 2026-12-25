@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d4049640b0881eae46d9ceb6ac2b522642fa61c1",
+ "date": "2026-11-29",
+ "pr": "700",
+ "title": "Use neutral independence wording across owned identity surfaces (#700)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 265 later commits"
+}

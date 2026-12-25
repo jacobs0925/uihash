@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3152bd2a3a2702612b81f912c32d00b6f687fdf1",
+ "parent": "11278d79bcfef6e7aaf816c58dadcd0639cff5b2",
+ "date": "2026-12-01",
+ "subject": "Merge PR #707: AEO Searchable-driven enhancements",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/answer-engine.json",
+  "public/llms.txt",
+  "scripts/generate-ai-discovery.mjs",
+  "src/components/ApprovedClinicalArticle.tsx",
+  "src/data/approvedHubPages.json",
+  "src/pages/ApprovedArthritisHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 71358
+}

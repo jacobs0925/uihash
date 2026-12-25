@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2688bebe71a285f621aaac494d4e5e1f9700912a",
+ "parent": "32464de4bba39ee0a82e94a6b810581199422e29",
+ "date": "2026-11-25",
+ "subject": "Correct weather evidence and heat/cold emergency advice (#635)",
+ "pr": "635",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/content/blog/posts/weather-and-arthritis-pain-explained.json",
+  "src/index.css",
+  "src/lib/__tests__/weather-evidence-safety.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52820
+}

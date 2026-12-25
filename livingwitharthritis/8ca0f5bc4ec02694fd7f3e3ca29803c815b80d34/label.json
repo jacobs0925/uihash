@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8ca0f5bc4ec02694fd7f3e3ca29803c815b80d34",
+ "date": "2026-11-29",
+ "pr": "681",
+ "title": "Visually hide shared crawlable resource navigation (#681)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 284 later commits"
+}

@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0f250bd4f18020667c66e32997e15f7f130d72b1",
+ "parent": "879991a3f66a6ca2fed3f6b6fb5132cf93b05d1a",
+ "date": "2026-11-19",
+ "subject": "Replace mismatched pet photos with source-checked animal illustrations (#556)",
+ "pr": "556",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/content/pet-photo-provenance-2026-11-19.md",
+  "public/images/pets/1-horse-pet.webp",
+  "public/images/pets/11-cat-illustration.webp",
+  "public/images/pets/15-12-dog-illustration.webp",
+  "public/images/pets/2-alpaca-pet.webp",
+  "public/images/pets/README.md",
+  "src/components/pets/PetPhotoCredits.tsx",
+  "src/data/pets-arthritis.generated.ts",
+  "src/lib/__tests__/pet-image-truth.test.ts",
+  "src/pages/PetArticle.tsx",
+  "src/pages/PetsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 104196
+}

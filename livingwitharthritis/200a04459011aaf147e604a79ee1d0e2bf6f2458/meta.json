@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "200a04459011aaf147e604a79ee1d0e2bf6f2458",
+ "parent": "dbd09ff00578b7258f3342350c21baa1e2eecf5e",
+ "date": "2026-11-18",
+ "subject": "Repair four glossary search responses and remove conflicting redirect noindex (#536)",
+ "pr": "536",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/seo-redirect-map.mjs",
+  "scripts/write-redirect-html.mjs",
+  "src/data/glossary-content.ts",
+  "src/data/prerender-routes.generated.json",
+  "src/lib/__tests__/glossary-source-checked.test.ts",
+  "src/lib/__tests__/gsc-glossary-first-response.test.ts",
+  "src/lib/__tests__/host-redirects.test.ts",
+  "src/pages/GlossaryTerm.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 51768
+}

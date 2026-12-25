@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "975a608dd60f6480018f1bbd92da230ab7d78daf",
+ "parent": "432cd3178d6a6a54ff83b760cf32a9ecb7c9e7d8",
+ "date": "2026-11-26",
+ "subject": "Publish approved arthritis flagship wording (#655)",
+ "pr": "655",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/inject-canonicals.mjs",
+  "src/data/arthritisFlagshipApproved.json",
+  "src/lib/__tests__/passage-semantics.test.ts",
+  "src/lib/__tests__/priority-sources-gate.test.ts",
+  "src/pages/conditions/Arthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 45,
+ "ms": 75422
+}

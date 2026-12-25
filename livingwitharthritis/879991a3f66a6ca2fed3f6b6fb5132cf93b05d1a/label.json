@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "879991a3f66a6ca2fed3f6b6fb5132cf93b05d1a",
+ "date": "2026-11-19",
+ "pr": "555",
+ "title": "Keep article sitemap specific and correct seated/standing clip mismatch (#555)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 406 later commits"
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fdf5e6a8aa89b2e7b4a743aeb34186f43e0df956",
+ "parent": "1929a997d2c15ee598a0e2310e39c9279fd0f755",
+ "date": "2026-11-18",
+ "subject": "Give Connect Groups a clear enquiry path (#548)",
+ "pr": "548",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/__tests__/connect-groups-enquiry.test.tsx",
+  "src/pages/stubs/index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 0,
+ "ms": 67283
+}

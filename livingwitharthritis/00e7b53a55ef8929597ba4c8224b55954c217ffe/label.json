@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "00e7b53a55ef8929597ba4c8224b55954c217ffe",
+ "date": "2026-11-18",
+ "pr": "545",
+ "title": "Link the charity social profiles consistently across the website (#545)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 416 later commits"
+}

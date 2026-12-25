@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9967605d2279e4d346cadaf4615a5c50e0a479eb",
+ "date": "2026-11-22",
+ "pr": "594",
+ "title": "Apply reviewed homepage, safety and PIP wording (#594)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 372 later commits"
+}

@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c4885499be359295920c7ab2ae759d8d370f61a0",
+ "parent": "53ccb87ab06ae076a4a466c227f1d9cd9c14f89c",
+ "date": "2026-11-18",
+ "subject": "Connect useful search visits to relevant resources and measure navigation (#540)",
+ "pr": "540",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/RecommendedNextStep.tsx",
+  "src/components/__tests__/RecommendedNextStep.test.tsx",
+  "src/lib/__tests__/content-loops-aeo.test.ts",
+  "src/lib/recommendedNextSteps.mjs",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 50962
+}

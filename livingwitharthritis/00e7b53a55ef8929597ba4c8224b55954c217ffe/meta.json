@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "00e7b53a55ef8929597ba4c8224b55954c217ffe",
+ "parent": "fdd4a59c4e4f504a4cab463282990198d6015127",
+ "date": "2026-11-18",
+ "subject": "Link the charity social profiles consistently across the website (#545)",
+ "pr": "545",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "src/components/SocialLinks.tsx",
+  "src/config/__tests__/social-media.test.ts",
+  "src/config/social-media.ts",
+  "src/lib/__tests__/seo-identity.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 66127
+}

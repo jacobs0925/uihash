@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4d88fa7a893be2b46c6b6f67230da553361b66b3",
+ "date": "2026-11-29",
+ "pr": "698",
+ "title": "Use neutral independence wording in the shared footer (#698)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 267 later commits"
+}

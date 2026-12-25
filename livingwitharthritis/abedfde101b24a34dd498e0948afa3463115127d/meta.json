@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "abedfde101b24a34dd498e0948afa3463115127d",
+ "parent": "5edc3e03b993ba26d85207f2e382d2a17a47ddad",
+ "date": "2026-11-19",
+ "subject": "Keep genuine FAQ and pet breadcrumbs after hydration (#554)",
+ "pr": "554",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "e2e/route-smoke.spec.ts",
+  "src/components/RouteFocus.test.tsx",
+  "src/components/RouteFocus.tsx",
+  "src/components/ui/PageBreadcrumb.test.tsx",
+  "src/pages/FAQ.tsx",
+  "src/pages/PetArticle.tsx",
+  "src/pages/PetsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 6,
+ "ms": 202609
+}

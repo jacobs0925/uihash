@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a8673350f8b626e4cae4639a8f9d62b75498136a",
+ "date": "2026-11-24",
+ "pr": "612",
+ "title": "Correct symptom checker NHS safety escalation and review status (#612)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 356 later commits"
+}

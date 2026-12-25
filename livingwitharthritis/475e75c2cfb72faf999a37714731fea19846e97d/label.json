@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "475e75c2cfb72faf999a37714731fea19846e97d",
+ "date": "2026-11-20",
+ "pr": "582",
+ "title": "Fix search URL state, invalid filters and accessible reset controls (#582)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 380 later commits"
+}

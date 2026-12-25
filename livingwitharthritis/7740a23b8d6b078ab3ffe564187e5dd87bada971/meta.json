@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7740a23b8d6b078ab3ffe564187e5dd87bada971",
+ "parent": "e08771f607e71e0772c6fa51f20626a2833ace82",
+ "date": "2026-11-29",
+ "subject": "Clarify homepage control and remove duplicate footer hub links (#690)",
+ "pr": "690",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/resources/ankle-exercise-programme.html",
+  "public/resources/knee-joint-map.html",
+  "src/components/Footer.tsx",
+  "src/components/Header.tsx",
+  "src/lib/__tests__/navigation-discovery-clarity.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 73405
+}

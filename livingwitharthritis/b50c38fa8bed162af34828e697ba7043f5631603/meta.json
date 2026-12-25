@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b50c38fa8bed162af34828e697ba7043f5631603",
+ "parent": "c0173f5f9eedc483b56d2aa5ad4753d7c9dc8dd5",
+ "date": "2026-11-24",
+ "subject": "Correct child arthritis waiting rules, eye safety and review status (#614)",
+ "pr": "614",
+ "components": [
+  "components",
+  "data",
+  "pages"
+ ],
+ "files": [
+  "package.json",
+  "scripts/child-health-head-data.json",
+  "scripts/generate-child-health-head-data.tsx",
+  "scripts/generate-condition-head-data.ts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/lib/child-safety.mjs",
+  "src/components/conditions/ChildArthritisSafety.tsx",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/data/childArthritisSafety.json",
+  "src/data/childSubpageFaqs.ts",
+  "src/data/conditionSubpageFaqs.ts",
+  "src/data/conditionSubpages.ts",
+  "src/data/juvenileArthritisGuide.tsx",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/child-arthritis-safety.test.ts",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/conditions/JuvenileArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 36,
+ "ms": 89895
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5d6734b64c6a0d7d3526ec35268522f8d56e878e",
+ "parent": "37d68813a210d4ac6aab3e0e71178277d45156e5",
+ "date": "2026-11-25",
+ "subject": "SEO: strengthen crawl paths and harden JSON-LD validation (#231)",
+ "pr": "231",
+ "components": [
+  "App.tsx",
+  "components"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/components/seo/CrawlableResourceLinks.tsx",
+  "src/lib/jsonLd.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 72532
+}

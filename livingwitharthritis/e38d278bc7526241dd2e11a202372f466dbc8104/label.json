@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e38d278bc7526241dd2e11a202372f466dbc8104",
+ "date": "2026-11-22",
+ "pr": "593",
+ "title": "Restore explicit prerendering with secure ts-deepmerge 8 compatibility (#593)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 373 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "c8ba0efac6e1436af381a89bbb699346f093ee42",
+ "date": "2026-11-26",
+ "pr": "650",
+ "title": "Publish approved NHS-sourced rewrites and distinct arthritis hub navigation (#650)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 313 later commits"
+}

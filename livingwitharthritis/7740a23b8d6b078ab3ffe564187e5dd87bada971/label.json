@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7740a23b8d6b078ab3ffe564187e5dd87bada971",
+ "date": "2026-11-29",
+ "pr": "690",
+ "title": "Clarify homepage control and remove duplicate footer hub links (#690)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 272 later commits"
+}

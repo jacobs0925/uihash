@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4d2f6385898c7007d0f0f95520ba751289385a59",
+ "parent": "876f7568c70fe863b0600caf016f7a82add67938",
+ "date": "2026-11-22",
+ "subject": "Unsubscribe page: truthful draft-and-send flow, no removal claims (reviewed) (#599)",
+ "pr": "599",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/Unsubscribe.tsx",
+  "src/pages/__tests__/Unsubscribe.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 9,
+ "ms": 61570
+}

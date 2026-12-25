@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1082ef3671b6b3de89b27275d2974b9da703d886",
+ "parent": "6ca58eae04b8fb078c2659fd2b4b53abda136ce5",
+ "date": "2026-11-19",
+ "subject": "Restore photo-matched red landing hero and orange encouragement ribbon (#552)",
+ "pr": "552",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "src/components/Header.tsx",
+  "src/components/landing/HomeSupportStrip.tsx",
+  "src/components/landing/MotivationMarquee.css",
+  "src/components/landing/MotivationMarquee.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/MotivationMarquee.test.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 10,
+ "ms": 178417
+}

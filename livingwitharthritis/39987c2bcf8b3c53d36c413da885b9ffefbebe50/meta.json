@@ -1,0 +1,36 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "39987c2bcf8b3c53d36c413da885b9ffefbebe50",
+ "parent": "a2214cfcbf9dccf682ff3b55976b749dab56da3f",
+ "date": "2026-11-17",
+ "subject": "Add source-linked five-guide summaries and UK term explanations (#522)",
+ "pr": "522",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/inject-canonicals.mjs",
+  "scripts/static-article-html.mjs",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/components/seo/AeoEnhancement.tsx",
+  "src/components/seo/DirectAnswerCapsule.tsx",
+  "src/components/seo/__tests__/DirectAnswerCapsule.test.tsx",
+  "src/components/ui/PageHero.tsx",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/data/content-modifications.json",
+  "src/data/international-lexicon.json",
+  "src/data/priority-direct-answers.json",
+  "src/lib/priorityDirectAnswer.ts",
+  "src/pages/conditions/HipArthritis.tsx",
+  "src/pages/conditions/KneeArthritis.tsx",
+  "src/pages/pillar/DietGuide.tsx",
+  "src/pages/supplements/SupplementsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 37,
+ "ms": 183505
+}

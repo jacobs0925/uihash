@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "984b5127b8cf13c986584b94797df371784c3f96",
+ "date": "2026-11-28",
+ "pr": "678",
+ "title": "Homepage: split head and summary into landing components, lazy below-the-fold sections, a11y checks (#678)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 287 later commits"
+}

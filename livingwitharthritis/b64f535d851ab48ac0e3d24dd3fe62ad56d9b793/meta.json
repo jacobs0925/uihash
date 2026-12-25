@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b64f535d851ab48ac0e3d24dd3fe62ad56d9b793",
+ "parent": "a96fed47ce6818d779110953979cb367fe666044",
+ "date": "2026-11-25",
+ "subject": "Apply approved NICE-aligned diet comparison correction (#640)",
+ "pr": "640",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/clinical-head-overrides.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/data/comparison-content.ts",
+  "src/lib/__tests__/diet-comparison-approved.test.ts",
+  "src/lib/__tests__/dmard-classification.test.ts",
+  "src/pages/ComparisonPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 61296
+}

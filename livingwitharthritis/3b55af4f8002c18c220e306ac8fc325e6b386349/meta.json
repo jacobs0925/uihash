@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3b55af4f8002c18c220e306ac8fc325e6b386349",
+ "parent": "b3927f68e11c591eafbbf625cb3075179e5a74da",
+ "date": "2026-12-01",
+ "subject": "Privacy policy: add Searchable Analytics to analytics vendors (#711)",
+ "pr": "711",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/PrivacyPolicy.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 72791
+}

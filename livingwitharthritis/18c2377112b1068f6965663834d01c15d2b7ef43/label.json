@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "18c2377112b1068f6965663834d01c15d2b7ef43",
+ "date": "2026-11-18",
+ "pr": "534",
+ "title": "Make practical help clearer with a calm homepage and readable mobile menu (#534)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "background-color: rgb(214, 0, 0) → rgb(255, 255, 255) undone by a592493a \"Restore requested red homepage with white text (#550)\"; color: rgb(255, 255, 255) → rgb(0, 0, 0) undone by a592493a \"Restore requested red homepage with white text (#550)\"; color: rgb(255, 255, 255) → rgb(0, 0, 0) undone by a592493a \"Restore requested red homepage with white text (#550)\""
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1248dba74ebee994ac6e6866a1565af975425e6c",
+ "parent": "c2bf000c92706f3b63ee0298fbe5cd3e57674f21",
+ "date": "2026-11-28",
+ "subject": "Add verified topic discovery map for supplied research keywords (#672)",
+ "pr": "672",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/__tests__/research-topic-discovery.test.ts",
+  "src/lib/researchTopicDiscovery.ts",
+  "src/lib/siteSearchCatalog.ts",
+  "src/pages/SearchPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 83070
+}

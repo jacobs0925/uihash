@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5b14ccf3c8f71d07bc2dee8f9bbc50e88dc695b4",
+ "parent": "46c64596731f29d6eb838275dd1183575a03d6dc",
+ "date": "2026-11-19",
+ "subject": "Correct urgent NHS111 contact label and guidance (#559)",
+ "pr": "559",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/ai/EmergencyRedirectDialog.tsx",
+  "src/components/ai/__tests__/EmergencyRedirectDialog.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52843
+}

@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "11278d79bcfef6e7aaf816c58dadcd0639cff5b2",
+ "parent": "63a8f43e3e94226186c990f26631b4c00ebc2bb9",
+ "date": "2026-11-30",
+ "subject": "New guides: home exercises for arthritis, gentle exercise for older adults with osteoarthritis (#706)",
+ "pr": "706",
+ "components": [
+  "App.tsx",
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/llms.txt",
+  "public/_redirects",
+  "public/ai.txt",
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/__tests__/llms-current-content.test.ts",
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "scripts/generate-ai-discovery.mjs",
+  "scripts/prerender-routes.mjs",
+  "scripts/sync-support-head.ts",
+  "src/App.tsx",
+  "src/data/exerciseGuides.ts",
+  "src/data/prerender-routes.generated.json",
+  "src/data/reviewRecords.json",
+  "src/lib/__tests__/exercise-guides.test.ts",
+  "src/lib/guideRegistry.ts",
+  "src/pages/guides/HomeExercisesForArthritis.tsx",
+  "src/pages/guides/OsteoarthritisExerciseOlderAdults.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53255
+}

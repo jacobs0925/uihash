@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4a9e6c4f34d3deeaf80b7c91273308a69d23e49f",
+ "parent": "476e5ed718cb9a39ded8fae1388163d8832c1aa8",
+ "date": "2026-12-02",
+ "subject": "Round 5: Bing alt-text fixes (related-article and blog-card thumbnails, cover alt overrides) (#719)",
+ "pr": "719",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/RelatedArticles.tsx",
+  "src/components/blog/BlogCard.tsx",
+  "src/data/cover-alt-overrides.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 55183
+}

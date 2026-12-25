@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "58f67a704eda6b586eb6c5324724732a5883db81",
+ "parent": "55c9020ffcf838658ee454d2682f064df8774e29",
+ "date": "2026-11-28",
+ "subject": "Visibility pass 28 Nov: best-page map, free UK support comparison, newly diagnosed answer (#669)",
+ "pr": "669",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/llms.txt",
+  "scripts/generate-ai-discovery.mjs",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/llms-structure.test.ts",
+  "src/lib/__tests__/visibility-28-nov.test.ts",
+  "src/pages/guides/FreeArthritisResourcesUK.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 76723
+}

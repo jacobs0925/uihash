@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "bf643dd24c7ef3b95845286cc3af8ca5385a14d2",
+ "parent": "2f6f380050bd4f01a1ddce5e0001a3413c712ed2",
+ "date": "2026-11-23",
+ "subject": "Helpline wording: match confirmed service scope (owner-approved copy) (#603)",
+ "pr": "603",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/__tests__/helpline-initial-html.test.mjs",
+  "scripts/data/rendered-bodies.overrides.json",
+  "scripts/route-head-curated.json",
+  "src/components/Header.tsx",
+  "src/hooks/useStreamingChat.ts",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/pages/HealthcareProfessionals.tsx",
+  "src/pages/stubs/index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 0,
+ "ms": 67981
+}

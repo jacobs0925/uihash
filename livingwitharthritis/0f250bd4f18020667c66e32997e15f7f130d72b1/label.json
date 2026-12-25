@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "0f250bd4f18020667c66e32997e15f7f130d72b1",
+ "date": "2026-11-19",
+ "pr": "556",
+ "title": "Replace mismatched pet photos with source-checked animal illustrations (#556)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 405 later commits"
+}

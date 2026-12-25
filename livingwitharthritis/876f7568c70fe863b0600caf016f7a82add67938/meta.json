@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "876f7568c70fe863b0600caf016f7a82add67938",
+ "parent": "fe189babeea904f68e8c7998f5f3f8cdf512314d",
+ "date": "2026-11-22",
+ "subject": "Homepage: add Start-here navigator with honest routes (reviewed) (#598)",
+ "pr": "598",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/landing/InteractiveStartPath.tsx",
+  "src/components/landing/__tests__/InteractiveStartPath.test.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 61522
+}

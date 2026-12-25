@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "46c64596731f29d6eb838275dd1183575a03d6dc",
+ "parent": "1fe8b0aa489906befaa53b118e87bd570f087a35",
+ "date": "2026-11-19",
+ "subject": "Refresh Connect cards with quiet accessible motion (#558)",
+ "pr": "558",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/Footer.tsx",
+  "src/components/FooterConnect.tsx",
+  "src/components/SocialLinks.tsx",
+  "src/components/__tests__/FooterConnect.test.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 8,
+ "ms": 183353
+}

@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "45681a1e75033712e2bfb1c87740a8ed290034e1",
+ "parent": "f65dd7b2485a80d21862ac2a1d331c45edffd499",
+ "date": "2026-11-29",
+ "subject": "Clarify charity services and governance evidence (#697)",
+ "pr": "697",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/data/transparency-rendered-bodies.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/transparency-head-overrides.json",
+  "src/components/landing/FounderStoryBand.tsx",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/pages/AboutUs.tsx",
+  "src/pages/Governance.tsx",
+  "src/pages/ImpactStories.tsx",
+  "src/pages/TrustCredibility.tsx",
+  "src/pages/__tests__/transparency-claims.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 21,
+ "ms": 117941
+}

@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7e9a5ce6a9bfcfc09b4398487c86730b564ce380",
+ "parent": "4bcea183e59bf6caf82c5fc6c85e8f1dc2212523",
+ "date": "2026-11-29",
+ "subject": "Harden newsletter consent, local chat and privacy disclosures (#702)",
+ "pr": "702",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/data/privacy-risk-head.json",
+  "scripts/inject-canonicals.mjs",
+  "src/components/EmailSignupForm.tsx",
+  "src/components/__tests__/EmailSignupForm.outcomes.test.tsx",
+  "src/components/__tests__/GeoPageActions.test.tsx",
+  "src/hooks/__tests__/useStreamingChat.lifecycle.test.ts",
+  "src/hooks/useStreamingChat.ts",
+  "src/lib/__tests__/backendSubmit.test.ts",
+  "src/lib/__tests__/website-risk-boundaries.test.ts",
+  "src/lib/backendSubmit.ts",
+  "src/lib/chatbot/optimizedChatService.ts",
+  "src/pages/PrivacyPolicy.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 73593
+}

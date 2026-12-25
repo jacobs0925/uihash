@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "1082ef3671b6b3de89b27275d2974b9da703d886",
+ "date": "2026-11-19",
+ "pr": "552",
+ "title": "Restore photo-matched red landing hero and orange encouragement ribbon (#552)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 409 later commits"
+}

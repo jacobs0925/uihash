@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "18c2377112b1068f6965663834d01c15d2b7ef43",
+ "parent": "88b034646ef34d177a8b039b45648067911cd7c1",
+ "date": "2026-11-18",
+ "subject": "Make practical help clearer with a calm homepage and readable mobile menu (#534)",
+ "pr": "534",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "src/components/Header.tsx",
+  "src/components/landing/HomeJobRouter.tsx",
+  "src/components/landing/MotivationMarquee.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 29,
+ "ms": 178632
+}

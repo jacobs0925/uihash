@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a2214cfcbf9dccf682ff3b55976b749dab56da3f",
+ "parent": "341b6850cbc9459afb539ed506cf981ad05d2b91",
+ "date": "2026-11-17",
+ "subject": "Keep mobile offline-panel Dismiss label inside its button (#523)",
+ "pr": "523",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/pwa/InstallBanner.tsx",
+  "src/lib/__tests__/offline-printables-ui.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 65413
+}

@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d9121714badf0eb14443b0dbc11441ecaf1aee1d",
+ "parent": "eb3328c546c225c73bce4230ef0477cdf9c1507a",
+ "date": "2026-11-24",
+ "subject": "Embed public bone-health film on the osteoporosis and arthritis guide (#609)",
+ "pr": "609",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/__tests__/ArticleVideo.test.tsx",
+  "src/components/blog/ArticleVideo.tsx",
+  "src/data/blogVideos.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53135
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b50c38fa8bed162af34828e697ba7043f5631603",
+ "date": "2026-11-24",
+ "pr": "614",
+ "title": "Correct child arthritis waiting rules, eye safety and review status (#614)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 354 later commits"
+}

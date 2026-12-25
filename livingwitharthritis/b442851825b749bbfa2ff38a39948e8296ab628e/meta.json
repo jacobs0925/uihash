@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b442851825b749bbfa2ff38a39948e8296ab628e",
+ "parent": "2688bebe71a285f621aaac494d4e5e1f9700912a",
+ "date": "2026-11-25",
+ "subject": "Correct activity diary pacing, NICE scope and urgent joint advice (#636)",
+ "pr": "636",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/content/blog/posts/activity-diary-arthritis-frailty-uk.json",
+  "src/index.css",
+  "src/lib/__tests__/activity-diary-nice-scope.test.ts",
+  "src/lib/__tests__/confusion-template-safety.test.ts",
+  "src/lib/__tests__/record-links-expansion.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52781
+}

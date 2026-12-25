@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9c8cb7c71849d099876530c6e0662ed3ec2bc5c6",
+ "date": "2026-11-24",
+ "pr": "611",
+ "title": "Remove unsupported arthritis treatment promises and correct reviewer title (#611)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 357 later commits"
+}

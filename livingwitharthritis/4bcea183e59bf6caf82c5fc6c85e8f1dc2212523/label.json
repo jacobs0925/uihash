@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4bcea183e59bf6caf82c5fc6c85e8f1dc2212523",
+ "date": "2026-11-29",
+ "pr": "701",
+ "title": "Publish approved arthritis hubs and neutral website comparison (#701)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 264 later commits"
+}

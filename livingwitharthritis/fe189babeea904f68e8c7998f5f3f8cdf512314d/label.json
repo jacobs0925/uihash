@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fe189babeea904f68e8c7998f5f3f8cdf512314d",
+ "date": "2026-11-22",
+ "pr": "597",
+ "title": "Fix flare action plan urgent-care wording (owner-approved) (#597)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 369 later commits"
+}

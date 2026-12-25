@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c379be47114b8ef3991d7cc927adfc841b4fbc1f",
+ "parent": "d9121714badf0eb14443b0dbc11441ecaf1aee1d",
+ "date": "2026-11-24",
+ "subject": "Make long direct answers easier to read without changing their words (#610)",
+ "pr": "610",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/__tests__/readable-answer-html.test.ts",
+  "scripts/static-article-html.mjs",
+  "src/lib/__tests__/readableParagraphs.test.ts",
+  "src/lib/readableParagraphs.d.mts",
+  "src/lib/readableParagraphs.mjs",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52881
+}

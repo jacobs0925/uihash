@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c0173f5f9eedc483b56d2aa5ad4753d7c9dc8dd5",
+ "parent": "a8673350f8b626e4cae4639a8f9d62b75498136a",
+ "date": "2026-11-24",
+ "subject": "Correct treatment guide safety and pending review metadata (#613)",
+ "pr": "613",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "scripts/generate-hub-guide-head-data.ts",
+  "scripts/hub-guide-head-data.json",
+  "scripts/inject-canonicals.mjs",
+  "src/components/HubGuidePage.tsx",
+  "src/data/hubGuides/complementaryTherapies.ts",
+  "src/data/hubGuides/drugGuide.ts",
+  "src/data/hubGuides/types.ts",
+  "src/lib/__tests__/treatment-safety-update.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52939
+}

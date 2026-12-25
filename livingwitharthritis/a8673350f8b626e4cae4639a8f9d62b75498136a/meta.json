@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a8673350f8b626e4cae4639a8f9d62b75498136a",
+ "parent": "9c8cb7c71849d099876530c6e0662ed3ec2bc5c6",
+ "date": "2026-11-24",
+ "subject": "Correct symptom checker NHS safety escalation and review status (#612)",
+ "pr": "612",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/nice-safety-overrides.json",
+  "src/components/tools/SymptomQuiz.tsx",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/data/__tests__/symptomChecker.test.ts",
+  "src/data/clinical/ukCitations.ts",
+  "src/data/symptomChecker.ts",
+  "src/lib/__tests__/checker-faq-email-cro.test.ts",
+  "src/pages/SymptomChecker.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 8,
+ "ms": 71302
+}

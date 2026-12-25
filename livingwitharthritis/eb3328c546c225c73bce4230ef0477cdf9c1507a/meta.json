@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "eb3328c546c225c73bce4230ef0477cdf9c1507a",
+ "parent": "a5ad5d3f10e569973726bfad0ac23a1935861da9",
+ "date": "2026-11-23",
+ "subject": "Add reader-controlled videos to three matching blog guides (#608)",
+ "pr": "608",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".htaccess",
+  "index.html",
+  "public/_headers",
+  "src/components/__tests__/ArticleVideo.test.tsx",
+  "src/components/blog/ArticleVideo.tsx",
+  "src/data/blogVideos.ts",
+  "src/lib/__tests__/csp-policy.test.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53341
+}

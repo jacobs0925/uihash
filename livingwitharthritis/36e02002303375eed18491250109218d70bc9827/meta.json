@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "36e02002303375eed18491250109218d70bc9827",
+ "parent": "ea5bc6ac964aa6902246d27b5c0c811b338fc2d8",
+ "date": "2026-11-29",
+ "subject": "Helpline: confirmed hours, fuller page and verified helplines; Connect Groups facts (#688)",
+ "pr": "688",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "public/sitemap.xml",
+  "scripts/__tests__/helpline-initial-html.test.mjs",
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "scripts/sync-support-head.ts",
+  "src/config/contact.ts",
+  "src/data/answerGuides.ts",
+  "src/data/supportPages.ts",
+  "src/lib/__tests__/support-pages.test.ts",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/pages/Contact.tsx",
+  "src/pages/guides/NewlyDiagnosedRheumatoidArthritis.tsx",
+  "src/pages/support/CaringForSomeoneWithArthritis.tsx",
+  "src/pages/support/ConnectGroups.tsx",
+  "src/pages/support/Helpline.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 25,
+ "ms": 113071
+}

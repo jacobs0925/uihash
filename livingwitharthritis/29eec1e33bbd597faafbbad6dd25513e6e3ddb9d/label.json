@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "29eec1e33bbd597faafbbad6dd25513e6e3ddb9d",
+ "date": "2026-12-02",
+ "pr": null,
+ "title": "Merge PR #725: Freshness batch 1 — refresh 10 oldest condition & hub pages",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 245 later commits"
+}

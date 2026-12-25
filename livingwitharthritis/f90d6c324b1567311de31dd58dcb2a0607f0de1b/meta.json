@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f90d6c324b1567311de31dd58dcb2a0607f0de1b",
+ "parent": "475e75c2cfb72faf999a37714731fea19846e97d",
+ "date": "2026-11-20",
+ "subject": "Fix contact draft recovery, validation and unverified response promises (#583)",
+ "pr": "583",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/landing/ContactSection.test.tsx",
+  "src/components/landing/ContactSection.tsx",
+  "src/lib/__tests__/backendSubmit.test.ts",
+  "src/lib/backendSubmit.ts",
+  "src/pages/Contact.tsx",
+  "tests/visual/contact-section-e2e.spec.ts",
+  "tests/visual/contact-section.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 5,
+ "ms": 187759
+}

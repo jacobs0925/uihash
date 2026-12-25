@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9a4350518f57527c9eb0e0b787f1f5c88ddd423a",
+ "parent": "ad9b5de3f12914cb15f37764731f3de498919b20",
+ "date": "2026-11-28",
+ "subject": "Separate UK geography from owned arthritis titles (#680)",
+ "pr": "680",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/library-head-data.json",
+  "scripts/route-head-curated.json",
+  "src/components/Footer.tsx",
+  "src/components/InternalLinks.tsx",
+  "src/data/arthritisFlagshipApproved.json",
+  "src/data/libraryTopicSeo.ts",
+  "src/data/routeTitleOverrides.ts",
+  "src/lib/__tests__/owned-title-geography.test.ts",
+  "src/lib/__tests__/passage-semantics.test.ts",
+  "src/lib/guideRegistry.ts",
+  "src/pages/ArthritisSupportIndex.tsx",
+  "src/pages/FAQ.tsx",
+  "src/pages/Library.tsx",
+  "src/pages/ResourceDirectory.tsx",
+  "src/pages/Sitemap.tsx",
+  "src/pages/about/UkArthritisSearchInsights.tsx",
+  "src/pages/conditions/Arthritis.tsx",
+  "src/pages/guides/UnderstandingPain.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx",
+  "src/pages/pillar/HealthServicesGuide.tsx",
+  "src/pages/stubs/index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 16,
+ "ms": 159309
+}

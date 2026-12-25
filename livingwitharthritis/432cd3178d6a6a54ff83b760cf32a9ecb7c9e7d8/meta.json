@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "432cd3178d6a6a54ff83b760cf32a9ecb7c9e7d8",
+ "parent": "e8cff48edac1129ccf1910e6477b9a4e20a5e0e1",
+ "date": "2026-11-26",
+ "subject": "Add topic-matched links to page-two search guides (#654)",
+ "pr": "654",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/seo/KeywordRelatedLinks.tsx",
+  "src/data/readerJourneyLinks.json",
+  "src/lib/__tests__/gsc-page-two-links.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54168
+}

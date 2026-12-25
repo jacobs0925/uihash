@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "ab4fa35d27cf51363281b00cba4d2b65c30d2068",
+ "date": "2026-11-28",
+ "pr": "667",
+ "title": "Holistic frontend, trust, SEO, GEO and accessibility upgrades (#667)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 299 later commits"
+}

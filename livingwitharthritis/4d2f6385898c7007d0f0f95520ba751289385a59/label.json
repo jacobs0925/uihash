@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4d2f6385898c7007d0f0f95520ba751289385a59",
+ "date": "2026-11-22",
+ "pr": "599",
+ "title": "Unsubscribe page: truthful draft-and-send flow, no removal claims (reviewed) (#599)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 367 later commits"
+}

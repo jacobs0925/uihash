@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5202bcc0bb97db463802636f3d56952e08067996",
+ "parent": "953bf5cd26b0ee2a874c77d0c186b33ae2e178c8",
+ "date": "2026-11-15",
+ "subject": "Contact placeholder: full stop instead of emdash (#479)",
+ "pr": "479",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/search-index.json",
+  "scripts/data/rendered-bodies.json",
+  "src/components/contact/GbpMapSection.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46280
+}

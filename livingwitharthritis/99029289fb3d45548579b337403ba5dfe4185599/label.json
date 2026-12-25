@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "99029289fb3d45548579b337403ba5dfe4185599",
+ "date": "2026-11-15",
+ "pr": "471",
+ "title": "Round 3 Phase 3: Joint Routine Builder on knee + hip guides (#471)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 485 later commits"
+}

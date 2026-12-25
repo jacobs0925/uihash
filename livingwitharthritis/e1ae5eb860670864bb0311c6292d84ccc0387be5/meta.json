@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e1ae5eb860670864bb0311c6292d84ccc0387be5",
+ "parent": "08544504e5da374261386bb896d3a9b7127bc425",
+ "date": "2026-11-03",
+ "subject": "Compress tai chi hero, add share image to ankle programme, hide video thumbs from play-button names",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/openverse/wellness-02-tai-chi-young-and-old.webp",
+  "public/resources/ankle-exercise-programme.html",
+  "src/pages/exercises/TaiChiForBalance.tsx",
+  "src/pages/exercises/TaiChiForBeginners.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 4,
+ "ms": 83282
+}

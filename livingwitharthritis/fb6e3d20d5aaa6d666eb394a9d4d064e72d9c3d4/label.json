@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fb6e3d20d5aaa6d666eb394a9d4d064e72d9c3d4",
+ "date": "2026-11-11",
+ "pr": "440",
+ "title": "feat(guides): 2.5D SVG JointVisualizer on knee/hip OA guides; NG226-sourced AEO answers (#440)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 511 later commits"
+}

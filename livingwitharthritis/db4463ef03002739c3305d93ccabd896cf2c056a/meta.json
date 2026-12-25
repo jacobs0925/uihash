@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "db4463ef03002739c3305d93ccabd896cf2c056a",
+ "parent": "4b60e5ce9b787797fd566692136ce9fa8b7faaaf",
+ "date": "2026-11-12",
+ "subject": "growth(M3): /partners share-today pack linking the 4 gold pillars; remove unsourced reach and SEO promises (#452)",
+ "pr": "452",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "src/lib/__tests__/partner-share-pack-m3-12-nov.test.ts",
+  "src/pages/HealthcareProfessionals.tsx",
+  "src/pages/Partners.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 7,
+ "ms": 64183
+}

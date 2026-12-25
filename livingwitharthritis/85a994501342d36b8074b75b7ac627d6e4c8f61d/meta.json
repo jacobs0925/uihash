@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "85a994501342d36b8074b75b7ac627d6e4c8f61d",
+ "parent": "84672dd7d5aa32ce4d58b78afb365b1ccf4c79e5",
+ "date": "2026-11-17",
+ "subject": "Stop mobile help launcher covering article and card text (#513)",
+ "pr": "513",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/ChatBotWidget.tsx",
+  "src/lib/__tests__/mobile-help-layout.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 178375
+}

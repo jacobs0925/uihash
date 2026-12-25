@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "db6ad474f87e78209af9488ad28e39f406087ee7",
+ "date": "2026-11-11",
+ "pr": "447",
+ "title": "Restore David Williams as founder (revert #445); Louis Maxwell stays Operations Director (#447)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 505 later commits"
+}

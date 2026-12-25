@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "85a994501342d36b8074b75b7ac627d6e4c8f61d",
+ "date": "2026-11-17",
+ "pr": "513",
+ "title": "Stop mobile help launcher covering article and card text (#513)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 445 later commits"
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "211c240de27dada6a18e20e536ea7c305e30bc64",
+ "parent": "08ea6df046474f0ff42e40c659046212659010f2",
+ "date": "2026-11-06",
+ "subject": "chore: strengthen shared SEO metadata checks (#401)",
+ "pr": "401",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "docs/seo/TECHNICAL-AUDIT-2026-11-06.md",
+  "index.html",
+  "src/components/SeoDefaults.tsx",
+  "src/lib/seoMeta.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44289
+}

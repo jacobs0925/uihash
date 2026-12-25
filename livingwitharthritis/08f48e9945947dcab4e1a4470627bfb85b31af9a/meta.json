@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "08f48e9945947dcab4e1a4470627bfb85b31af9a",
+ "parent": "743ebdc090fa8bfd27962fdc9796e651c32a2dc5",
+ "date": "2026-11-14",
+ "subject": "AEO: cross-market terminology synonym blocks on priority pages (#467)",
+ "pr": "467",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "package.json",
+  "public/search-index.json",
+  "scripts/aeo-synonyms.json",
+  "scripts/generate-aeo-synonyms.ts",
+  "scripts/inject-canonicals.mjs",
+  "src/components/seo/AeoEnhancement.tsx",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/aeo-synonyms.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52267
+}

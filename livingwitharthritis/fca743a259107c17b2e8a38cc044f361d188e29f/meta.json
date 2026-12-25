@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fca743a259107c17b2e8a38cc044f361d188e29f",
+ "parent": "fb6e3d20d5aaa6d666eb394a9d4d064e72d9c3d4",
+ "date": "2026-11-11",
+ "subject": "M3 PIP pillar gold: Louis Maxwell review layer + Start here router on /guides/benefits-pip; tracker 11 Nov (#441)",
+ "pr": "441",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/lib/__tests__/gsc-champions-47-48-28-sep.test.ts",
+  "src/lib/__tests__/pip-pillar-m3-11-nov.test.ts",
+  "src/lib/__tests__/visibility-sprint-shoes-turmeric.test.ts",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 10,
+ "ms": 128870
+}

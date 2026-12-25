@@ -1,0 +1,33 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d0d7c9e5de554938bd859a30a65d35cd0541922e",
+ "parent": "ab65ddd9253e2371e9648c17cbb883d6ef5d812a",
+ "date": "2026-11-03",
+ "subject": "Strengthen arthritis cluster pages (GP section, hub links, reviewer schema, titles) (#374)",
+ "pr": "374",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "scripts/ai-head-data.json",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/components/seo/ClusterGpAndLinks.tsx",
+  "src/pages/conditions/AnkylosingSpondylitis.tsx",
+  "src/pages/conditions/Gout.tsx",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/HipArthritis.tsx",
+  "src/pages/conditions/KneeArthritis.tsx",
+  "src/pages/conditions/Osteoarthritis.tsx",
+  "src/pages/conditions/PsoriaticArthritis.tsx",
+  "src/pages/conditions/RheumatoidArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 13,
+ "ms": 185677
+}

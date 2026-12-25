@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b6239eb19228a2889d987a6c228052823407666c",
+ "date": "2026-11-15",
+ "pr": "482",
+ "title": "OA hub subpage links + contextual hub link from glucosamine post (#482)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 474 later commits"
+}

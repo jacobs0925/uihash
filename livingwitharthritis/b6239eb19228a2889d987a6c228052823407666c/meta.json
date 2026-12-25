@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b6239eb19228a2889d987a6c228052823407666c",
+ "parent": "781547e55477c09b54ae16b140f2bdecbc0ef304",
+ "date": "2026-11-15",
+ "subject": "OA hub subpage links + contextual hub link from glucosamine post (#482)",
+ "pr": "482",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/search-index.json",
+  "scripts/blog-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/glucosamine-vs-collagen.json",
+  "src/pages/conditions/Osteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 72513
+}

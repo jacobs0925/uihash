@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "95e6f1c99d1f5c57dedcee94601d2514d819082f",
+ "parent": "b5ad33c42994a63c0d99652bc09548c1b7750f3d",
+ "date": "2026-11-05",
+ "subject": "Add monthly magazine archive at /magazine (#393)",
+ "pr": "393",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/magazine/.gitkeep",
+  "scripts/prerender-routes.mjs",
+  "src/App.tsx",
+  "src/components/Footer.tsx",
+  "src/components/Header.tsx",
+  "src/data/magazines.ts",
+  "src/pages/Magazine.tsx",
+  "src/pages/Sitemap.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 194260
+}

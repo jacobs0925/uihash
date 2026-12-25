@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9dc2776035bd2fdb8d45a36a82ee44a5ee24f0ae",
+ "parent": "bfd3b1a18537e11fc7f58f5cafc3d2131e020743",
+ "date": "2026-11-03",
+ "subject": "SEO: 404 page drops canonical and hreflang (noindex already set)",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/NotFound.tsx",
+  "src/pages/__tests__/NotFound.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44040
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9ee8347742880e6dd3756219aed65166ed19654a",
+ "parent": "1e269a0d37bd796fe7a21a3789ea32b4cd386c17",
+ "date": "2026-11-06",
+ "subject": "Improve AI crawler discovery for full LLM guide (#397)",
+ "pr": "397",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "src/components/seo/PageSchema.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45201
+}

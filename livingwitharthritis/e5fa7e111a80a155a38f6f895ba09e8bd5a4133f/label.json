@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e5fa7e111a80a155a38f6f895ba09e8bd5a4133f",
+ "date": "2026-11-10",
+ "pr": "433",
+ "title": "seo: link straight to final URLs, fix /living-with-arthritis crawler head, add llms.txt guide directory (#433)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 517 later commits"
+}

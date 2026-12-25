@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2fa9c6dbebc233334068508de49e127a388d14a0",
+ "date": "2026-11-01",
+ "pr": "334",
+ "title": "Fix: topic cluster links to unpublished guides (Page Not Found) (#334)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 608 later commits"
+}

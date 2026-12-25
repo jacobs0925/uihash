@@ -1,0 +1,43 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1e269a0d37bd796fe7a21a3789ea32b4cd386c17",
+ "parent": "a0dac78437886c262246d35d89f15c99cf9b760b",
+ "date": "2026-11-05",
+ "subject": "Fix Semrush Site Audit (Nov 2026): schema, Threads, duplicates, speed, titles (#396)",
+ "pr": "396",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/_redirects",
+  "public/llms.txt",
+  "seo-metadata.json",
+  "src/components/SeoDefaults.tsx",
+  "src/components/conditions/ClusterLandingPage.tsx",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/config/__tests__/social-media.test.ts",
+  "src/config/social-media.ts",
+  "src/data/blog-slugs.generated.json",
+  "src/data/ukCities.ts",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/pages/AuthorProfile.tsx",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/CityArthritisPage.tsx",
+  "src/pages/DailyTipDetail.tsx",
+  "src/pages/ExpertArticles.tsx",
+  "src/pages/LivingWithArthritis.tsx",
+  "src/pages/WaysToHelp.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx",
+  "src/pages/resources/FlareActionPlan.tsx",
+  "src/pages/resources/SymptomFlareTracker.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 2,
+ "ms": 133870
+}

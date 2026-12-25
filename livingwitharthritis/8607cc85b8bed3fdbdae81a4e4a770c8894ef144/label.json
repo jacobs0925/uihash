@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8607cc85b8bed3fdbdae81a4e4a770c8894ef144",
+ "date": "2026-10-31",
+ "pr": "328",
+ "title": "Roadmap 2: flare-up canonical, NHS/NICE sources + urgent-help red flags on priority pages, supplement claims audit (#328)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 613 later commits"
+}

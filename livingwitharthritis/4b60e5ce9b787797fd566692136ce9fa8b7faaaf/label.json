@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4b60e5ce9b787797fd566692136ce9fa8b7faaaf",
+ "date": "2026-11-11",
+ "pr": "451",
+ "title": "Site-wide motion: slide-in reveal, card hover lift, button press, header shadow, smoother FAQs; remove looping animations (#451)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 501 later commits"
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9c84dd0671512941e8a5ab0df3348078be8e6c01",
+ "parent": "333550fc13594d2baa374a077310ddbcc40e43ff",
+ "date": "2026-11-17",
+ "subject": "Stop unverified donation revenue and payment claims (#499)",
+ "pr": "499",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/DonationSuccess.tsx",
+  "src/pages/__tests__/DonationSuccess.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 12,
+ "ms": 68994
+}

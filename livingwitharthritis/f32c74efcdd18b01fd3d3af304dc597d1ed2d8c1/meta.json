@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f32c74efcdd18b01fd3d3af304dc597d1ed2d8c1",
+ "parent": "26350800ba23e995702b87d665d2e0efd58f32e8",
+ "date": "2026-11-16",
+ "subject": "Restore working GA4 measurement ID (G-ZLLSD3PXZ9) (#490)",
+ "pr": "490",
+ "components": [
+  "App.tsx"
+ ],
+ "files": [
+  "public/security/analytics-consent.js",
+  "src/App.tsx",
+  "src/lib/__tests__/ga4-events.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44456
+}

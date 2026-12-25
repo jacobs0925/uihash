@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8b86d7aeecf0cdee1ce74c7ee2714aaf49d8ce50",
+ "parent": "9c84dd0671512941e8a5ab0df3348078be8e6c01",
+ "date": "2026-11-17",
+ "subject": "Record owner-attested review of ten linked guides (#500)",
+ "pr": "500",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/content/blog/posts/arthritis-symptoms-what-to-do-next.json",
+  "src/content/blog/posts/balance-training-arthritis.json",
+  "src/content/blog/posts/building-strength-resilience-exercise-frailty-prevention.json",
+  "src/content/blog/posts/chair-exercises-older-adults-arthritis.json",
+  "src/content/blog/posts/early-arthritis-intervention-uk.json",
+  "src/content/blog/posts/morning-stiffness-with-arthritis.json",
+  "src/content/blog/posts/preventing-falls-guide-frail-adults.json",
+  "src/content/blog/posts/protein-requirements-arthritis-uk.json",
+  "src/content/blog/posts/sarcopenia-muscle-loss-how-to-combat.json",
+  "src/content/blog/posts/understanding-frailty-older-adults.json",
+  "src/lib/__tests__/editorial-enhancement-16-nov.test.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44778
+}

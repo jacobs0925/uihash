@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fe9fad34ce7458ef1567d2a9bec0503009a04c71",
+ "date": "2026-10-31",
+ "pr": "330",
+ "title": "Roadmap step 3: CTR titles, hero compression, PDF→HTML links, GA4 download/tool events, retire legacy PDFs (#330)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 611 later commits"
+}

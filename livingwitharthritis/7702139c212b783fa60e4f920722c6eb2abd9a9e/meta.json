@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7702139c212b783fa60e4f920722c6eb2abd9a9e",
+ "parent": "08f48e9945947dcab4e1a4470627bfb85b31af9a",
+ "date": "2026-11-14",
+ "subject": "Round 2 tasks 3-5: AEO capsules, llms.txt categories, takeaways, table scope (#468)",
+ "pr": "468",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/llms.txt",
+  "public/search-index.json",
+  "scripts/static-article-html.mjs",
+  "src/components/seo/AnswerBox.tsx",
+  "src/data/page-aeo.ts",
+  "src/pages/ComparisonPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 5,
+ "ms": 63931
+}

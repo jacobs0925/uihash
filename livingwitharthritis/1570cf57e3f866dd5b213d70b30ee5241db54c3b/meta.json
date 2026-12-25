@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1570cf57e3f866dd5b213d70b30ee5241db54c3b",
+ "parent": "0c416f9dea5881803483b24fa5ddd103d08dac6f",
+ "date": "2026-11-17",
+ "subject": "Send one clean SPA page view per route visit (#505)",
+ "pr": "505",
+ "components": [
+  "App.tsx"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/hooks/__tests__/useAnalyticsPageView.test.tsx",
+  "src/hooks/useAnalyticsPageView.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45475
+}

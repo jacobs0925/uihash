@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3bc99dfe7ad2315c84c5c8213c0caa4eee6403dd",
+ "parent": "8a3271c6fc1ae933b5128703d5bebf86625d3bfe",
+ "date": "2026-11-07",
+ "subject": "Fix broken ankle exercise PDF download (#407)",
+ "pr": "407",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "e2e/ankle-resource.spec.ts",
+  "public/_redirects",
+  "public/resources/ankle-exercise-programme.html",
+  "public/resources/ankle-exercise-programme.pdf",
+  "src/pages/exercises/AnkleArthritisExercises.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 71336
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d0d7c9e5de554938bd859a30a65d35cd0541922e",
+ "date": "2026-11-03",
+ "pr": "374",
+ "title": "Strengthen arthritis cluster pages (GP section, hub links, reviewer schema, titles) (#374)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 570 later commits"
+}

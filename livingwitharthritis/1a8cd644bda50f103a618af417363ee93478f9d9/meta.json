@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1a8cd644bda50f103a618af417363ee93478f9d9",
+ "parent": "2fa9c6dbebc233334068508de49e127a388d14a0",
+ "date": "2026-11-01",
+ "subject": "chore(ui): remove GoFundMe announcement bar from the site header (#335)",
+ "pr": "335",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/Header.tsx",
+  "src/components/SiteDonateBanner.tsx",
+  "src/components/__tests__/SiteDonateBanner.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 179415
+}

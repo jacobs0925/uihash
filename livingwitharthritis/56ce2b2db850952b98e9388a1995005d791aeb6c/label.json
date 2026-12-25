@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "56ce2b2db850952b98e9388a1995005d791aeb6c",
+ "date": "2026-11-17",
+ "pr": "506",
+ "title": "Keep glossary discovery and schema on written definitions (#506)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 451 later commits"
+}

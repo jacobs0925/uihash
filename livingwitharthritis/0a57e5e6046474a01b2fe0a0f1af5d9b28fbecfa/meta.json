@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0a57e5e6046474a01b2fe0a0f1af5d9b28fbecfa",
+ "parent": "427ee6581b6b5c68e538d3cc3de039410019d4e7",
+ "date": "2026-11-16",
+ "subject": "Remove unverified foot review dates and qualify targeted claims (#496)",
+ "pr": "496",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/data/exerciseJointMatrix.ts",
+  "src/data/page-aeo.ts",
+  "src/data/reviewRecords.json",
+  "src/lib/__tests__/routeSchema.test.ts",
+  "src/pages/conditions/FootAndAnkleArthritis.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 6,
+ "ms": 157866
+}

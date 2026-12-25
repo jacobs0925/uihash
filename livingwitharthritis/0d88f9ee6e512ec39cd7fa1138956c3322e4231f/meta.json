@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0d88f9ee6e512ec39cd7fa1138956c3322e4231f",
+ "parent": "a429891eb1bb7149812cac6049936ea7d013f48d",
+ "date": "2026-11-11",
+ "subject": "seo(conditions): natural, unclipped titles and unique meta descriptions for condition subpages (#438)",
+ "pr": "438",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/condition-head-data.json",
+  "scripts/generate-condition-head-data.ts",
+  "src/data/conditionSubpageMeta.ts",
+  "src/lib/__tests__/condition-subpage-meta.test.ts",
+  "src/pages/ConditionSubpagePage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44903
+}

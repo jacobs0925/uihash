@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6f814d8b7aa1447d9be500ced1bca3518230dfa6",
+ "parent": "aaec2a6cbc8269ef411e97dacef208d990f498ae",
+ "date": "2026-11-15",
+ "subject": "Tighten clinical-review top banner on mobile (#487)",
+ "pr": "487",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/search-index.json",
+  "src/components/Header.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 180630
+}

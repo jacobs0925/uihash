@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b0eda01589aad97d196287d78f7190076c414a5f",
+ "parent": "3e0d7b372900b30589791a4a22493a75b3390e43",
+ "date": "2026-11-12",
+ "subject": "SEO: guard unknown blog categories and stale sitemap entries (#454)",
+ "pr": "454",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/generate-sitemap.ts",
+  "scripts/inject-canonicals.mjs",
+  "src/lib/__tests__/host-redirects.test.ts",
+  "src/pages/BlogCategory.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46940
+}

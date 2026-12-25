@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c13935b8b9ccb3463fd855961d61efcb4ee92076",
+ "parent": "90a486f884d2dfffb037071432a44f5265f4cd46",
+ "date": "2026-11-17",
+ "subject": "Keep homepage and guides hub free of dense topic lists (#509)",
+ "pr": "509",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/data/__tests__/topicClusterPlacement.test.ts",
+  "src/pages/GuidesHub.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 70876
+}

@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e45d902a4220d60db17ff8d346f339edcdf95bc6",
+ "parent": "f472d0160c0d6f5c05e7ed12058e698eade2d97a",
+ "date": "2026-11-15",
+ "subject": "Align social profile config with verified active accounts (#484)",
+ "pr": "484",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "public/search-index.json",
+  "src/components/SeoDefaults.tsx",
+  "src/config/__tests__/social-media.test.ts",
+  "src/config/social-media.ts",
+  "src/lib/__tests__/seo-identity.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45507
+}

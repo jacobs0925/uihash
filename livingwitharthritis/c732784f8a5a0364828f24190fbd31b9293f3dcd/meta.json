@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c732784f8a5a0364828f24190fbd31b9293f3dcd",
+ "parent": "f222485fc2501f8c0bdb7a67eb677a6f50b48529",
+ "date": "2026-11-15",
+ "subject": "Round 4 cluster 2: approved copy on diet, PMR and hand-exercise pages + title-pipeline fix (#473)",
+ "pr": "473",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap-articles.xml",
+  "public/sitemap-images.xml",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/generate-blog-head-data.mjs",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/anti-inflammatory-diet.json",
+  "src/content/blog/posts/hand-exercises-for-arthritis.json",
+  "src/data/blog-slugs.generated.json",
+  "src/pages/conditions/PolymyalgiaRheumatica.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 56269
+}

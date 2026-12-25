@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "63d71d23264042c5a9f7180a80307ea6df55dedf",
+ "parent": "e7f358f6d473e29a0af5b98ba98344cf1348e6fd",
+ "date": "2026-11-03",
+ "subject": "SEO: meta descriptions for 32 short library topics; trim homepage description to 144 chars",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/search-index.json",
+  "scripts/generate-library-head-data.ts",
+  "scripts/library-head-data.json",
+  "src/data/libraryMetaDescriptions.ts",
+  "src/pages/Index.tsx",
+  "src/pages/LibraryTopic.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 43970
+}

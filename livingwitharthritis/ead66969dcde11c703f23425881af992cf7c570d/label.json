@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "ead66969dcde11c703f23425881af992cf7c570d",
+ "date": "2026-11-10",
+ "pr": "434",
+ "title": "GEO: answer-first core guides, MedicalCondition ICD-10/sameAs, reviewer credential, llms-full digest, title/meta fixes (#434)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 516 later commits"
+}

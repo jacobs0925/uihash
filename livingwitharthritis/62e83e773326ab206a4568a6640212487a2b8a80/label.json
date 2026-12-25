@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "62e83e773326ab206a4568a6640212487a2b8a80",
+ "date": "2026-11-08",
+ "pr": "418",
+ "title": "Keep PIP and hip-recovery guides complete in the first HTML response (#418)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 535 later commits"
+}

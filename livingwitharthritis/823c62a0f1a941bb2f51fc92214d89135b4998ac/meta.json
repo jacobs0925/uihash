@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "823c62a0f1a941bb2f51fc92214d89135b4998ac",
+ "parent": "0d88f9ee6e512ec39cd7fa1138956c3322e4231f",
+ "date": "2026-11-11",
+ "subject": "PIP claim guide: 64-word answer block, 8-step HowTo (+JSON-LD), 12-activity arthritis table, FAQs mirrored, GOV.UK/Citizens Advice citations; About: free-offer section + Organization schema (#439)",
+ "pr": "439",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/.well-known/llms.txt",
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "public/search-index.json",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/sync-pip-guide-head.ts",
+  "src/components/landing/HomeTrustStrip.tsx",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/benefitsGuides/pipGuideHead.ts",
+  "src/data/clinical/ukCitations.ts",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/evening-visibility-pass.test.ts",
+  "src/lib/__tests__/pip-guide-howto-and-about.test.ts",
+  "src/lib/__tests__/visibility-sprint-shoes-turmeric.test.ts",
+  "src/pages/AboutUs.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 34,
+ "ms": 132479
+}

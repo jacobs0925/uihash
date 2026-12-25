@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "523b6721cbe6b62a9da5abe50ffc7323788f290c",
+ "parent": "9dbd04dce639ffa773eced382c09fa5b805a10de",
+ "date": "2026-11-13",
+ "subject": "SEO: restore About logo image and replace hub fallback titles (#459)",
+ "pr": "459",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/lib/technical-head.mjs",
+  "scripts/route-head-fallback.mjs",
+  "scripts/tests/semrush-repair.test.mjs",
+  "src/pages/AboutUs.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53507
+}

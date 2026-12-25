@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9fa294615901ebd829ffd20b306375bd32596f3b",
+ "parent": "62e83e773326ab206a4568a6640212487a2b8a80",
+ "date": "2026-11-08",
+ "subject": "Update Search Console snippets, answers, and PIP anchors (#419)",
+ "pr": "419",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/_redirects",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "scripts/editorial-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/anti-inflammatory-smoothie-recipes.json",
+  "src/content/blog/posts/best-plantar-fasciitis-shoes-women-uk.json",
+  "src/content/blog/posts/knee-exercises-for-arthritis.json",
+  "src/content/blog/posts/medication-supplement-interactions-arthritis.json",
+  "src/content/blog/posts/pip-for-arthritis-how-to-build-a-strong-application.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/data/benefitsGuides/pipDiaryContent.ts",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/contentStats.generated.json",
+  "src/data/faqArticles.ts",
+  "src/data/readerJourneyLinks.json",
+  "src/pages/ComparisonPage.tsx",
+  "src/pages/FAQ.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx",
+  "src/pages/resources/PipEvidenceDiary.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 6,
+ "ms": 155303
+}

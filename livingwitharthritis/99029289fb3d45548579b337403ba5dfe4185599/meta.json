@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "99029289fb3d45548579b337403ba5dfe4185599",
+ "parent": "45c5084bcc44323178e2e27613767a6a71b1b6ed",
+ "date": "2026-11-15",
+ "subject": "Round 3 Phase 3: Joint Routine Builder on knee + hip guides (#471)",
+ "pr": "471",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/search-index.json",
+  "src/components/tools/RoutineBuilder.tsx",
+  "src/data/routineBuilder.ts",
+  "src/pages/guides/HipExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 2,
+ "ms": 229889
+}

@@ -1,0 +1,36 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "08544504e5da374261386bb896d3a9b7127bc425",
+ "parent": "9dc2776035bd2fdb8d45a36a82ee44a5ee24f0ae",
+ "date": "2026-11-03",
+ "subject": "SEO/a11y: skip-link target on every page, city hub og:image, internal links to final URLs, tai chi button name",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/write-city-hub-html.mjs",
+  "src/components/NextReadStrip.tsx",
+  "src/components/SkipToContent.tsx",
+  "src/components/__tests__/SkipToContentTarget.test.ts",
+  "src/content/blog/posts/lwa-archive-arthritis-statistics-in-the-uk.json",
+  "src/content/blog/posts/lwa-archive-assistive-equipment-for-arthritis.json",
+  "src/content/blog/posts/lwa-archive-balance-problems-and-arthritis.json",
+  "src/content/blog/posts/lwa-archive-foot-osteoarthritis.json",
+  "src/content/blog/posts/lwa-archive-spinal-arthritis.json",
+  "src/data/hubGuides/complementaryTherapies.ts",
+  "src/data/topicClusters.ts",
+  "src/lib/skipLinkTarget.ts",
+  "src/pages/AiHub.tsx",
+  "src/pages/BlogHub.tsx",
+  "src/pages/Sitemap.tsx",
+  "src/pages/exercises/TaiChiForArthritis.tsx",
+  "src/pages/guides/SarcopeniaMuscleControl.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 89964
+}

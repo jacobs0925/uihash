@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7702139c212b783fa60e4f920722c6eb2abd9a9e",
+ "date": "2026-11-14",
+ "pr": "468",
+ "title": "Round 2 tasks 3-5: AEO capsules, llms.txt categories, takeaways, table scope (#468)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 488 later commits"
+}

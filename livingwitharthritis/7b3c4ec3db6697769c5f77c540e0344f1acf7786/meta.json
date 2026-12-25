@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7b3c4ec3db6697769c5f77c540e0344f1acf7786",
+ "parent": "f32c74efcdd18b01fd3d3af304dc597d1ed2d8c1",
+ "date": "2026-11-16",
+ "subject": "SEO/AEO: foot-and-ankle static head parity, redirect-stub AEO cleanup, labelled condition sections (#492)",
+ "pr": "492",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "scripts/check-aeo-sync.mjs",
+  "scripts/inject-canonicals.mjs",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/data/page-aeo.ts",
+  "src/pages/conditions/Osteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 57266
+}

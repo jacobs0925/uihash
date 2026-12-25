@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "697396190b911964bcda760d503dde1d26b03540",
+ "parent": "b091c072657fd652e0da855c6c17ec4d7e858968",
+ "date": "2026-11-04",
+ "subject": "Month 3 pain pillar: arthritis pain relief rewritten customer-first (4 Nov) (#390)",
+ "pr": "390",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "src/data/clinical/ukCitations.ts",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/evening-visibility-pass.test.ts",
+  "src/lib/__tests__/gsc-champions-47-48-28-sep.test.ts",
+  "src/lib/__tests__/pain-pillar-m3-04-nov.test.ts",
+  "src/lib/__tests__/visibility-sprint-shoes-turmeric.test.ts",
+  "src/pages/guides/ArthritisPainRelief.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 12,
+ "ms": 188272
+}

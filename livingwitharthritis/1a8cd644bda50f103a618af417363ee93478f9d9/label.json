@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "1a8cd644bda50f103a618af417363ee93478f9d9",
+ "date": "2026-11-01",
+ "pr": "335",
+ "title": "chore(ui): remove GoFundMe announcement bar from the site header (#335)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 607 later commits"
+}

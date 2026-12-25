@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "aaec2a6cbc8269ef411e97dacef208d990f498ae",
+ "parent": "d793753dbc87ce9c42ef244649930eb0fa379752",
+ "date": "2026-11-15",
+ "subject": "Fix 528 vs 529 article-count mismatch on /blog (#486)",
+ "pr": "486",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/search-index.json",
+  "src/pages/BlogIndex.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45381
+}

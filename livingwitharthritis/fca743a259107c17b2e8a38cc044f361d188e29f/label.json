@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fca743a259107c17b2e8a38cc044f361d188e29f",
+ "date": "2026-11-11",
+ "pr": "441",
+ "title": "M3 PIP pillar gold: Louis Maxwell review layer + Start here router on /guides/benefits-pip; tracker 11 Nov (#441)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 510 later commits"
+}

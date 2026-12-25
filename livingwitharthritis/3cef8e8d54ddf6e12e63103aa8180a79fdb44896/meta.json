@@ -1,0 +1,35 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3cef8e8d54ddf6e12e63103aa8180a79fdb44896",
+ "parent": "7702139c212b783fa60e4f920722c6eb2abd9a9e",
+ "date": "2026-11-15",
+ "subject": "Round 3 Phase 1: GP Prep Sheet + WhatsApp share on top 10 guides (#469)",
+ "pr": "469",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "public/search-index.json",
+  "src/components/share/WhatsAppShare.tsx",
+  "src/components/tools/GpPrepSheet.tsx",
+  "src/index.css",
+  "src/pages/guides/ArthritisPainRelief.tsx",
+  "src/pages/guides/BoneDensityOsteoporosis.tsx",
+  "src/pages/guides/CanExerciseMakeOsteoarthritisWorse.tsx",
+  "src/pages/guides/FallPreventionOlderAdults.tsx",
+  "src/pages/guides/FreeArthritisResourcesUK.tsx",
+  "src/pages/guides/HipExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx",
+  "src/pages/guides/SarcopeniaMuscleControl.tsx",
+  "src/pages/guides/UnderstandingPain.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 22,
+ "ms": 408434
+}

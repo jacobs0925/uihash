@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e7f358f6d473e29a0af5b98ba98344cf1348e6fd",
+ "date": "2026-11-03",
+ "pr": "375",
+ "title": "Add back pain and early arthritis symptoms cluster pages (#375)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 569 later commits"
+}

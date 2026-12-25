@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fb6e3d20d5aaa6d666eb394a9d4d064e72d9c3d4",
+ "parent": "823c62a0f1a941bb2f51fc92214d89135b4998ac",
+ "date": "2026-11-11",
+ "subject": "feat(guides): 2.5D SVG JointVisualizer on knee/hip OA guides; NG226-sourced AEO answers (#440)",
+ "pr": "440",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/exercises/JointVisualizer.tsx",
+  "src/components/exercises/__tests__/JointVisualizer.test.tsx",
+  "src/data/jointAreas.ts",
+  "src/data/page-aeo.ts",
+  "src/pages/guides/HipExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 13,
+ "ms": 223632
+}

@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b85850826de337a08b9c29eb4fae31539e0fb110",
+ "parent": "fca743a259107c17b2e8a38cc044f361d188e29f",
+ "date": "2026-11-11",
+ "subject": "chore(header): remove the red donation quick bar site-wide (#442)",
+ "pr": "442",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "index.html",
+  "scripts/data/rendered-bodies.json",
+  "src/components/DonationQuickBar.tsx",
+  "src/components/Header.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 181577
+}

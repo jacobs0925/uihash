@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "21bd15fb75573d6404480b563f66224c4a17b3c2",
+ "date": "2026-11-11",
+ "pr": "444",
+ "title": "Accessible micro-motion: reading progress, reveal-once cards, lift and press (#444)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 506 later commits"
+}

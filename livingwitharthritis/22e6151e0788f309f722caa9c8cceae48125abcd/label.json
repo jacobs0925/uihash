@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "22e6151e0788f309f722caa9c8cceae48125abcd",
+ "date": "2026-11-16",
+ "pr": "493",
+ "title": "AEO: all 42 answers in 40-52 word band, OA meta 153 chars, labelled hub sections (#493)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 464 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "1e269a0d37bd796fe7a21a3789ea32b4cd386c17",
+ "date": "2026-11-05",
+ "pr": "396",
+ "title": "Fix Semrush Site Audit (Nov 2026): schema, Threads, duplicates, speed, titles (#396)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 548 later commits"
+}

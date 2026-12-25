@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4f0f7d875fc17709ac375abb55f70793b8df2790",
+ "parent": "8b86d7aeecf0cdee1ce74c7ee2714aaf49d8ce50",
+ "date": "2026-11-17",
+ "subject": "Trust follow-up: deliverable corporate perks, honest myth-card review line, sourced fact sheet (#501)",
+ "pr": "501",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "scripts/data/rendered-bodies.json",
+  "src/components/DownloadableResources.tsx",
+  "src/components/VirtualPhysioSection.tsx",
+  "src/lib/__tests__/trust-followup-m3-17-nov.test.ts",
+  "src/lib/generatePdf.ts",
+  "src/pages/CorporateGiving.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 61896
+}

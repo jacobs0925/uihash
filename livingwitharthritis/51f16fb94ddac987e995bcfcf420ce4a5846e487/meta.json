@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "51f16fb94ddac987e995bcfcf420ce4a5846e487",
+ "parent": "e1ae5eb860670864bb0311c6292d84ccc0387be5",
+ "date": "2026-11-03",
+ "subject": "Link 29 orphan pages from the HTML sitemap; fix axe colour-contrast failures on tinted surfaces, resource tabs and chat status",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "src/components/ChatBot.tsx",
+  "src/index.css",
+  "src/pages/AuthorProfile.tsx",
+  "src/pages/GlossaryTerm.tsx",
+  "src/pages/ResourceDirectory.tsx",
+  "src/pages/Sitemap.tsx",
+  "src/pages/myths/DoesCrackingKnucklesCauseArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 210271
+}

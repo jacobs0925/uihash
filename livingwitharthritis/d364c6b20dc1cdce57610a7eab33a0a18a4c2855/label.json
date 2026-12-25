@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d364c6b20dc1cdce57610a7eab33a0a18a4c2855",
+ "date": "2026-11-10",
+ "pr": "427",
+ "title": "Content loops, AEO answer blocks, schema reviewer binding and leaner crawler HTML (10 Nov) (#427)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"NICE guideline NG226 recommends therapeu\" → \"NICE guideline NG226 recommends therapeu\" undone by fb6e3d20 \"feat(guides): 2.5D SVG JointVisualizer on knee/hip OA guides; NG226-sourced AEO answers (#440)\"; text: \"NICE guideline NG226 recommends therapeu\" → \"NICE guideline NG226 recommends therapeu\" undone by fb6e3d20 \"feat(guides): 2.5D SVG JointVisualizer on knee/hip OA guides; NG226-sourced AEO answers (#440)\"; text: \"NICE guideline NG226 recommends therapeu\" → \"NICE guideline NG226 recommends therapeu\" undone by fb6e3d20 \"feat(guides): 2.5D SVG JointVisualizer on knee/hip OA guides; NG226-sourced AEO answers (#440)\""
+}

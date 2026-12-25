@@ -5,8 +5,8 @@
  "date": "2026-10-13",
  "pr": "186",
  "title": "Reflect completed expert article reviews and improve homepage exercise/PIP support (#186)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 701 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "text: \"These articles are prepared by the Livin\" → \"These articles are prepared by the Livin\" undone by 1345da72 \"Founder: David Williams; Louis Maxwell: Operations Director (#432)\"; text: \"These articles are prepared by the Livin\" → \"These articles are prepared by the Livin\" undone by 1345da72 \"Founder: David Williams; Louis Maxwell: Operations Director (#432)\"; text: \"These articles are prepared by the Livin\" → \"These articles are prepared by the Livin\" undone by 1345da72 \"Founder: David Williams; Louis Maxwell: Operations Director (#432)\""
 }

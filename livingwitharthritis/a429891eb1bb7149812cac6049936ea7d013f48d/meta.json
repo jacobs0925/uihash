@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a429891eb1bb7149812cac6049936ea7d013f48d",
+ "parent": "1345da72c143f774dc11924dc70f674ae89d181b",
+ "date": "2026-11-10",
+ "subject": "seo(supplements): trim hub meta description to 153 chars (#437)",
+ "pr": "437",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/seo/keyword-implementation-2026-10-11/coverage-summary.json",
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/library-head-data.json",
+  "src/data/blog-slugs.generated.json",
+  "src/data/evidence-register.generated.json",
+  "src/data/keywordSearchPages.generated.json",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/supplements/SupplementsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 56693
+}

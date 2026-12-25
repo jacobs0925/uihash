@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3ee49a8ca8e1f5b9009f10946e904427cd1a56b6",
+ "date": "2026-11-05",
+ "pr": "391",
+ "title": "Merge Lovable 4 Nov sync into main (SEO/share) + ShoulderArthritis NICE tweak (#391)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 554 later commits"
+}

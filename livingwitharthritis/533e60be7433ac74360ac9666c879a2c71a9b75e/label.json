@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "533e60be7433ac74360ac9666c879a2c71a9b75e",
+ "date": "2026-10-31",
+ "pr": "331",
+ "title": "Evidence register + Louis Maxwell Person schema (#331)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 610 later commits"
+}

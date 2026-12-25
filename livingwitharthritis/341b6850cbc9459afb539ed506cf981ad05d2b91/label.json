@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "341b6850cbc9459afb539ed506cf981ad05d2b91",
+ "date": "2026-11-17",
+ "pr": "521",
+ "title": "Add opt-in offline blank records and home-screen support (#521)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 437 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b85877dcd977d0e833183c46720a00b563b8aaae",
+ "date": "2026-11-11",
+ "pr": "445",
+ "title": "Keep founder private: name no founder anywhere (#445)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "text: \"Living With Arthritis is a UK charity re\" → \"Living With Arthritis is a UK charity re\" undone by db6ad474 \"Restore David Williams as founder (revert #445); Louis Maxwell stays Operations Director (#447)\"; text: \"Living with arthritis is exhausting. Liv\" → \"Living with arthritis is exhausting. Our\" undone by db6ad474 \"Restore David Williams as founder (revert #445); Louis Maxwell stays Operations Director (#447)\"; text: \"Louis Maxwell is a First Contact Practit\" → \"Too many people are diagnosed with arthr\" undone by db6ad474 \"Restore David Williams as founder (revert #445); Louis Maxwell stays Operations Director (#447)\""
+}

@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "341b6850cbc9459afb539ed506cf981ad05d2b91",
+ "parent": "6a3d808b1e101ef1e319aa7ac491bfd91f2f9a49",
+ "date": "2026-11-17",
+ "subject": "Add opt-in offline blank records and home-screen support (#521)",
+ "pr": "521",
+ "components": [
+  "components",
+  "main.tsx",
+  "pages"
+ ],
+ "files": [
+  "public/offline.html",
+  "public/site.webmanifest",
+  "public/sw.js",
+  "scripts/__tests__/offline-printables-worker.test.mjs",
+  "src/components/Footer.tsx",
+  "src/components/pwa/InstallBanner.tsx",
+  "src/lib/__tests__/offline-printables-ui.test.tsx",
+  "src/lib/__tests__/offline-worker-ownership.test.ts",
+  "src/lib/chunkRecovery.ts",
+  "src/lib/installPrompt.ts",
+  "src/lib/offlinePrintables.ts",
+  "src/main.tsx",
+  "src/pages/resources/SymptomFlareTracker.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 177593
+}

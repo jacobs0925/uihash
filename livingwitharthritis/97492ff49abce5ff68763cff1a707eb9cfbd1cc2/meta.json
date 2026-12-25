@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "97492ff49abce5ff68763cff1a707eb9cfbd1cc2",
+ "parent": "51f16fb94ddac987e995bcfcf420ce4a5846e487",
+ "date": "2026-11-03",
+ "subject": "perf: responsive srcset for /exercises diver image; drop empty vendor chunk (#381)",
+ "pr": "381",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/images/diver-movement-1024.webp",
+  "public/images/diver-movement-640.webp",
+  "src/pages/ExerciseHub.tsx",
+  "vite.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44239
+}

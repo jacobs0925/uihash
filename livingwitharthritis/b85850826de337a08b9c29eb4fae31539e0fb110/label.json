@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b85850826de337a08b9c29eb4fae31539e0fb110",
+ "date": "2026-11-11",
+ "pr": "442",
+ "title": "chore(header): remove the red donation quick bar site-wide (#442)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 509 later commits"
+}

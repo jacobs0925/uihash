@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "67b344f0bdfbbf1fd274a94f6574c4b613ebd55c",
+ "parent": "9fa294615901ebd829ffd20b306375bd32596f3b",
+ "date": "2026-11-08",
+ "subject": "Add short answers for three low-engagement guides (#420)",
+ "pr": "420",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/llms.txt",
+  "scripts/blog-head-data.json",
+  "scripts/seo-striking-distance.d.mts",
+  "scripts/seo-striking-distance.mjs",
+  "src/components/article/KeyTakeaways.tsx",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/paracetamol-for-arthritis-pain-what-the-evidence-says.json",
+  "src/content/blog/posts/pip-for-arthritis-how-to-build-a-strong-application.json",
+  "src/content/blog/posts/rheumatology-appointment-what-to-expect-uk.json",
+  "src/data/contentStats.generated.json",
+  "src/lib/__tests__/seo-striking-distance.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45584
+}

@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "ead66969dcde11c703f23425881af992cf7c570d",
+ "parent": "e5fa7e111a80a155a38f6f895ba09e8bd5a4133f",
+ "date": "2026-11-10",
+ "subject": "GEO: answer-first core guides, MedicalCondition ICD-10/sameAs, reviewer credential, llms-full digest, title/meta fixes (#434)",
+ "pr": "434",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/generate-llms-full.mjs",
+  "scripts/inject-canonicals.mjs",
+  "scripts/static-article-html.mjs",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/best-supplements-arthritis-uk.json",
+  "src/content/blog/posts/hip-replacement-recovery-week-by-week.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/page-aeo.ts",
+  "src/pages/ArthritisFlareUps.tsx",
+  "src/pages/supplements/SupplementsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 5,
+ "ms": 87161
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d0b225a4dbae811816a21daefa3b016ce6754973",
+ "parent": "6f814d8b7aa1447d9be500ced1bca3518230dfa6",
+ "date": "2026-11-15",
+ "subject": "Show a single active top-level nav item (#488)",
+ "pr": "488",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/search-index.json",
+  "src/components/Header.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46474
+}

@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8c936585de5e3f9bc50daa5ccaf23aadc444e804",
+ "parent": "c13935b8b9ccb3463fd855961d61efcb4ee92076",
+ "date": "2026-11-17",
+ "subject": "Add printable personal trackers and working short toolkit URL (#510)",
+ "pr": "510",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "package.json",
+  "public/_redirects",
+  "scripts/data/printable-companions.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "scripts/materialize-printable-companions.mjs",
+  "src/data/content-modifications.json",
+  "src/lib/__tests__/printable-companions.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/resources/SymptomFlareTracker.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 10,
+ "ms": 66033
+}

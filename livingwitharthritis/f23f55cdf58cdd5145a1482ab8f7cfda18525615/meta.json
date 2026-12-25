@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f23f55cdf58cdd5145a1482ab8f7cfda18525615",
+ "parent": "0231276bb05ff302a67c276d0ae4d28af5f1053b",
+ "date": "2026-11-17",
+ "subject": "Connect relevant guides to blank printables and clarify recipe takeaways (#518)",
+ "pr": "518",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/static-article-html.mjs",
+  "src/content/blog/posts/anti-inflammatory-smoothie-recipes.json",
+  "src/content/blog/posts/arthritis-flare-up-what-to-do.json",
+  "src/content/blog/posts/arthritis-pain-tracking-journal-template.json",
+  "src/content/blog/posts/emergency-arthritis-flare-checklist.json",
+  "src/content/blog/posts/rheumatology-appointment-what-to-expect-uk.json",
+  "src/data/content-modifications.json",
+  "src/lib/__tests__/printable-context-links.test.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44959
+}

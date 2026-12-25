@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f222485fc2501f8c0bdb7a67eb677a6f50b48529",
+ "parent": "99029289fb3d45548579b337403ba5dfe4185599",
+ "date": "2026-11-15",
+ "subject": "Round 4: Louis's exact title/meta/capsule copy on PIP, knee OA and hip recovery pages (#472)",
+ "pr": "472",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "src/components/exercises/__tests__/JointVisualizer.test.tsx",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/hip-replacement-recovery-week-by-week.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/contentStats.generated.json",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/pip-guide-howto-and-about.test.ts",
+  "src/lib/__tests__/visibility-23-oct.test.ts",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 14,
+ "ms": 79389
+}

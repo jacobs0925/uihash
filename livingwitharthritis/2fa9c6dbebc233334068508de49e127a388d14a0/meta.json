@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2fa9c6dbebc233334068508de49e127a388d14a0",
+ "parent": "0dac38e84552dd55e05bf25845443a6ddd9d3dc1",
+ "date": "2026-11-01",
+ "subject": "Fix: topic cluster links to unpublished guides (Page Not Found) (#334)",
+ "pr": "334",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/seo/TopicClusterLinks.tsx",
+  "src/data/__tests__/topicClusterLinks.test.ts",
+  "src/data/topicClusterLinks.json",
+  "src/lib/topicClusterLinks.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 53020
+}

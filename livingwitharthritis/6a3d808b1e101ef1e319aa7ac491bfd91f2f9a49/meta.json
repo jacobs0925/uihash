@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6a3d808b1e101ef1e319aa7ac491bfd91f2f9a49",
+ "parent": "df242f1c382f837ab1de5cbbd0f63b486d0a41b2",
+ "date": "2026-11-17",
+ "subject": "Keep article headings and their explanations together (#520)",
+ "pr": "520",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/__tests__/first-section-boundary.test.ts",
+  "src/lib/splitHtmlAtMiddleH2.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 43930
+}

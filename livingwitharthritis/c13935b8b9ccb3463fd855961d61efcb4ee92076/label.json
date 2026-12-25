@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "c13935b8b9ccb3463fd855961d61efcb4ee92076",
+ "date": "2026-11-17",
+ "pr": "509",
+ "title": "Keep homepage and guides hub free of dense topic lists (#509)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 448 later commits"
+}

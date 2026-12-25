@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9ff7639c65107e442c5bc8fd691f0b9059349cf2",
+ "parent": "59b4bf20caa6c9a46f1a21a9a17507acd05d218b",
+ "date": "2026-11-15",
+ "subject": "Contact map placeholder: neutral wording (no GBP verification claim) (#477)",
+ "pr": "477",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/search-index.json",
+  "src/components/contact/GbpMapSection.tsx",
+  "src/components/contact/__tests__/GbpMapSection.test.tsx",
+  "src/config/gbpMaps.ts",
+  "src/lib/__tests__/tony-jung-checklist-24-sep.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46436
+}

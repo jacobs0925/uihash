@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "73571e63c2ca8be9b22b4f9245ee86df20a7849c",
+ "parent": "c732784f8a5a0364828f24190fbd31b9293f3dcd",
+ "date": "2026-11-15",
+ "subject": "Internal link equity: hip recovery and knee guide cross-links to condition pages (#474)",
+ "pr": "474",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/search-index.json",
+  "scripts/blog-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/hip-replacement-recovery-week-by-week.json",
+  "src/data/contentStats.generated.json",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 79759
+}

@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a0dac78437886c262246d35d89f15c99cf9b760b",
+ "parent": "b1800c1936e94f4b47e10433fe0977d3c6da34c5",
+ "date": "2026-11-05",
+ "subject": "SEO: hip/PIP/supplements meta+FAQ, crawl 301s, expand advocacy (#395)",
+ "pr": "395",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/_redirects",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "src/components/CrossLinkBanner.tsx",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/arthritis-and-omega-3-fish-oil.json",
+  "src/content/blog/posts/best-supplements-arthritis-uk.json",
+  "src/content/blog/posts/glucosamine-vs-collagen.json",
+  "src/content/blog/posts/hip-replacement-arthritis-uk.json",
+  "src/content/blog/posts/hip-replacement-recovery-week-by-week.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/content/blog/posts/turmeric-for-arthritis.json",
+  "src/data/contentStats.generated.json",
+  "src/data/prerender-routes.generated.json",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/stubs/index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 0,
+ "ms": 60127
+}

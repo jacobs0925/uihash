@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "333550fc13594d2baa374a077310ddbcc40e43ff",
+ "parent": "5296eeb0167e215658e2399c236967f5731b21af",
+ "date": "2026-11-17",
+ "subject": "Fix newsletter evidence and fallback CSP compatibility (#498)",
+ "pr": "498",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "scripts/__tests__/fallback-noindex.test.mjs",
+  "scripts/lib/fallback-noindex.mjs",
+  "src/components/EmailSignupForm.tsx",
+  "src/components/__tests__/EmailSignupForm.outcomes.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45635
+}

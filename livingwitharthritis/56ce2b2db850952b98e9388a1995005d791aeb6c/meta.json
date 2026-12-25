@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "56ce2b2db850952b98e9388a1995005d791aeb6c",
+ "parent": "1570cf57e3f866dd5b213d70b30ee5241db54c3b",
+ "date": "2026-11-17",
+ "subject": "Keep glossary discovery and schema on written definitions (#506)",
+ "pr": "506",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/Glossary.tsx",
+  "src/pages/GlossaryTerm.tsx",
+  "src/pages/__tests__/Glossary.inventory.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 62249
+}

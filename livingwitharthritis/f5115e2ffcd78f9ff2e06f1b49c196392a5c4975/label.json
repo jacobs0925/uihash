@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f5115e2ffcd78f9ff2e06f1b49c196392a5c4975",
+ "date": "2026-11-11",
+ "pr": "449",
+ "title": "Mobile responsiveness: fix clipped cards, menu drawer, tap targets and small text (#449)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 502 later commits"
+}

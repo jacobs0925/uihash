@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a0e630c65a81ebe5a5c64b1d5b355c7e69493d92",
+ "parent": "56ce2b2db850952b98e9388a1995005d791aeb6c",
+ "date": "2026-11-17",
+ "subject": "Keep mobile next-step actions readable without covering content (#507)",
+ "pr": "507",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/MobileNextStepBar.tsx",
+  "src/components/__tests__/MobileNextStepBar.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44945
+}

@@ -1,0 +1,43 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "533e60be7433ac74360ac9666c879a2c71a9b75e",
+ "parent": "fe9fad34ce7458ef1567d2a9bec0503009a04c71",
+ "date": "2026-10-31",
+ "subject": "Evidence register + Louis Maxwell Person schema (#331)",
+ "pr": "331",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "package.json",
+  "public/search-index.json",
+  "public/sitemap.xml",
+  "scripts/generate-evidence-register.mjs",
+  "scripts/generate-sitemap.ts",
+  "scripts/inject-canonicals.mjs",
+  "src/App.tsx",
+  "src/components/Footer.tsx",
+  "src/components/seo/PageSchema.tsx",
+  "src/data/evidence-register.generated.json",
+  "src/data/medical-authors.json",
+  "src/data/prerender-routes.generated.json",
+  "src/lib/__tests__/evidence-register-and-person.test.ts",
+  "src/lib/louisMaxwell.ts",
+  "src/pages/AuthorProfile.tsx",
+  "src/pages/BlogPost.tsx",
+  "src/pages/ClinicalGovernance.tsx",
+  "src/pages/EvidenceRegister.tsx",
+  "src/pages/diet/FoodsToAvoidWithArthritis.tsx",
+  "src/pages/guides/MusculoskeletalHealth.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx",
+  "src/pages/resources/SymptomFlareTracker.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 104356
+}

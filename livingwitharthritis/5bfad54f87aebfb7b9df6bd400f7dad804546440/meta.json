@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5bfad54f87aebfb7b9df6bd400f7dad804546440",
+ "parent": "97bd931ffc3f93976d8a77a8fdecaf0a3fcaaf62",
+ "date": "2026-11-09",
+ "subject": "Performance: stabilise image and widget layout (CLS) (#424)",
+ "pr": "424",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/DonationQuickBar.tsx",
+  "src/components/HelplineWidget.tsx",
+  "src/components/__tests__/OptimizedImage.test.tsx",
+  "src/components/landing/CookieBanner.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/CookieBanner.test.tsx",
+  "src/components/ui/OptimizedImage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 180347
+}

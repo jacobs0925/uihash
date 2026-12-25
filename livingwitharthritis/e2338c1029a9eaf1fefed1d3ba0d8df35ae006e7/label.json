@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e2338c1029a9eaf1fefed1d3ba0d8df35ae006e7",
+ "date": "2026-11-10",
+ "pr": "426",
+ "title": "Month 3 exercise pillar: /exercises customer-first gold pass (10 Nov) (#426)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 527 later commits"
+}

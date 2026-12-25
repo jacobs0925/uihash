@@ -5,8 +5,8 @@
  "date": "2026-10-11",
  "pr": "150",
  "title": "Content: Benefits & UK Support batch (15 practical guides) (#150)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 729 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text-transform: none → ∅ undone by 823c62a0 \"PIP claim guide: 64-word answer block, 8-step HowTo (+JSON-LD), 12-activity arthritis table, FAQs mirrored, GOV.UK/Citizens Advice citations; About: free-offer section + Organization schema (#439)\"; text-transform: none → ∅ undone by 823c62a0 \"PIP claim guide: 64-word answer block, 8-step HowTo (+JSON-LD), 12-activity arthritis table, FAQs mirrored, GOV.UK/Citizens Advice citations; About: free-offer section + Organization schema (#439)\"; text-transform: none → ∅ undone by 823c62a0 \"PIP claim guide: 64-word answer block, 8-step HowTo (+JSON-LD), 12-activity arthritis table, FAQs mirrored, GOV.UK/Citizens Advice citations; About: free-offer section + Organization schema (#439)\""
 }

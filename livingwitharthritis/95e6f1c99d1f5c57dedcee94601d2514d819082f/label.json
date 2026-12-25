@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "95e6f1c99d1f5c57dedcee94601d2514d819082f",
+ "date": "2026-11-05",
+ "pr": "393",
+ "title": "Add monthly magazine archive at /magazine (#393)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 552 later commits"
+}

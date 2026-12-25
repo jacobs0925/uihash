@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e2338c1029a9eaf1fefed1d3ba0d8df35ae006e7",
+ "parent": "522605b6fa2a7ac962e5891f05d228d5657b3070",
+ "date": "2026-11-10",
+ "subject": "Month 3 exercise pillar: /exercises customer-first gold pass (10 Nov) (#426)",
+ "pr": "426",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "src/data/clinical/ukCitations.ts",
+  "src/lib/__tests__/exercise-pillar-m3-10-nov.test.ts",
+  "src/lib/__tests__/gsc-champions-47-48-28-sep.test.ts",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 11,
+ "ms": 79059
+}

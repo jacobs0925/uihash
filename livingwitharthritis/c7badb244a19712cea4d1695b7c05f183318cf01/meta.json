@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c7badb244a19712cea4d1695b7c05f183318cf01",
+ "parent": "47bdba4f834e7ebea870c22c0769f3e46ea7b59c",
+ "date": "2026-11-17",
+ "subject": "Stop counting contact email drafts as delivered enquiries (#503)",
+ "pr": "503",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/ContactSection.test.tsx",
+  "src/components/landing/ContactSection.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45409
+}

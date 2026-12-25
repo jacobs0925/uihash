@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8c936585de5e3f9bc50daa5ccaf23aadc444e804",
+ "date": "2026-11-17",
+ "pr": "510",
+ "title": "Add printable personal trackers and working short toolkit URL (#510)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 447 later commits"
+}

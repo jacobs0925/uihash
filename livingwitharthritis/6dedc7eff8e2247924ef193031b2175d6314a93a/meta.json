@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6dedc7eff8e2247924ef193031b2175d6314a93a",
+ "parent": "67b344f0bdfbbf1fd274a94f6574c4b613ebd55c",
+ "date": "2026-11-09",
+ "subject": "Fix priority social previews and validate seven prerendered routes (#421)",
+ "pr": "421",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/check-social-meta.mjs",
+  "scripts/tests/priority-social-meta.test.mjs",
+  "src/pages/ComparisonPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 45202
+}

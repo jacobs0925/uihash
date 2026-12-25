@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f5115e2ffcd78f9ff2e06f1b49c196392a5c4975",
+ "parent": "1fcc42cad2946cdd0443872d5b8753f56b169c9a",
+ "date": "2026-11-11",
+ "subject": "Mobile responsiveness: fix clipped cards, menu drawer, tap targets and small text (#449)",
+ "pr": "449",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "e2e/mobile-layout.spec.ts",
+  "src/components/EmailSignupForm.tsx",
+  "src/components/Footer.tsx",
+  "src/components/Header.tsx",
+  "src/components/article/ArticleClosingCTA.tsx",
+  "src/components/article/ArticleVoiceover.tsx",
+  "src/components/article/KeyTakeaways.tsx",
+  "src/components/blog/BlogCard.tsx",
+  "src/components/blog/BlogSoftCTAs.tsx",
+  "src/components/blog/ClusterRelatedLinks.tsx",
+  "src/components/blog/GuideCards.tsx",
+  "src/components/exercises/JointVisualizer.tsx",
+  "src/components/guides/RelatedGuidesBlock.tsx",
+  "src/components/ui/button.tsx",
+  "src/index.css",
+  "src/pages/BlogPost.tsx",
+  "src/pages/Donate.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 11,
+ "ms": 182331
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "08544504e5da374261386bb896d3a9b7127bc425",
+ "date": "2026-11-03",
+ "pr": null,
+ "title": "SEO/a11y: skip-link target on every page, city hub og:image, internal links to final URLs, tai chi button name",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "text: \"7␟pages\" → \"5␟pages\" undone by 51f16fb9 \"Link 29 orphan pages from the HTML sitemap; fix axe colour-contrast failures on tinted surfaces, resource tabs and chat status\"; text: \"7␟pages\" → \"5␟pages\" undone by 51f16fb9 \"Link 29 orphan pages from the HTML sitemap; fix axe colour-contrast failures on tinted surfaces, resource tabs and chat status\""
+}

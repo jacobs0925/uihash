@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "6f814d8b7aa1447d9be500ced1bca3518230dfa6",
+ "date": "2026-11-15",
+ "pr": "487",
+ "title": "Tighten clinical-review top banner on mobile (#487)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 469 later commits"
+}

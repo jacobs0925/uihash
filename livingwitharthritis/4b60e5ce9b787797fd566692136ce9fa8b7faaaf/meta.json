@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4b60e5ce9b787797fd566692136ce9fa8b7faaaf",
+ "parent": "f5115e2ffcd78f9ff2e06f1b49c196392a5c4975",
+ "date": "2026-11-11",
+ "subject": "Site-wide motion: slide-in reveal, card hover lift, button press, header shadow, smoother FAQs; remove looping animations (#451)",
+ "pr": "451",
+ "components": [
+  "App.tsx",
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/components/ChatBotWidget.tsx",
+  "src/components/Header.tsx",
+  "src/components/JointExerciseSection.tsx",
+  "src/components/Pedometer.tsx",
+  "src/components/VirtualPhysioSection.tsx",
+  "src/components/motion/SiteMotion.tsx",
+  "src/components/motion/__tests__/site-motion.test.tsx",
+  "src/index.css",
+  "src/lib/siteMotion.ts",
+  "src/pages/AboutUs.tsx",
+  "tailwind.config.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 5,
+ "ms": 182354
+}

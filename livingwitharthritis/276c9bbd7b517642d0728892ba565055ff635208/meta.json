@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "276c9bbd7b517642d0728892ba565055ff635208",
+ "parent": "e48c9750b7b2cf5fa6abe3d269cca113895f6261",
+ "date": "2026-11-01",
+ "subject": "Fix social links: add X, Threads, new YouTube channel; remove TikTok (#342)",
+ "pr": "342",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "public/llms.txt",
+  "src/components/SocialLinks.tsx",
+  "src/config/SOCIAL_MEDIA_SETUP.md",
+  "src/config/__tests__/social-media.test.ts",
+  "src/config/social-media.ts",
+  "src/lib/__tests__/seo-identity.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 56469
+}

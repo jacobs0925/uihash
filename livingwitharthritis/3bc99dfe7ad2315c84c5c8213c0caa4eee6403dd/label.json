@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3bc99dfe7ad2315c84c5c8213c0caa4eee6403dd",
+ "date": "2026-11-07",
+ "pr": "407",
+ "title": "Fix broken ankle exercise PDF download (#407)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 542 later commits"
+}

@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "26350800ba23e995702b87d665d2e0efd58f32e8",
+ "parent": "d0b225a4dbae811816a21daefa3b016ce6754973",
+ "date": "2026-11-16",
+ "subject": "Trust sweep: remove unsourced counters from press, community, corporate giving, self-help and trust snapshots (#489)",
+ "pr": "489",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "docs/GROWTH-5-MONTH-EXECUTION-TRACKER.md",
+  "scripts/data/rendered-bodies.json",
+  "src/components/VirtualPhysioSection.tsx",
+  "src/lib/__tests__/unsourced-counters-m3-16-nov.test.ts",
+  "src/pages/CommunityHub.tsx",
+  "src/pages/CorporateGiving.tsx",
+  "src/pages/DonationSuccess.tsx",
+  "src/pages/Press.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 8,
+ "ms": 216572
+}

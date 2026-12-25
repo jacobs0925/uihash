@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "bfd3b1a18537e11fc7f58f5cafc3d2131e020743",
+ "parent": "63d71d23264042c5a9f7180a80307ea6df55dedf",
+ "date": "2026-11-03",
+ "subject": "SEO: distinct H1s on 3 FAQ pages that duplicated condition page H1s",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/editorial-head-data.json",
+  "scripts/generate-editorial-head-data.ts",
+  "src/data/faqArticles.ts",
+  "src/pages/FaqArticle.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 44035
+}

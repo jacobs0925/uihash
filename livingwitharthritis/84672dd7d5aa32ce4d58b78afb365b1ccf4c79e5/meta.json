@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "84672dd7d5aa32ce4d58b78afb365b1ccf4c79e5",
+ "parent": "8c936585de5e3f9bc50daa5ccaf23aadc444e804",
+ "date": "2026-11-17",
+ "subject": "Add lightweight accessible knee schematic as an optional standalone tool (#512)",
+ "pr": "512",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/assets/knee-map/knee-map.css",
+  "public/assets/knee-map/knee-map.js",
+  "public/resources/knee-joint-map.html",
+  "scripts/data/rendered-bodies.overrides.json",
+  "scripts/inject-canonicals.mjs",
+  "src/data/content-modifications.json",
+  "src/lib/__tests__/knee-svg-tool.test.ts",
+  "src/pages/conditions/KneeArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 189218
+}

@@ -1,0 +1,37 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8a3271c6fc1ae933b5128703d5bebf86625d3bfe",
+ "parent": "10a0cd3d48b28f65f0939413cb499cd1b0e2b919",
+ "date": "2026-11-07",
+ "subject": "fix: harden AI visibility trust and indexing",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/_redirects",
+  "public/sitemap.xml",
+  "scripts/generate-sitemap.ts",
+  "src/components/StubPage.tsx",
+  "src/data/medical-authors.json",
+  "src/lib/__tests__/evidence-register-and-person.test.ts",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/lib/louisMaxwell.ts",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/AuthorProfile.tsx",
+  "src/pages/AuthorsIndex.tsx",
+  "src/pages/CommunityHub.tsx",
+  "src/pages/TrustCredibility.tsx",
+  "src/pages/WaysToHelp.tsx",
+  "src/pages/resources/SymptomFlareTracker.tsx",
+  "src/pages/stubs/index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 19,
+ "ms": 113663
+}

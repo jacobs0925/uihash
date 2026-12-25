@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "981fb8c2ef2583f0a064e7f5c625e51b650a542c",
+ "parent": "04c93ff63686dc4e6d0e2dde134a63c0aa767a3a",
+ "date": "2026-12-10",
+ "subject": "Align foods page wording with NICE and NHS guidance (#801)",
+ "pr": "801",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/data/rendered-bodies.json",
+  "scripts/route-head-curated.json",
+  "src/pages/diet/FoodsToAvoidWithArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 11,
+ "ms": 72083
+}

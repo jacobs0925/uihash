@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0a18f3956d63bcec3205dc513e41a6e7e61f1193",
+ "parent": "dd610ac70179a3ee9d49c43bb3091db2d7a5016f",
+ "date": "2026-12-10",
+ "subject": "Make the Contact page form easier to use (#814)",
+ "pr": "814",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "e2e/critical-flows.spec.ts",
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/components/landing/ContactSection.contrast.test.ts",
+  "src/components/landing/ContactSection.test.tsx",
+  "src/components/landing/ContactSection.tsx",
+  "src/lib/backendSubmit.ts",
+  "src/pages/Contact.tsx",
+  "tests/visual/contact-section-e2e.spec.ts",
+  "tests/visual/contact-section.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 14,
+ "ms": 186052
+}

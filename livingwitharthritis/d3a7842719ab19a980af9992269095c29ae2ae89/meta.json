@@ -1,0 +1,36 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d3a7842719ab19a980af9992269095c29ae2ae89",
+ "parent": "18087bcc383618ea2ec7323e2f41afe748b94a76",
+ "date": "2026-12-04",
+ "subject": "Content/article pdfs (#758)",
+ "pr": "758",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/downloads/arthritis-in-the-hands-symptoms-exercises-daily-tips.pdf",
+  "public/downloads/arthritis-in-the-hips-pain-relief-exercises-mobility.pdf",
+  "public/downloads/arthritis-in-the-knees-symptoms-treatment-self-care.pdf",
+  "public/downloads/arthritis-pain-management-what-helps-day-to-day.pdf",
+  "public/downloads/best-anti-inflammatory-foods-for-arthritis.pdf",
+  "public/downloads/best-exercises-for-arthritis-safe-movements.pdf",
+  "public/downloads/can-physiotherapy-help-arthritis.pdf",
+  "public/downloads/early-signs-of-arthritis-when-joint-pain-should-not-be-ignored.pdf",
+  "public/downloads/exercise-with-arthritis-without-making-pain-worse.pdf",
+  "public/downloads/foods-to-avoid-with-arthritis.pdf",
+  "public/downloads/knee-arthritis-exercises-what-to-do-and-avoid.pdf",
+  "public/downloads/manage-arthritis-flare-ups-at-home.pdf",
+  "public/downloads/morning-stiffness-with-arthritis-why-it-happens.pdf",
+  "public/downloads/osteoarthritis-vs-rheumatoid-arthritis-difference.pdf",
+  "public/downloads/walking-with-arthritis-good-or-bad-for-joint-pain.pdf",
+  "public/downloads/what-causes-arthritis-pain-to-get-worse.pdf",
+  "src/pages/ResourceCentre.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49366
+}

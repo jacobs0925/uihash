@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "51cb2d40c0ba479c80a68ba6d519c73818fbc220",
+ "date": "2026-12-05",
+ "pr": "761",
+ "title": "Answer-first guides, cluster links, and a shorter llms.txt (#761)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 208 later commits"
+}

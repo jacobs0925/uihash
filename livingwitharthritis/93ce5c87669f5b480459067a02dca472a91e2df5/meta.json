@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "93ce5c87669f5b480459067a02dca472a91e2df5",
+ "parent": "70505a6bbe48c652545fb37ac9e14266a0164042",
+ "date": "2026-12-10",
+ "subject": "privacy: limit Microsoft Clarity to allowlisted public pages, mask chat widget (#798)",
+ "pr": "798",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/security/analytics-consent.js",
+  "scripts/__tests__/analytics-consent-loader.test.ts",
+  "src/components/ChatBotWidget.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 50688
+}

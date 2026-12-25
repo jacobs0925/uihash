@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "fb1210407d0d20ee321603ddc457aa754f40776e",
+ "date": "2026-12-16",
+ "pr": "917",
+ "title": "Reconcile published Lovable site changes into main (#917)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 84 later commits"
+}

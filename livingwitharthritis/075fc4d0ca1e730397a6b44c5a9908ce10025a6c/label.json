@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "075fc4d0ca1e730397a6b44c5a9908ce10025a6c",
+ "date": "2026-12-10",
+ "pr": "803",
+ "title": "content: correct hand and knee arthritis guidance (#803)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 172 later commits"
+}

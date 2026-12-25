@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7f83f472cf9d515913b715a5aea25f3e0c6db998",
+ "parent": "82ca128ebeaae83f286d19647b9a0e7bd92365bb",
+ "date": "2026-12-04",
+ "subject": "Content/downloads pdf 6 7 (#756)",
+ "pr": "756",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/downloads/grandparenting-with-arthritis-and-frailty.pdf",
+  "public/downloads/pmr-steroid-tapering-frailty-muscle-weakness.pdf",
+  "src/pages/ResourceCentre.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49930
+}

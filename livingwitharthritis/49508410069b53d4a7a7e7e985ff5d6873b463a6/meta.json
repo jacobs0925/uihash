@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "49508410069b53d4a7a7e7e985ff5d6873b463a6",
+ "parent": "af9431fdf917835862327bf429177183c6dd6353",
+ "date": "2026-12-14",
+ "subject": "Soft 404 true status at edge, sitemap completion, minor fixes (full check 1/6/9) (#907)",
+ "pr": "907",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "cloudflare/README.md",
+  "cloudflare/worker.js",
+  "public/_redirects",
+  "public/robots.txt",
+  "public/sitemap.xml",
+  "scripts/__tests__/cf-worker-routing.test.mjs",
+  "scripts/blog-head-data.json",
+  "scripts/build-cf-worker.mjs",
+  "scripts/generate-sitemap.ts",
+  "src/components/StubPage.tsx",
+  "src/content/blog/posts/exercise-for-energy-arthritis-fatigue.json",
+  "src/content/blog/posts/mindfulness-chronic-pain-arthritis-guide.json",
+  "src/data/healthTopics.ts",
+  "src/data/prerender-routes.generated.json",
+  "src/data/tier2Outlines.ts",
+  "src/pages/stubs/index.tsx",
+  "src/pages/supplements/CollagenAlternatives.tsx",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 4,
+ "ms": 85873
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "66fbfad334d237afefbb12fcf2cb5fe4b0f85009",
+ "parent": "d419bd64047e68f46c9cf95616b96d62f2e4f565",
+ "date": "2026-12-11",
+ "subject": "Add LocalBusiness schema (Crewe + postcode only) (#829)",
+ "pr": "829",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "src/components/seo/RootOrganizationSchema.tsx",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/lib/rootOrganizationSchema.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 63656
+}

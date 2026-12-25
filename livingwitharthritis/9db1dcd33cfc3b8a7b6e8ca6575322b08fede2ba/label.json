@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9db1dcd33cfc3b8a7b6e8ca6575322b08fede2ba",
+ "date": "2026-12-05",
+ "pr": "762",
+ "title": "Ping IndexNow when a sitemap URL is updated (#762)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 207 later commits"
+}

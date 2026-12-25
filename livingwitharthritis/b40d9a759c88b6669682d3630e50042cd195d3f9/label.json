@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b40d9a759c88b6669682d3630e50042cd195d3f9",
+ "date": "2026-12-05",
+ "pr": "766",
+ "title": "Footer Connect: label Facebook Page and give the support group its own row (#766)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 205 later commits"
+}

@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3437d0bd85f89f03683e6fe7678815df7ffa351b",
+ "parent": "264b0d390da181d26072f2f91e4af5a4e1f3f58f",
+ "date": "2026-12-10",
+ "subject": "Publish the approved illustrated glucosamine page with six reviewed illustrations (#809)",
+ "pr": "809",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/images/glucosamine-capsule-knee-joint-illustration.png",
+  "public/images/glucosamine-park-walk-illustration.png",
+  "public/images/glucosamine-pharmacist-check-illustration.png",
+  "public/images/glucosamine-research-evidence-illustration.png",
+  "public/images/glucosamine-seated-exercise-illustration.png",
+  "public/images/glucosamine-supplement-bottle-illustration.png",
+  "scripts/__tests__/nice-safety-overrides.test.ts",
+  "scripts/__tests__/semrush-23nov.test.mjs",
+  "scripts/nice-safety-overrides.json",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/data/glucosamineApproved.json",
+  "src/pages/supplements/Glucosamine.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 19,
+ "ms": 69149
+}

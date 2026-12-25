@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5a8eec093059b0955b522340b5db1ec3f5202980",
+ "parent": "57653a31001f0e9508a581de9705e99f5dd0769d",
+ "date": "2026-12-07",
+ "subject": "Sanitise inserted HTML and keep the homepage photo off the LCP queue (#770)",
+ "pr": "770",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/ErrorBoundary.tsx",
+  "src/components/__tests__/ErrorBoundaryStaticFallback.test.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/pages/BlogArchive.tsx",
+  "src/utils/__tests__/sanitizeHtml.links.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54425
+}

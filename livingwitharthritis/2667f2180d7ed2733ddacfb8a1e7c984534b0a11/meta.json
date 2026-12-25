@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2667f2180d7ed2733ddacfb8a1e7c984534b0a11",
+ "parent": "9eeec8cee1606b4b1907f09f5959fb4194c7eb34",
+ "date": "2026-12-06",
+ "subject": "Fix/logo label in name (#776)",
+ "pr": "776",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".github/workflows/wf-label-fix.yml",
+  "src/components/Header.tsx",
+  "src/lib/__tests__/navigation-discovery-clarity.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 5,
+ "ms": 72640
+}

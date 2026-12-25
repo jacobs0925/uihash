@@ -1,0 +1,37 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "33d5b4dd2802e2fcb3e78e27521858cbdc4dfe6f",
+ "parent": "49508410069b53d4a7a7e7e985ff5d6873b463a6",
+ "date": "2026-12-14",
+ "subject": "Fix small a11y issues and compress PDFs over 5MiB (full-check item 7) (#906)",
+ "pr": "906",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "public/downloads/cardiac-rehab-booklet.pdf",
+  "public/downloads/community-strength-classes-frailty-osteoarthritis.pdf",
+  "public/downloads/hand-therapy-rheumatoid-arthritis-frailty.pdf",
+  "public/downloads/jaw-arthritis-frailty-softer-meals.pdf",
+  "public/downloads/pmr-steroid-tapering-frailty-muscle-weakness.pdf",
+  "public/downloads/remote-gp-apps-online-access-arthritis-frailty.pdf",
+  "public/downloads/seated-volunteering-arthritis-frailty.pdf",
+  "public/downloads/shoulder-osteoarthritis-frailty-washing-dressing.pdf",
+  "public/downloads/thumb-base-osteoarthritis-frailty-daily-grip.pdf",
+  "public/sitemap.xml",
+  "src/components/tools/FlarePlanBuilder.tsx",
+  "src/components/tools/__tests__/FlarePlanBuilder.test.tsx",
+  "src/components/ui/input.tsx",
+  "src/index.css",
+  "src/pages/Donate.tsx",
+  "src/pages/__tests__/Donate.a11y.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54124
+}

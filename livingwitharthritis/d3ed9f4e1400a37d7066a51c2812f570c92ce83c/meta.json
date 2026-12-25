@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d3ed9f4e1400a37d7066a51c2812f570c92ce83c",
+ "parent": "00a76fde490d841e78043a2aeedffaf882330f7e",
+ "date": "2026-12-12",
+ "subject": "Content defects: slogan, About reviewer name, humans.txt, flagship CTA, pain-relief title (#859)",
+ "pr": "859",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/humans.txt",
+  "src/components/landing/MotivationMarquee.tsx",
+  "src/components/landing/__tests__/MotivationMarquee.test.tsx",
+  "src/data/approvedHubPages.json",
+  "src/pages/AboutUs.tsx",
+  "src/pages/conditions/Arthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 73923
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "abf4a8aecdd80a89786724900b5cdaf79289ef25",
+ "date": "2026-12-13",
+ "pr": "873",
+ "title": "Audit fixes batch 2: soft-404 redirects, WebP, review stamps, chain flattening (#873)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 111 later commits"
+}

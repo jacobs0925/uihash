@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f9f86f0f9a20e81bd2c9a7ac0015a79d4f52916e",
+ "date": "2026-12-14",
+ "pr": "884",
+ "title": "Apply approved clinical wording: diet doses, OA/RA referral, Equality Act headings (#884)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 98 later commits"
+}

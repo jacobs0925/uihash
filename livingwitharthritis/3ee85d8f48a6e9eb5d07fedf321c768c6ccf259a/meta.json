@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3ee85d8f48a6e9eb5d07fedf321c768c6ccf259a",
+ "parent": "296ffe0a78534f3c1d5daa09e802db486326e247",
+ "date": "2026-12-02",
+ "subject": "Marketing CTAs: obvious next steps on community features, Facebook group links (#734)",
+ "pr": "734",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/components/landing/homeJobs.ts",
+  "src/pages/CommunityHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 70020
+}

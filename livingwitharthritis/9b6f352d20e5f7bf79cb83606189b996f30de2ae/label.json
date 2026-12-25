@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9b6f352d20e5f7bf79cb83606189b996f30de2ae",
+ "date": "2026-12-14",
+ "pr": "894",
+ "title": "User-requested removal of /blog/yoga-for-arthritis-beginners from the live site. (#894)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 95 later commits"
+}

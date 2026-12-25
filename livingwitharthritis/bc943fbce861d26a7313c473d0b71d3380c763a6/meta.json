@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "bc943fbce861d26a7313c473d0b71d3380c763a6",
+ "parent": "7ae6ea434e28977d086754edbb4f2816a8943ed1",
+ "date": "2026-12-07",
+ "subject": "Content: link the two NHS/NICE exercise pages from the knee, hip and exercise pillar pages (#782)",
+ "pr": "782",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/guides/HipExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 154498
+}

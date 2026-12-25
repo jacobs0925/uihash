@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "383ee6320e26bfe31f91a0727b115404be834c60",
+ "date": "2026-12-12",
+ "pr": "842",
+ "title": "Restore the approved desktop navigation controls (#842)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 139 later commits"
+}

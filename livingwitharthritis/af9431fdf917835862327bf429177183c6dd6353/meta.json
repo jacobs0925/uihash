@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "af9431fdf917835862327bf429177183c6dd6353",
+ "parent": "4c1c50be5555af4e5358f8f19cf91bf4c619070d",
+ "date": "2026-12-14",
+ "subject": "Clinical-review honesty: gate stamps on recorded reviews (full check item 3) (#905)",
+ "pr": "905",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/conditions/ClusterLandingPage.tsx",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/lib/__tests__/review-honesty-dec14.test.ts",
+  "src/lib/__tests__/review-labelling-27-oct.test.ts",
+  "src/lib/blog/review.ts",
+  "src/lib/translations.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/about/AITransparency.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 64706
+}

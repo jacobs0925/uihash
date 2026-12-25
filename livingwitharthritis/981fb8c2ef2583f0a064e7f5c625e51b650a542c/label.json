@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "981fb8c2ef2583f0a064e7f5c625e51b650a542c",
+ "date": "2026-12-10",
+ "pr": "801",
+ "title": "Align foods page wording with NICE and NHS guidance (#801)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 173 later commits"
+}

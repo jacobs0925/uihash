@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7ef9e627b8aa3d230f9dd90851e9c9d8203d2340",
+ "parent": "f0ce5637fe3fb35735ba3105f5f587b40c8a73c6",
+ "date": "2026-12-13",
+ "subject": "Bing Webmaster remediation: legacy redirects, 404 title, IndexNow caps (#872)",
+ "pr": "872",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/_redirects",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/__tests__/fallback-noindex.test.mjs",
+  "scripts/audit-headings.ts",
+  "scripts/audit-sitemap.mjs",
+  "scripts/build-cf-worker.mjs",
+  "scripts/check-built-status.mjs",
+  "scripts/generate-404.mjs",
+  "scripts/indexnow-ping.mjs",
+  "scripts/indexnow-published.mjs",
+  "scripts/inject-canonicals.mjs",
+  "scripts/lib/fallback-noindex.mjs",
+  "scripts/tests/built-status.test.mjs",
+  "src/data/route-noindex.json",
+  "src/lib/__tests__/host-redirects.test.ts",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/NotFound.tsx",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 55522
+}

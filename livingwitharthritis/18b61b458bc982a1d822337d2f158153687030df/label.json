@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "18b61b458bc982a1d822337d2f158153687030df",
+ "date": "2026-12-12",
+ "pr": "851",
+ "title": "Indexing batch 4: hub links for daily tips, archive and frailty guides (#851)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 126 later commits"
+}

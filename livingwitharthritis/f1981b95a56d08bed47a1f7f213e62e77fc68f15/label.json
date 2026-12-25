@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f1981b95a56d08bed47a1f7f213e62e77fc68f15",
+ "date": "2026-12-12",
+ "pr": "846",
+ "title": "Accessibility AAA: darken brand reds to 7:1 enhanced contrast (WCAG 1.4.6) (#846)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 132 later commits"
+}

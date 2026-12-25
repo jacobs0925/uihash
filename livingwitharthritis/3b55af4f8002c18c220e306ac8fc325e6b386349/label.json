@@ -5,8 +5,8 @@
  "date": "2026-12-01",
  "pr": "711",
  "title": "Privacy policy: add Searchable Analytics to analytics vendors (#711)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 256 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Understand website use through optional \" → \"Understand website use through optional \" undone by d59dddb9 \"Louis maxwell patch 8 (#727)\"; text: \"Understand website use through optional \" → \"Understand website use through optional \" undone by d59dddb9 \"Louis maxwell patch 8 (#727)\"; text: \"Understand website use through optional \" → \"Understand website use through optional \" undone by d59dddb9 \"Louis maxwell patch 8 (#727)\""
 }

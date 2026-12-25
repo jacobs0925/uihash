@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f0ce5637fe3fb35735ba3105f5f587b40c8a73c6",
+ "date": "2026-12-12",
+ "pr": "870",
+ "title": "Move two homepage help grids to the Blogs page (#870)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 113 later commits"
+}

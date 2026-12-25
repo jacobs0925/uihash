@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d59dddb9602857525129c4715ca983f524eeed4b",
+ "date": "2026-12-02",
+ "pr": "727",
+ "title": "Louis maxwell patch 8 (#727)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Understand website use through optional \" → \"Understand website use through optional \" undone by 3f16c19f \"analytics: add Microsoft Clarity behind analytics consent (ads storage denied) (#796)\"; text: \"Understand website use through optional \" → \"Understand website use through optional \" undone by 3f16c19f \"analytics: add Microsoft Clarity behind analytics consent (ads storage denied) (#796)\"; text: \"Understand website use through optional \" → \"Understand website use through optional \" undone by 3f16c19f \"analytics: add Microsoft Clarity behind analytics consent (ads storage denied) (#796)\""
+}

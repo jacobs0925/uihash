@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5249c73eb4f5a44b31368fd0fed6c10ae87b56ec",
+ "date": "2026-12-10",
+ "pr": "805",
+ "title": "Publish the approved v13 cardiac rehab booklet PDF with crawlable download (#805)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 170 later commits"
+}

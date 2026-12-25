@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "296ffe0a78534f3c1d5daa09e802db486326e247",
+ "parent": "e850434e9c39c609f9eb1cc827398fed02362671",
+ "date": "2026-12-02",
+ "subject": "Guardrails site wide (#733)",
+ "pr": "733",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/Footer.tsx",
+  "src/lib/__tests__/guardrails-static.test.ts",
+  "src/pages/support/Helpline.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 71229
+}

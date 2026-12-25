@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5370f7c8680daa58e4c0453a0f57a33c1f75fcd0",
+ "date": "2026-12-14",
+ "pr": "886",
+ "title": "Retire generated condition-subpage FAQs and consolidate thin diet subpages (#886)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 101 later commits"
+}

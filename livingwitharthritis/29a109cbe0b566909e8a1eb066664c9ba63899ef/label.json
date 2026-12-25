@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "29a109cbe0b566909e8a1eb066664c9ba63899ef",
+ "date": "2026-12-12",
+ "pr": "839",
+ "title": "Measure visits with Consent Mode before a cookie choice (#839)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 137 later commits"
+}

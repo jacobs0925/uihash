@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5d6bcd5380c25be1f03311e2ff7e86152127b928",
+ "date": "2026-12-11",
+ "pr": "818",
+ "title": "Use one mobile-friendly header across public pages (#818)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 158 later commits"
+}

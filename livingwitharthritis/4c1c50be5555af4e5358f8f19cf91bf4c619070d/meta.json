@@ -1,0 +1,32 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4c1c50be5555af4e5358f8f19cf91bf4c619070d",
+ "parent": "a3748637addf50f1d99c7f8dbab5148bc1ac229e",
+ "date": "2026-12-14",
+ "subject": "Accessibility: focusable scrollable regions and 44px governance target (#902)",
+ "pr": "902",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/pages/ArthritisFlareUps.tsx",
+  "src/pages/BlogArchive.tsx",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/DebugSchema.tsx",
+  "src/pages/ImpactStories.tsx",
+  "src/pages/about/AICitations.tsx",
+  "src/pages/about/UkArthritisSearchInsights.tsx",
+  "src/pages/guides/FreeArthritisResourcesUK.tsx",
+  "src/pages/guides/NewlyDiagnosed.tsx",
+  "src/pages/resources/PipEvidenceDiary.tsx",
+  "src/pages/supplements/Glucosamine.tsx",
+  "src/pages/tools/FlarePlanBuilderPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 24,
+ "ms": 146469
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "776bbea61367494ca4a30fdda6c7ab2f8f8dbde7",
+ "date": "2026-12-14",
+ "pr": "887",
+ "title": "Consolidate exercise/library cannibalisation and clear residuals (#887)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 99 later commits"
+}

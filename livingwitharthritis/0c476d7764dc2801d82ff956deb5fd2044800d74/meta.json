@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0c476d7764dc2801d82ff956deb5fd2044800d74",
+ "parent": "6ad13b008f3db0616e066729b31b0b64c395f45d",
+ "date": "2026-12-04",
+ "subject": "Add 12 sourced question pages (FAQ stage 1) (#751)",
+ "pr": "751",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/_redirects",
+  "public/sitemap.xml",
+  "scripts/lib/review-records.mjs",
+  "src/data/faqArticles.ts",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/FaqArticle.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 48343
+}

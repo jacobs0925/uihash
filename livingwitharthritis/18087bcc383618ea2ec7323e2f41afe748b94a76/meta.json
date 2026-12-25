@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "18087bcc383618ea2ec7323e2f41afe748b94a76",
+ "parent": "7f83f472cf9d515913b715a5aea25f3e0c6db998",
+ "date": "2026-12-04",
+ "subject": "Content/downloads pdf 8 17 (#757)",
+ "pr": "757",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/downloads/accessible-short-breaks-arthritis-frailty.pdf",
+  "public/downloads/community-strength-classes-frailty-osteoarthritis.pdf",
+  "public/downloads/hand-therapy-rheumatoid-arthritis-frailty.pdf",
+  "public/downloads/jaw-arthritis-frailty-softer-meals.pdf",
+  "public/downloads/orthotics-insoles-arthritis-frailty.pdf",
+  "public/downloads/podiatry-foot-care-arthritis-frailty.pdf",
+  "public/downloads/remote-gp-apps-online-access-arthritis-frailty.pdf",
+  "public/downloads/seated-volunteering-arthritis-frailty.pdf",
+  "public/downloads/shoulder-osteoarthritis-frailty-washing-dressing.pdf",
+  "public/downloads/thumb-base-osteoarthritis-frailty-daily-grip.pdf",
+  "src/pages/ResourceCentre.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49991
+}

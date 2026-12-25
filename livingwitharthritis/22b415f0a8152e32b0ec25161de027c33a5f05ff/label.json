@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "22b415f0a8152e32b0ec25161de027c33a5f05ff",
+ "date": "2026-12-12",
+ "pr": "844",
+ "title": "Match the approved desktop navigation row (#844)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 135 later commits"
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "383ee6320e26bfe31f91a0727b115404be834c60",
+ "parent": "19baf6e2af516c0189f098598699ae18fab5b514",
+ "date": "2026-12-12",
+ "subject": "Restore the approved desktop navigation controls (#842)",
+ "pr": "842",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/Header.tsx",
+  "tests/visual/managing-arthritis-dropdown.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 14,
+ "ms": 188435
+}

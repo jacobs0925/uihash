@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "0a18f3956d63bcec3205dc513e41a6e7e61f1193",
+ "date": "2026-12-10",
+ "pr": "814",
+ "title": "Make the Contact page form easier to use (#814)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 162 later commits"
+}

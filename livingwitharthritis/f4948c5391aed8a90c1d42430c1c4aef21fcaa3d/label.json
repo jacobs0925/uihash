@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f4948c5391aed8a90c1d42430c1c4aef21fcaa3d",
+ "date": "2026-12-04",
+ "pr": "728",
+ "title": "Freshness batch 2: refresh 10 oldest remaining pages (#728)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 219 later commits"
+}

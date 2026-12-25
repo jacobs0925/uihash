@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "7ae6ea434e28977d086754edbb4f2816a8943ed1",
+ "date": "2026-12-07",
+ "pr": "781",
+ "title": "Content: show Maxwell's title as Band 8 Advanced Practice Physiotherapist site-wide, add clinical oversight line to About (#781)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Living with arthritis is exhausting. Liv\" → \"Living with arthritis is exhausting. Liv\" undone by 175f4c6b \"Use 'Band 8 Advanced Physiotherapy Practitioner' as Louis Maxwell's job title (#831)\"; text: \"Operations Director → \"Operations Director undone by 175f4c6b \"Use 'Band 8 Advanced Physiotherapy Practitioner' as Louis Maxwell's job title (#831)\"; text: \"Clinical review is led by one named, reg\" → \"Clinical review is led by one named, reg\" undone by 175f4c6b \"Use 'Band 8 Advanced Physiotherapy Practitioner' as Louis Maxwell's job title (#831)\""
+}

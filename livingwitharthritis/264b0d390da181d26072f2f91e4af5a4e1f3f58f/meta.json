@@ -1,0 +1,42 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "264b0d390da181d26072f2f91e4af5a4e1f3f58f",
+ "parent": "4e178deaa48b4fe7f82cb769afe61d976e489541",
+ "date": "2026-12-10",
+ "subject": "Publish the approved illustrated gout article with six reviewed illustrations (#808)",
+ "pr": "808",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/images/gout-daily-living-illustration.png",
+  "public/images/gout-flare-home-care-illustration.png",
+  "public/images/gout-gp-examination-illustration.png",
+  "public/images/gout-preventative-medication-illustration.png",
+  "public/images/gout-urate-blood-test-illustration.png",
+  "public/openverse/gout-flare-big-toe-illustration.png",
+  "public/rss.xml",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "scripts/generate-blog-head-data.mjs",
+  "scripts/static-article-html.mjs",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/lwa-archive-gout-causes-symptoms-and-treatment.json",
+  "src/data/blog-cover-map.generated.json",
+  "src/data/blog-slugs.generated.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/blogTitles.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/data/cover-alt-overrides.json",
+  "src/lib/__tests__/articleImages.unique-covers.test.ts",
+  "src/lib/__tests__/m2-trust-sweep-12-oct.test.ts",
+  "src/lib/__tests__/review-labelling-27-oct.test.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49956
+}

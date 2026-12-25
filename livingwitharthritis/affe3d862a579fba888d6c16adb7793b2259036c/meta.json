@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "affe3d862a579fba888d6c16adb7793b2259036c",
+ "parent": "171009fe2f344d3e7283fad526c8b416a4ec6c50",
+ "date": "2026-12-09",
+ "subject": "ui: static full-width banner sentence, 32px+ desktop and 22px mobile, high contrast (wording unchanged) (#791)",
+ "pr": "791",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/landing/MotivationMarquee.css",
+  "src/components/landing/MotivationMarquee.tsx",
+  "src/components/landing/__tests__/MotivationMarquee.test.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 180454
+}

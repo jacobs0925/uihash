@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4e0ac9511401809a121080da18b2d2780c67377f",
+ "parent": "0a18f3956d63bcec3205dc513e41a6e7e61f1193",
+ "date": "2026-12-11",
+ "subject": "Add two internal links on existing words (Set A) (#815)",
+ "pr": "815",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/blog-head-data.json",
+  "src/content/blog/posts/anti-inflammatory-smoothie-recipes.json",
+  "src/data/approvedHubPages.json",
+  "src/lib/__tests__/set-a-inline-links.test.ts",
+  "src/pages/ApprovedArthritisHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 98493
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4cf709c5a2ae7445ebf69a2aeb260b0464fb77be",
+ "parent": "f1981b95a56d08bed47a1f7f213e62e77fc68f15",
+ "date": "2026-12-12",
+ "subject": "Correct structured data types on About and blog archive (#847)",
+ "pr": "847",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/AboutUs.tsx",
+  "src/pages/BlogArchive.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53595
+}

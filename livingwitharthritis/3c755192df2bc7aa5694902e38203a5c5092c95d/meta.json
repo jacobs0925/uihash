@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3c755192df2bc7aa5694902e38203a5c5092c95d",
+ "parent": "8a448c6b7a938452335910cdab78fcb8a4a5a4eb",
+ "date": "2026-12-14",
+ "subject": "Source and contextualise all 44 written glossary terms (#883)",
+ "pr": "883",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/editorial-head-data.json",
+  "scripts/generate-editorial-head-data.ts",
+  "src/data/glossary-content.ts",
+  "src/lib/__tests__/glossary-enrichment.test.ts",
+  "src/lib/__tests__/glossary-moved-destinations.test.ts",
+  "src/lib/__tests__/glossary-source-checked.test.ts",
+  "src/lib/__tests__/gsc-glossary-first-response.test.ts",
+  "src/pages/GlossaryTerm.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 55328
+}

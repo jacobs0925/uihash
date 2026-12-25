@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f0ce5637fe3fb35735ba3105f5f587b40c8a73c6",
+ "parent": "52b9fc8524807fbec4ab302af55e84a782df4bc3",
+ "date": "2026-12-12",
+ "subject": "Move two homepage help grids to the Blogs page (#870)",
+ "pr": "870",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "scripts/data/blog-help-grids.json",
+  "scripts/inject-canonicals.mjs",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/MotivationMarquee.test.tsx",
+  "src/components/landing/__tests__/home-structure.test.ts",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 63325
+}

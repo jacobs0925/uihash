@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "617ed19527b0b768c4670e1ef06bd3d77d733cdb",
+ "parent": "c28cad4787522691698805b6d69cfd578c823400",
+ "date": "2026-12-12",
+ "subject": "Indexing fix batch 1: internal links to osteoarthritis and rheumatoid arthritis (#837)",
+ "pr": "837",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "scripts/data/rendered-bodies.json",
+  "src/components/landing/HomeTopicGuides.tsx",
+  "src/data/arthritisFlagshipApproved.json",
+  "src/pages/GuidesHub.tsx",
+  "src/pages/conditions/Arthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 8,
+ "ms": 91864
+}

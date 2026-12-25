@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3a6a1fdd83896de4c4ad85f1f1d53c5a3e68d80c",
+ "parent": "3437d0bd85f89f03683e6fe7678815df7ffa351b",
+ "date": "2026-12-10",
+ "subject": "Feature the illustrated gout and glucosamine guides in Blogs (#810)",
+ "pr": "810",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "e2e/blog-smoke.spec.ts",
+  "src/components/HubSpotlight.tsx",
+  "src/data/hub-spotlight.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 55193
+}

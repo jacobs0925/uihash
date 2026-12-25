@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e850434e9c39c609f9eb1cc827398fed02362671",
+ "parent": "fa0265c335fdb12e310023aa083a4333f64eb7c8",
+ "date": "2026-12-02",
+ "subject": "Chunk resilience (#732)",
+ "pr": "732",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/ErrorBoundary.tsx",
+  "src/components/Footer.tsx",
+  "src/components/__tests__/ErrorBoundaryStaticFallback.test.tsx",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46423
+}

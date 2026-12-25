@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "0aa940923fee80bccddeefcf4d8eb98040e4be5c",
+ "date": "2026-12-12",
+ "pr": "845",
+ "title": "Accessibility site-wide: hide decorative icons (1.1.1) and fix teal panel contrast (1.4.3) (#845)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 133 later commits"
+}

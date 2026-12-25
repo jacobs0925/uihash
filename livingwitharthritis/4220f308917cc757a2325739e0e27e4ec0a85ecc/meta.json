@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4220f308917cc757a2325739e0e27e4ec0a85ecc",
+ "parent": "3f04622fa6cf91c0db50f7e50083a88d51841faa",
+ "date": "2026-12-12",
+ "subject": "Publish My Flare Plan builder after clinical review (#862)",
+ "pr": "862",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/prerender-routes.mjs",
+  "scripts/route-head-curated.json",
+  "src/App.tsx",
+  "src/components/tools/FlarePlanBuilder.tsx",
+  "src/components/tools/__tests__/FlarePlanBuilder.test.tsx",
+  "src/data/prerender-routes.generated.json",
+  "src/data/tools/flarePlanBuilder.ts",
+  "src/lib/auto-events.ts",
+  "src/pages/HealthTools.tsx",
+  "src/pages/resources/FlareActionPlan.tsx",
+  "src/pages/tools/FlarePlanBuilderPage.css",
+  "src/pages/tools/FlarePlanBuilderPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 6,
+ "ms": 218955
+}

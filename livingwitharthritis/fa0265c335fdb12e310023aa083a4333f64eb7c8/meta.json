@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fa0265c335fdb12e310023aa083a4333f64eb7c8",
+ "parent": "5eb6da8dcb125f36496d9588a7d355e9dc1789a7",
+ "date": "2026-12-02",
+ "subject": "Facebook group footer link (#731)",
+ "pr": "731",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/SocialLinks.tsx",
+  "src/components/__tests__/FooterConnect.test.tsx",
+  "src/config/social-media.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 57338
+}

@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "21d51e859b8c5eb2bea1f6dd7360724131515d4a",
+ "parent": "18df2427e9aea6ea9467dfb31744da8e8511c8ae",
+ "date": "2026-12-12",
+ "subject": "Align Open Graph URL on the axial spondyloarthritis page (#852)",
+ "pr": "852",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/conditions/ConditionPageTemplate.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54411
+}

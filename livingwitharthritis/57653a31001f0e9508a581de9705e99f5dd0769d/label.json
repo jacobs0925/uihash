@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "57653a31001f0e9508a581de9705e99f5dd0769d",
+ "date": "2026-12-06",
+ "pr": "780",
+ "title": "SEO: link the arthritis pillar from the site footer (static and React) (#780)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 192 later commits"
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a3748637addf50f1d99c7f8dbab5148bc1ac229e",
+ "date": "2026-12-14",
+ "pr": "901",
+ "title": "CTR: priority-page titles/metas, fix treatment meta truncation (#901)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 93 later commits"
+}

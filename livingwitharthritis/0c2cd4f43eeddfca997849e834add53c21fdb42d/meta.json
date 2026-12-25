@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0c2cd4f43eeddfca997849e834add53c21fdb42d",
+ "parent": "2667f2180d7ed2733ddacfb8a1e7c984534b0a11",
+ "date": "2026-12-06",
+ "subject": "Seo/social hygiene (#777)",
+ "pr": "777",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/wf-social-hygiene.yml",
+  "src/components/SeoHead.tsx",
+  "src/components/SocialLinks.tsx",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/components/landing/HomeHead.tsx",
+  "src/pages/Donate.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53777
+}

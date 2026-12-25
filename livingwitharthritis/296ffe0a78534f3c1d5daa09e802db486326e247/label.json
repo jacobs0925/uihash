@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "296ffe0a78534f3c1d5daa09e802db486326e247",
+ "date": "2026-12-02",
+ "pr": "733",
+ "title": "Guardrails site wide (#733)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 238 later commits"
+}

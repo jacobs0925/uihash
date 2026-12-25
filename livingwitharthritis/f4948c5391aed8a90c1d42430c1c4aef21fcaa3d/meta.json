@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f4948c5391aed8a90c1d42430c1c4aef21fcaa3d",
+ "parent": "72f4820f3af71e500210ffee02789b9fdb7163fa",
+ "date": "2026-12-04",
+ "subject": "Freshness batch 2: refresh 10 oldest remaining pages (#728)",
+ "pr": "728",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "src/data/content-modifications.json",
+  "src/data/glossary-content.ts",
+  "src/data/pets-arthritis.generated.ts",
+  "src/data/relatedNavigationLinks.json",
+  "src/pages/PetsHub.tsx",
+  "src/pages/about/AITransparency.tsx",
+  "src/pages/about/Sources.tsx",
+  "src/pages/guides/BoneDensityOsteoporosis.tsx",
+  "src/pages/guides/FrailtyManagementHub.tsx",
+  "src/pages/guides/PreventativeMSKHealth.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 80277
+}

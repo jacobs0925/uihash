@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "74ebab4f799958beff8559ec8fc410ceb317894b",
+ "date": "2026-12-10",
+ "pr": "804",
+ "title": "Keep article titles in Blogs rather than on the homepage (#804)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 171 later commits"
+}

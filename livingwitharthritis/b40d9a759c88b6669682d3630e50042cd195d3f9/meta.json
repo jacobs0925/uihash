@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b40d9a759c88b6669682d3630e50042cd195d3f9",
+ "parent": "f42f42b4334bc46585c159027a0047a3a762b9b7",
+ "date": "2026-12-05",
+ "subject": "Footer Connect: label Facebook Page and give the support group its own row (#766)",
+ "pr": "766",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/SocialLinks.tsx",
+  "src/config/social-media.ts",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 180485
+}

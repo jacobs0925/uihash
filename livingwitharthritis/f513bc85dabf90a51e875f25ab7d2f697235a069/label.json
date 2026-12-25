@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f513bc85dabf90a51e875f25ab7d2f697235a069",
+ "date": "2026-12-12",
+ "pr": "863",
+ "title": "Publish arthritis treatment page after clinical review (#863)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 120 later commits"
+}

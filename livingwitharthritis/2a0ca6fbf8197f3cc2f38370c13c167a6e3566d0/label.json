@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2a0ca6fbf8197f3cc2f38370c13c167a6e3566d0",
+ "date": "2026-12-03",
+ "pr": "743",
+ "title": "Replace cardiac booklet with Maxwell's final 21-page photo version (#743)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 228 later commits"
+}

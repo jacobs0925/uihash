@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "d3ed9f4e1400a37d7066a51c2812f570c92ce83c",
+ "date": "2026-12-12",
+ "pr": "859",
+ "title": "Content defects: slogan, About reviewer name, humans.txt, flagship CTA, pain-relief title (#859)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 124 later commits"
+}

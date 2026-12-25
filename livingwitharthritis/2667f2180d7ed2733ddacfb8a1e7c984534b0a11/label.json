@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2667f2180d7ed2733ddacfb8a1e7c984534b0a11",
+ "date": "2026-12-06",
+ "pr": "776",
+ "title": "Fix/logo label in name (#776)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 196 later commits"
+}

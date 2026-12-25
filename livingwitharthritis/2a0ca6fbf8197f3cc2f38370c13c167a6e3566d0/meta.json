@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2a0ca6fbf8197f3cc2f38370c13c167a6e3566d0",
+ "parent": "55c7db4939622123e9214790511786a33254d534",
+ "date": "2026-12-03",
+ "subject": "Replace cardiac booklet with Maxwell's final 21-page photo version (#743)",
+ "pr": "743",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/data/cardiacBookletPdfA.ts",
+  "src/data/cardiacBookletPdfB.ts",
+  "src/data/cardiacBookletPdfC.ts",
+  "src/pages/resources/CardiacFriendlyExerciseBooklet.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 66261
+}

@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6e7970a71da47043b861d61de458f22e17a91a52",
+ "parent": "f7893b0e08fb708d1ee20ec9a7fb099c6a4816a6",
+ "date": "2026-12-04",
+ "subject": "Add /arthritis pillar page (NICE then NHS sourced) (#748)",
+ "pr": "748",
+ "components": [
+  "App.tsx"
+ ],
+ "files": [
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/__tests__/llms-current-content.test.ts",
+  "src/App.tsx",
+  "src/data/approvedHubPages.json",
+  "src/data/prerender-routes.generated.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 47863
+}

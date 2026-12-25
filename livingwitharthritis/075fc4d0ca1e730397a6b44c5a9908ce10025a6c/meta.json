@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "075fc4d0ca1e730397a6b44c5a9908ce10025a6c",
+ "parent": "981fb8c2ef2583f0a064e7f5c625e51b650a542c",
+ "date": "2026-12-10",
+ "subject": "content: correct hand and knee arthritis guidance (#803)",
+ "pr": "803",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/data/page-aeo.ts",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/KneeArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 13,
+ "ms": 101440
+}

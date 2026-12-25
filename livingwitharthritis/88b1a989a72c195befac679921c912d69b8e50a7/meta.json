@@ -1,0 +1,36 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "88b1a989a72c195befac679921c912d69b8e50a7",
+ "parent": "33d5b4dd2802e2fcb3e78e27521858cbdc4dfe6f",
+ "date": "2026-12-16",
+ "subject": "Index all real pages: remove noindex from 245 content pages (#913)",
+ "pr": "913",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "cloudflare/worker.js",
+  "public/_redirects",
+  "public/sitemap.xml",
+  "scripts/__tests__/cf-worker-routing.test.mjs",
+  "scripts/generate-sitemap.ts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/seo-redirect-map.mjs",
+  "src/data/prerender-routes.generated.json",
+  "src/data/route-noindex.json",
+  "src/lib/__tests__/city-pilot.test.ts",
+  "src/lib/__tests__/seo-build-safety.test.ts",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/CityServicePage.tsx",
+  "src/pages/ExerciseConditionPage.tsx",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54682
+}

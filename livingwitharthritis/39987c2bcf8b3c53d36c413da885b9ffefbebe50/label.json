@@ -5,8 +5,8 @@
  "date": "2026-11-17",
  "pr": "522",
  "title": "Add source-linked five-guide summaries and UK term explanations (#522)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 437 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "margin-top: 24px → 0px undone by 51cb2d40 \"Answer-first guides, cluster links, and a shorter llms.txt (#761)\"; padding-top: 0px → 24px undone by 51cb2d40 \"Answer-first guides, cluster links, and a shorter llms.txt (#761)\"; padding-right: 0px → 24px undone by 51cb2d40 \"Answer-first guides, cluster links, and a shorter llms.txt (#761)\""
 }

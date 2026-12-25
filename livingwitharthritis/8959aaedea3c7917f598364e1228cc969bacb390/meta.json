@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8959aaedea3c7917f598364e1228cc969bacb390",
+ "parent": "9b6f352d20e5f7bf79cb83606189b996f30de2ae",
+ "date": "2026-12-14",
+ "subject": "AEO: visible FAQ copy matching schema + render defined citations (#900)",
+ "pr": "900",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/lib/__tests__/aeo-visible-faq-citations.test.ts",
+  "src/pages/WaitingListHelp.tsx",
+  "src/pages/conditions/ShoulderArthritis.tsx",
+  "src/pages/guides/CanExerciseMakeOsteoarthritisWorse.tsx",
+  "src/pages/pillar/PainkillersNsaidsGuide.tsx",
+  "src/pages/pillar/SteroidsGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 9,
+ "ms": 155898
+}

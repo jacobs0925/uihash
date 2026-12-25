@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e541833856651ba8b21039fc6748f42020f70532",
+ "date": "2026-12-12",
+ "pr": "838",
+ "title": "Stop homepage clones for unknown URLs and publish honest sitemap dates (#838)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 138 later commits"
+}

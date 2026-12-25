@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e5316b057e27dbff8ccfcc8d9867531713d5ad76",
+ "date": "2026-12-11",
+ "pr": "817",
+ "title": "Add copy and share controls to the Arthritis hub (#817)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 159 later commits"
+}

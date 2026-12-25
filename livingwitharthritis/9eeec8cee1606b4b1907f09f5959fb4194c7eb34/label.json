@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "9eeec8cee1606b4b1907f09f5959fb4194c7eb34",
+ "date": "2026-12-05",
+ "pr": "775",
+ "title": "fix(a11y): landmark-wrap reading progress bar and align logo button label with visible text (#775)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 197 later commits"
+}

@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9eeec8cee1606b4b1907f09f5959fb4194c7eb34",
+ "parent": "854d8437a7107810e4c3a6fe144cdaae73aa4861",
+ "date": "2026-12-05",
+ "subject": "fix(a11y): landmark-wrap reading progress bar and align logo button label with visible text (#775)",
+ "pr": "775",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "axe-check.tmp.cjs",
+  "src/components/Header.tsx",
+  "src/components/ScrollProgress.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 69277
+}

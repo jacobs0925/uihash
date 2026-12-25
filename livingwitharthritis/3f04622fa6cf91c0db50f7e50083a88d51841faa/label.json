@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3f04622fa6cf91c0db50f7e50083a88d51841faa",
+ "date": "2026-12-12",
+ "pr": "857",
+ "title": "Stamp clinical review on live glucosamine page (#857)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 122 later commits"
+}

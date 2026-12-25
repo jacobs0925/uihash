@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "49508410069b53d4a7a7e7e985ff5d6873b463a6",
+ "date": "2026-12-14",
+ "pr": "907",
+ "title": "Soft 404 true status at edge, sitemap completion, minor fixes (full check 1/6/9) (#907)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 90 later commits"
+}

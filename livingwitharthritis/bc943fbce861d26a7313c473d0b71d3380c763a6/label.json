@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "bc943fbce861d26a7313c473d0b71d3380c763a6",
+ "date": "2026-12-07",
+ "pr": "782",
+ "title": "Content: link the two NHS/NICE exercise pages from the knee, hip and exercise pillar pages (#782)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 189 later commits"
+}

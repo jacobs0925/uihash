@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3f04622fa6cf91c0db50f7e50083a88d51841faa",
+ "parent": "f3fcc23c778d65f9384112726a54a540af790bb2",
+ "date": "2026-12-12",
+ "subject": "Stamp clinical review on live glucosamine page (#857)",
+ "pr": "857",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/data/__tests__/champions-26-30-gold-pass.test.ts",
+  "src/data/glucosamineApproved.json",
+  "src/pages/supplements/Glucosamine.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 8,
+ "ms": 80562
+}

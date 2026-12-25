@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "d59dddb9602857525129c4715ca983f524eeed4b",
+ "parent": "a7edfce14331a7e16d3616f3c8edcd56cc3025a9",
+ "date": "2026-12-02",
+ "subject": "Louis maxwell patch 8 (#727)",
+ "pr": "727",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".gitleaks.toml",
+  "index.html",
+  "public/_headers",
+  "public/security/weglot-consent.js",
+  "src/lib/__tests__/csp-policy.test.ts",
+  "src/pages/CookiesPolicy.tsx",
+  "src/pages/PrivacyPolicy.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 4,
+ "ms": 85322
+}

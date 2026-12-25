@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "de9116702085f9cfd13142e702eb56ee29efb7bb",
+ "parent": "1a01e61ded94883e671e676882d6a2b4b8933f0b",
+ "date": "2026-12-14",
+ "subject": "Retire translated stubs: 301 locale routes to English equivalents (#881)",
+ "pr": "881",
+ "components": [
+  "App.tsx",
+  "components"
+ ],
+ "files": [
+  "public/_redirects",
+  "scripts/seo-redirect-map.mjs",
+  "scripts/tests/built-status.test.mjs",
+  "src/App.tsx",
+  "src/components/Header.tsx",
+  "src/components/__tests__/SeoDefaults.test.tsx",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/translations.ts",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 69525
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "617ed19527b0b768c4670e1ef06bd3d77d733cdb",
+ "date": "2026-12-12",
+ "pr": "837",
+ "title": "Indexing fix batch 1: internal links to osteoarthritis and rheumatoid arthritis (#837)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 141 later commits"
+}

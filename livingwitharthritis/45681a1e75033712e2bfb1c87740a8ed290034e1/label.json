@@ -5,8 +5,8 @@
  "date": "2026-11-29",
  "pr": "697",
  "title": "Clarify charity services and governance evidence (#697)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 268 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Living with arthritis is exhausting. Liv\" → \"Living with arthritis is exhausting. Liv\" undone by 7ae6ea43 \"Content: show Maxwell's title as Band 8 Advanced Practice Physiotherapist site-wide, add clinical oversight line to About (#781)\"; text: \"Living with arthritis is exhausting. Liv\" → \"Living with arthritis is exhausting. Liv\" undone by 7ae6ea43 \"Content: show Maxwell's title as Band 8 Advanced Practice Physiotherapist site-wide, add clinical oversight line to About (#781)\"; text: \"Living with arthritis is exhausting. Liv\" → \"Living with arthritis is exhausting. Liv\" undone by 7ae6ea43 \"Content: show Maxwell's title as Band 8 Advanced Practice Physiotherapist site-wide, add clinical oversight line to About (#781)\""
 }

@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5d6bcd5380c25be1f03311e2ff7e86152127b928",
+ "parent": "e5316b057e27dbff8ccfcc8d9867531713d5ad76",
+ "date": "2026-12-11",
+ "subject": "Use one mobile-friendly header across public pages (#818)",
+ "pr": "818",
+ "components": [
+  "App.tsx",
+  "components"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/components/Header.tsx",
+  "src/lib/__tests__/navigation-discovery-clarity.test.ts",
+  "tests/visual/managing-arthritis-dropdown.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 23,
+ "ms": 193417
+}

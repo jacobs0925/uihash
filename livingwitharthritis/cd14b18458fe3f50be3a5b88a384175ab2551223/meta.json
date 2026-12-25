@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "cd14b18458fe3f50be3a5b88a384175ab2551223",
+ "parent": "d59dddb9602857525129c4715ca983f524eeed4b",
+ "date": "2026-12-02",
+ "subject": "Louis maxwell patch 9 (#729)",
+ "pr": "729",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/CharityRegBadge.tsx",
+  "src/components/Header.tsx",
+  "src/components/HelplineWidget.tsx",
+  "src/components/ai/EmergencyRedirectDialog.tsx",
+  "src/components/seo/UrgentHelpAndSources.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46066
+}

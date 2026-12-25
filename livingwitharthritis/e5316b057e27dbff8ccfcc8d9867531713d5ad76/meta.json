@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e5316b057e27dbff8ccfcc8d9867531713d5ad76",
+ "parent": "8e6e260671b0205df20dc0440c44b6d4df93e806",
+ "date": "2026-12-11",
+ "subject": "Add copy and share controls to the Arthritis hub (#817)",
+ "pr": "817",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/conditions/Arthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 64940
+}

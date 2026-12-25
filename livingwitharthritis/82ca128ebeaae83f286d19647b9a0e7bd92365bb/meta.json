@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "82ca128ebeaae83f286d19647b9a0e7bd92365bb",
+ "parent": "c9b3a087211d2e4efe4b30780f43df6da29d042d",
+ "date": "2026-12-04",
+ "subject": "Content/downloads five guides (#755)",
+ "pr": "755",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/downloads/arthritis-health-guides-where-to-start.pdf",
+  "public/downloads/blood-pressure-tablets-dizziness-falls-arthritis.pdf",
+  "public/downloads/gp-home-visit-arthritis-frailty.pdf",
+  "public/downloads/knee-replacement-frail-rehabilitation-at-home.pdf",
+  "public/downloads/neck-osteoarthritis-frailty-balance-looking-down.pdf",
+  "src/pages/ResourceCentre.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 48112
+}

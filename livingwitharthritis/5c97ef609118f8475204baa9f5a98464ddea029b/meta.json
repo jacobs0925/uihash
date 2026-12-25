@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5c97ef609118f8475204baa9f5a98464ddea029b",
+ "parent": "fc69b6e0e637f8fb50e26108fd57540a76ba02ec",
+ "date": "2026-12-10",
+ "subject": "Apply five approved search metadata pairs (#812)",
+ "pr": "812",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "scripts/lib/technical-head.mjs",
+  "scripts/tests/technical-seo.test.mjs",
+  "src/components/SeoDefaults.tsx",
+  "src/data/approvedSearchMetadataDec10.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54020
+}

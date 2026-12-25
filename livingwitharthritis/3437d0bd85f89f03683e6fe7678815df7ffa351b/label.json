@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3437d0bd85f89f03683e6fe7678815df7ffa351b",
+ "date": "2026-12-10",
+ "pr": "809",
+ "title": "Publish the approved illustrated glucosamine page with six reviewed illustrations (#809)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "background-color: ∅ → rgb(235, 235, 235) undone by 3f04622f \"Stamp clinical review on live glucosamine page (#857)\"; background-clip: ∅ → border-box undone by 3f04622f \"Stamp clinical review on live glucosamine page (#857)\"; background-color: ∅ → rgb(235, 235, 235) undone by 3f04622f \"Stamp clinical review on live glucosamine page (#857)\""
+}

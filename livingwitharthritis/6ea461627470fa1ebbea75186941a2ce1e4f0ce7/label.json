@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "6ea461627470fa1ebbea75186941a2ce1e4f0ce7",
+ "date": "2026-12-14",
+ "pr": "885",
+ "title": "Soften blanket clinical-review claims to recorded-review scope (#885)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 100 later commits"
+}

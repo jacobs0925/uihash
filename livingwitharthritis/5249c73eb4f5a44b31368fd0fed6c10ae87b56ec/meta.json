@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5249c73eb4f5a44b31368fd0fed6c10ae87b56ec",
+ "parent": "74ebab4f799958beff8559ec8fc410ceb317894b",
+ "date": "2026-12-10",
+ "subject": "Publish the approved v13 cardiac rehab booklet PDF with crawlable download (#805)",
+ "pr": "805",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".gitattributes",
+  "public/downloads/cardiac-rehab-booklet.pdf",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/audit-built-site.mjs",
+  "scripts/audit-sitemap.mjs",
+  "scripts/check-route-words.mjs",
+  "scripts/generate-sitemap.ts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/validate-jsonld.mjs",
+  "src/data/cardiacBookletCover.ts",
+  "src/data/cardiacBookletRelease.json",
+  "src/data/prerender-routes.generated.json",
+  "src/pages/ResourceCentre.tsx",
+  "src/pages/resources/CardiacFriendlyExerciseBooklet.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 11,
+ "ms": 63433
+}

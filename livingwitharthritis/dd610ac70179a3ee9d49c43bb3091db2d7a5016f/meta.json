@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "dd610ac70179a3ee9d49c43bb3091db2d7a5016f",
+ "parent": "5c97ef609118f8475204baa9f5a98464ddea029b",
+ "date": "2026-12-10",
+ "subject": "Clarify homepage and link existing resources from Services (#813)",
+ "pr": "813",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "scripts/inject-canonicals.mjs",
+  "src/components/ServicesGrid.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/data/reelResourceNavigationDec10.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 180174
+}

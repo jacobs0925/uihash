@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8959aaedea3c7917f598364e1228cc969bacb390",
+ "date": "2026-12-14",
+ "pr": "900",
+ "title": "AEO: visible FAQ copy matching schema + render defined citations (#900)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 94 later commits"
+}

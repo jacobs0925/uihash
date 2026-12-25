@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "061bd5e47463bb19475f832310cb56c9cca822a1",
+ "parent": "05dc7ff3662a743abd32a7208e77aa0160cd4015",
+ "date": "2026-12-02",
+ "subject": "Preview: homepage people photo band (do not merge) (#737)",
+ "pr": "737",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/landing/HomePeopleBand.tsx",
+  "src/components/landing/peoplePhotos.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 171345
+}

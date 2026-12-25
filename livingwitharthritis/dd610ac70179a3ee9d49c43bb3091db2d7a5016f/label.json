@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "dd610ac70179a3ee9d49c43bb3091db2d7a5016f",
+ "date": "2026-12-10",
+ "pr": "813",
+ "title": "Clarify homepage and link existing resources from Services (#813)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 163 later commits"
+}

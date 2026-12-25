@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "903f03f523764c17e0764090cfe2e5b4f8a39e91",
+ "parent": "5d6bcd5380c25be1f03311e2ff7e86152127b928",
+ "date": "2026-12-11",
+ "subject": "Remove matching generic title cards from blog articles (#819)",
+ "pr": "819",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/data/matching-generic-blog-banners.json",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54835
+}

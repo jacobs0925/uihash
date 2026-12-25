@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "18b61b458bc982a1d822337d2f158153687030df",
+ "parent": "21d51e859b8c5eb2bea1f6dd7360724131515d4a",
+ "date": "2026-12-12",
+ "subject": "Indexing batch 4: hub links for daily tips, archive and frailty guides (#851)",
+ "pr": "851",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/data/rendered-bodies.json",
+  "src/data/hubArticleLinks.ts",
+  "src/lib/__tests__/hub-article-links.test.ts",
+  "src/pages/BlogArchive.tsx",
+  "src/pages/GuidesHub.tsx",
+  "src/pages/guides/FrailtyManagementHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 78063
+}

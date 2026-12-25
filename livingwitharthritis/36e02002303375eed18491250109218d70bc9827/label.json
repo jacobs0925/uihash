@@ -5,8 +5,8 @@
  "date": "2026-11-29",
  "pr": "688",
  "title": "Helpline: confirmed hours, fuller page and verified helplines; Connect Groups facts (#688)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 277 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Citizens Advice can help with money and \" → \"Citizens Advice can help with money and \" undone by 937b15a9 \"Correct helpline hours to Monday to Friday, 10am to 4pm (#843)\"; text: \"Citizens Advice can help with money and \" → \"Citizens Advice can help with money and \" undone by 937b15a9 \"Correct helpline hours to Monday to Friday, 10am to 4pm (#843)\"; text: \"Citizens Advice can help with money and \" → \"Citizens Advice can help with money and \" undone by 937b15a9 \"Correct helpline hours to Monday to Friday, 10am to 4pm (#843)\""
 }

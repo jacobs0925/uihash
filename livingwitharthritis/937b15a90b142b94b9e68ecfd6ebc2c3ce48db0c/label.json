@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "937b15a90b142b94b9e68ecfd6ebc2c3ce48db0c",
+ "date": "2026-12-12",
+ "pr": "843",
+ "title": "Correct helpline hours to Monday to Friday, 10am to 4pm (#843)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 134 later commits"
+}

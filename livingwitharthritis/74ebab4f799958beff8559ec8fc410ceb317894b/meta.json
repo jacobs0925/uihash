@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "74ebab4f799958beff8559ec8fc410ceb317894b",
+ "parent": "075fc4d0ca1e730397a6b44c5a9908ce10025a6c",
+ "date": "2026-12-10",
+ "subject": "Keep article titles in Blogs rather than on the homepage (#804)",
+ "pr": "804",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/Footer.tsx",
+  "src/components/landing/HomeTopicGuides.tsx",
+  "src/components/landing/__tests__/HomeJobRouter.test.tsx",
+  "src/components/landing/__tests__/home-structure.test.ts",
+  "src/components/landing/homeJobs.ts",
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 8,
+ "ms": 58126
+}

@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "297cab529782ea5ccc38d3baeec2a7b405449691",
+ "parent": "2a0ca6fbf8197f3cc2f38370c13c167a6e3566d0",
+ "date": "2026-12-03",
+ "subject": "Use redrawn robot icon for the chatbot launcher (#744)",
+ "pr": "744",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/brand/chatbot-icon.svg",
+  "src/components/ChatBot.tsx",
+  "src/components/ChatBotWidget.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 64471
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "de9116702085f9cfd13142e702eb56ee29efb7bb",
+ "date": "2026-12-14",
+ "pr": "881",
+ "title": "Retire translated stubs: 301 locale routes to English equivalents (#881)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 104 later commits"
+}

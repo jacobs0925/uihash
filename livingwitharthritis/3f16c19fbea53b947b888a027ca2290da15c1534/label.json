@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3f16c19fbea53b947b888a027ca2290da15c1534",
+ "date": "2026-12-09",
+ "pr": "796",
+ "title": "analytics: add Microsoft Clarity behind analytics consent (ads storage denied) (#796)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"As of 29 November 2026 this website is a\" → \"As of 29 November 2026 this website is a\" undone by 29a109cb \"Measure visits with Consent Mode before a cookie choice (#839)\"; text: \"As of 29 November 2026 this website is a\" → \"As of 29 November 2026 this website is a\" undone by 29a109cb \"Measure visits with Consent Mode before a cookie choice (#839)\"; text: \"As of 29 November 2026 this website is a\" → \"As of 29 November 2026 this website is a\" undone by 29a109cb \"Measure visits with Consent Mode before a cookie choice (#839)\""
+}

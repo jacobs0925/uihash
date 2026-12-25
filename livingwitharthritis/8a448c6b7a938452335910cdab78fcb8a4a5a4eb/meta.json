@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8a448c6b7a938452335910cdab78fcb8a4a5a4eb",
+ "parent": "de9116702085f9cfd13142e702eb56ee29efb7bb",
+ "date": "2026-12-14",
+ "subject": "Pilot five enriched city guides, noindex other city hubs (#882)",
+ "pr": "882",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/data/rendered-bodies.json",
+  "scripts/write-city-hub-html.mjs",
+  "src/data/city-pilot.json",
+  "src/data/city-pilot.ts",
+  "src/data/city-services.ts",
+  "src/data/route-noindex.json",
+  "src/data/ukCities.ts",
+  "src/lib/__tests__/city-pilot.test.ts",
+  "src/pages/ArthritisSupportIndex.tsx",
+  "src/pages/CityArthritisPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 3,
+ "ms": 190620
+}

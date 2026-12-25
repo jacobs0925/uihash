@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "57653a31001f0e9508a581de9705e99f5dd0769d",
+ "parent": "abd1bac631eeda2adce0189901380787b82aacce",
+ "date": "2026-12-06",
+ "subject": "SEO: link the arthritis pillar from the site footer (static and React) (#780)",
+ "pr": "780",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "scripts/static-article-html.mjs",
+  "src/components/Footer.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 3,
+ "ms": 65535
+}

@@ -1,0 +1,37 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "29a109cbe0b566909e8a1eb066664c9ba63899ef",
+ "parent": "e541833856651ba8b21039fc6748f42020f70532",
+ "date": "2026-12-12",
+ "subject": "Measure visits with Consent Mode before a cookie choice (#839)",
+ "pr": "839",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "e2e/homepage-console.spec.ts",
+  "index.html",
+  "public/security/analytics-consent.js",
+  "public/sitemap.xml",
+  "scripts/__tests__/analytics-consent-loader.test.ts",
+  "scripts/inject-canonicals.mjs",
+  "src/components/landing/CookieBanner.tsx",
+  "src/hooks/__tests__/useAnalyticsPageView.test.tsx",
+  "src/hooks/useAnalyticsPageView.ts",
+  "src/lib/__tests__/content-loops-aeo.test.ts",
+  "src/lib/__tests__/ga4-events.test.ts",
+  "src/lib/__tests__/web-vitals-consent.test.ts",
+  "src/lib/analytics.ts",
+  "src/lib/auto-events.ts",
+  "src/lib/web-vitals.ts",
+  "src/pages/CookiesPolicy.tsx",
+  "src/pages/PrivacyPolicy.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 4,
+ "ms": 100133
+}

@@ -1,0 +1,31 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8edeb5a744539a6aa0d8a9bab3684f2b23dc286e",
+ "parent": "061bd5e47463bb19475f832310cb56c9cca822a1",
+ "date": "2026-12-03",
+ "subject": "SEO: zero-click title/meta rewrites for 9 high-impression pages (#738)",
+ "pr": "738",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "scripts/condition-head-data.json",
+  "scripts/editorial-head-data.json",
+  "scripts/generate-condition-head-data.ts",
+  "src/data/conditionSubpageMeta.ts",
+  "src/data/faqArticles.ts",
+  "src/data/round3Guides.ts",
+  "src/data/routeTitleOverrides.ts",
+  "src/lib/__tests__/condition-subpage-meta.test.ts",
+  "src/lib/__tests__/passage-semantics.test.ts",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/conditions/EarlyArthritisSymptoms.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 51925
+}

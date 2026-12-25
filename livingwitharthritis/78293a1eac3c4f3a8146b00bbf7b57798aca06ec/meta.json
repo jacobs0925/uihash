@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "78293a1eac3c4f3a8146b00bbf7b57798aca06ec",
+ "parent": "175f4c6b22c4f325261bdbf10a0ec4059d6d9656",
+ "date": "2026-12-11",
+ "subject": "Remove LocalBusiness markup without changing charity contact details (#833)",
+ "pr": "833",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "src/components/seo/RootOrganizationSchema.tsx",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/lib/rootOrganizationSchema.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 56756
+}

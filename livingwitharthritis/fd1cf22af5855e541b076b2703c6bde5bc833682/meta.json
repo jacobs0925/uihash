@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fd1cf22af5855e541b076b2703c6bde5bc833682",
+ "parent": "729d3ee17a7cffb81f410bc121c5609bfb784c16",
+ "date": "2026-12-04",
+ "subject": "Move Popular practical guides from the homepage to the blog index (#753)",
+ "pr": "753",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "scripts/inject-canonicals.mjs",
+  "src/components/HubSpotlight.tsx",
+  "src/data/hub-spotlight.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49070
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "04c93ff63686dc4e6d0e2dde134a63c0aa767a3a",
+ "parent": "93ce5c87669f5b480459067a02dca472a91e2df5",
+ "date": "2026-12-10",
+ "subject": "perf: reserve daily tips image space and defer archive covers (#800)",
+ "pr": "800",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/DailyTipDetail.tsx",
+  "src/pages/Magazine.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 49578
+}

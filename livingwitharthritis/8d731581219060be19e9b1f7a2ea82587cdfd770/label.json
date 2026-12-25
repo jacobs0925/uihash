@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8d731581219060be19e9b1f7a2ea82587cdfd770",
+ "date": "2026-12-24",
+ "pr": "1011",
+ "title": "Calibrate high-CTR AEO Quick Answer blocks for top PIP guides (#1011)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

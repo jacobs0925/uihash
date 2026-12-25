@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1261e60b843ca5a5fa24d7a2904b83c7f5af4c59",
+ "parent": "0eb04fba4d4ac03afe36694c887d8ceb102d83d2",
+ "date": "2026-12-24",
+ "subject": "Clarify urgent advice before a first rheumatology appointment (#1005)",
+ "pr": "1005",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/pages/guides/FirstRheumatologyAppointment.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 4,
+ "ms": 69132
+}

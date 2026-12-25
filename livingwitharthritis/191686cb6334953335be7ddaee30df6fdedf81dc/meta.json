@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "191686cb6334953335be7ddaee30df6fdedf81dc",
+ "parent": "7241a8b6737cf37989ab95378fc583b6b0cd3c3f",
+ "date": "2026-12-20",
+ "subject": "CTR/technical remainder: ellipsis outliers to zero, striking-distance links, static image defaults (#947)",
+ "pr": "947",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/child-health-head-data.json",
+  "scripts/editorial-head-data.json",
+  "scripts/generate-editorial-head-data.ts",
+  "scripts/hub-guide-head-data.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/library-head-data.json",
+  "scripts/route-head-curated.json",
+  "scripts/static-article-html.mjs",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/straight-leg-raises-knee-osteoarthritis.json",
+  "src/data/faqArticles.ts",
+  "src/data/medical-authors.json",
+  "src/data/tools/flarePlanBuilder.ts",
+  "src/lib/__tests__/orphan-internal-links.test.ts",
+  "src/lib/__tests__/seo-meta-limits.test.ts",
+  "src/lib/__tests__/seoMeta.test.ts",
+  "src/lib/seoMeta.ts",
+  "src/lib/technicalSeo.mjs",
+  "src/pages/CityServicePage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 47432
+}

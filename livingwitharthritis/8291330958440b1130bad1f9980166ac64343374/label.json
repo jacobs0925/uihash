@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "8291330958440b1130bad1f9980166ac64343374",
+ "date": "2026-12-20",
+ "pr": "940",
+ "title": "AEO Quick Answers: painkillers, osteoarthritis, flare builder and PIP table (Workstream B) (#940)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 67 later commits"
+}

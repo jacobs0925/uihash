@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2a3e74df60897317d7bf33cda674f5e35f23be5a",
+ "parent": "f4271fbedea8129d3f0b33f07af15f0a04a42057",
+ "date": "2026-12-16",
+ "subject": "Replace visible website wordmarks with the approved Motion Is Lotion badge (#919)",
+ "pr": "919",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/brand/lwa-motion-is-lotion-badge-2026-12-256.webp",
+  "public/brand/lwa-motion-is-lotion-badge-2026-12-512.webp",
+  "src/components/Footer.tsx",
+  "src/components/Header.tsx",
+  "src/components/SiteLogo.tsx",
+  "src/lib/__tests__/navigation-discovery-clarity.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 5,
+ "ms": 181706
+}

@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f540568cfea52c7395575ecf49507d5a42241d32",
+ "parent": "42008149a0d89d35f194df53befa108108b98261",
+ "date": "2026-12-24",
+ "subject": "Reduce first-load script work on blog and shared site routes (#1009)",
+ "pr": "1009",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/inject-canonicals.mjs",
+  "src/components/ConditionBlogStrip.tsx",
+  "src/components/Footer.tsx",
+  "src/components/RelatedArticles.tsx",
+  "src/components/SeoHead.tsx",
+  "src/components/__tests__/FooterViewport.test.tsx",
+  "src/components/article/EndNextArticleCard.tsx",
+  "src/components/blog/BlogCard.tsx",
+  "src/components/landing/LatestGrid.tsx",
+  "src/hooks/useBlogArticle.ts",
+  "src/lib/__tests__/article-cover-parity.test.ts",
+  "src/lib/articleCoverPath.ts",
+  "src/lib/articleImagePicks.ts",
+  "src/lib/articleImagePresentation.d.mts",
+  "src/lib/articleImagePresentation.mjs",
+  "src/lib/articleImages.ts",
+  "src/lib/coverFallback.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/HealthTools.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 55635
+}

@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8f7441f4eea234dfba2b5af3c4a9a0aacd10805f",
+ "parent": "9e372922cfab8d6d058a40b699c5bb98a3a0cc55",
+ "date": "2026-12-20",
+ "subject": "Show hub child links visibly: exercises by joint/condition and city services (#945)",
+ "pr": "945",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/pages/ApprovedArthritisHub.tsx",
+  "src/pages/CityArthritisPage.tsx",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/__tests__/VisibleHubLinks.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 71141
+}

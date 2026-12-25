@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f4271fbedea8129d3f0b33f07af15f0a04a42057",
+ "date": "2026-12-16",
+ "pr": "918",
+ "title": "Correct approved topical NSAID wording on two guides (#918)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 83 later commits"
+}

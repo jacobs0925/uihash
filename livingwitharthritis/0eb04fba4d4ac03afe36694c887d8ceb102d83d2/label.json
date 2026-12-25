@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "0eb04fba4d4ac03afe36694c887d8ceb102d83d2",
+ "date": "2026-12-24",
+ "pr": "1004",
+ "title": "Correct urgent joint advice on the Foot and Ankle hub and Hip Exercises guide (#1004)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

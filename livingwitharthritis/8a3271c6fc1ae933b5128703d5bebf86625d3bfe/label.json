@@ -5,8 +5,8 @@
  "date": "2026-11-07",
  "pr": null,
  "title": "fix: harden AI visibility trust and indexing",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 545 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"The people who write Living With Arthrit\" → \"The people who write Living With Arthrit\" undone by 7bea7ffb \"Correct clinician title and clarify the existing HCPC registration (#951)\"; text: \"The people who write Living With Arthrit\" → \"The people who write Living With Arthrit\" undone by 7bea7ffb \"Correct clinician title and clarify the existing HCPC registration (#951)\"; text: \"The people who write Living With Arthrit\" → \"The people who write Living With Arthrit\" undone by 7bea7ffb \"Correct clinician title and clarify the existing HCPC registration (#951)\""
 }

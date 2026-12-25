@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f4271fbedea8129d3f0b33f07af15f0a04a42057",
+ "parent": "fb1210407d0d20ee321603ddc457aa754f40776e",
+ "date": "2026-12-16",
+ "subject": "Correct approved topical NSAID wording on two guides (#918)",
+ "pr": "918",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "src/data/topicalNsaidComparisonCopy.ts",
+  "src/pages/ComparisonPage.tsx",
+  "src/pages/pillar/PainkillersNsaidsGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 82232
+}

@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0e9e98cab8a3adfaed5e44a4ed7525c31956596c",
+ "parent": "8291330958440b1130bad1f9980166ac64343374",
+ "date": "2026-12-20",
+ "subject": "GEO/schema audit 20 Dec: static Organization, city-hub root schema, MedicalWebPage about, discovery consistency (#941)",
+ "pr": "941",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/.well-known/ai.txt",
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/answer-engine.json",
+  "public/llms.txt",
+  "public/resources/ankle-exercise-programme.html",
+  "public/sitemap.xml",
+  "scripts/generate-ai-discovery.mjs",
+  "scripts/inject-canonicals.mjs",
+  "scripts/tests/enterprise-seo.test.mjs",
+  "scripts/write-city-hub-html.mjs",
+  "src/components/ai/ClinicalReviewBadge.tsx",
+  "src/lib/__tests__/ai-discovery-source-sync.test.ts",
+  "src/lib/__tests__/orphan-internal-links.test.ts",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/lib/routeSchema.ts",
+  "src/pages/AiHub.tsx",
+  "src/pages/about/AICitations.tsx",
+  "src/pages/about/AccessibilityForAi.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 7,
+ "ms": 83166
+}

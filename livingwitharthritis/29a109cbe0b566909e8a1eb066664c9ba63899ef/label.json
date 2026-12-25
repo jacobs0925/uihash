@@ -5,8 +5,8 @@
  "date": "2026-12-12",
  "pr": "839",
  "title": "Measure visits with Consent Mode before a cookie choice (#839)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 137 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Essential cookies keep this site working\" → \"Essential cookies keep this site working\" undone by 3e217120 \"Wait for Analytics opt-in before loading Google Analytics (#965)\"; text: \"Essential cookies keep this site working\" → \"Essential cookies keep this site working\" undone by 3e217120 \"Wait for Analytics opt-in before loading Google Analytics (#965)\"; text: \"Essential cookies keep this site working\" → \"Essential cookies keep this site working\" undone by 3e217120 \"Wait for Analytics opt-in before loading Google Analytics (#965)\""
 }

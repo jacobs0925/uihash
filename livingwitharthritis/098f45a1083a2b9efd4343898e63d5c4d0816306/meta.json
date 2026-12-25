@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "098f45a1083a2b9efd4343898e63d5c4d0816306",
+ "parent": "685e7ec46e1f14a37d4c0ac3e0be6dac029b6209",
+ "date": "2026-12-23",
+ "subject": "Correct approved falls and knee exercise wording (#991)",
+ "pr": "991",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/data/exerciseConditionRecommendations.ts",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/approved-falls-knee-wording.test.ts",
+  "src/pages/ExerciseConditionPage.tsx",
+  "src/pages/guides/FallPreventionOlderAdults.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52288
+}

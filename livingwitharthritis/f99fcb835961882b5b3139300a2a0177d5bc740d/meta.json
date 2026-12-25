@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f99fcb835961882b5b3139300a2a0177d5bc740d",
+ "parent": "f540568cfea52c7395575ecf49507d5a42241d32",
+ "date": "2026-12-24",
+ "subject": "Lighter mobile articles: one named table region, no duplicate lazy image requests (#1010)",
+ "pr": "1010",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/inject-canonicals.mjs",
+  "src/lib/__tests__/static-table-semantics.test.ts",
+  "src/pages/BlogPost.tsx",
+  "src/utils/sanitizeHtml.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46995
+}

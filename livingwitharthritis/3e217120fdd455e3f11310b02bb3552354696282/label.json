@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3e217120fdd455e3f11310b02bb3552354696282",
+ "date": "2026-12-22",
+ "pr": "965",
+ "title": "Wait for Analytics opt-in before loading Google Analytics (#965)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 42 later commits"
+}

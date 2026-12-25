@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "355ce31594a4410dc9cec2af004552d427f2a5d9",
+ "date": "2026-12-20",
+ "pr": "949",
+ "title": "AEO: align FAQ schema to visible text and add hub Quick Answers (#949)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 59 later commits"
+}

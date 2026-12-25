@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "16e4a0cd3ef33c7d962a85e748ca9f8c789728b6",
+ "parent": "5ecf9b13830f611e54e5d240ae46798df06b5f92",
+ "date": "2026-12-21",
+ "subject": "Fix GA4 events: donate alias, generated downloads, social email, article params, customised consent (#963)",
+ "pr": "963",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/security/analytics-consent.js",
+  "scripts/__tests__/analytics-consent-loader.test.ts",
+  "src/components/tools/ExercisePlanGenerator.tsx",
+  "src/config/social-media.ts",
+  "src/lib/__tests__/analytics-consent-taxonomy.test.ts",
+  "src/lib/__tests__/auto-events.test.ts",
+  "src/lib/analytics.ts",
+  "src/lib/ga-events.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49122
+}

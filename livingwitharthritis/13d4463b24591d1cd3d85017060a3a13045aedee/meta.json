@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "13d4463b24591d1cd3d85017060a3a13045aedee",
+ "parent": "3cf07c08b4f0486206998fe8ad80066419b8c2e6",
+ "date": "2026-12-17",
+ "subject": "Centre and sharpen the website header badge (#921)",
+ "pr": "921",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/brand/lwa-motion-is-lotion-header-200.webp",
+  "public/brand/lwa-motion-is-lotion-header-400.webp",
+  "public/brand/lwa-motion-is-lotion-header-600.webp",
+  "src/components/Header.tsx",
+  "src/components/SiteLogo.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 5,
+ "ms": 186868
+}

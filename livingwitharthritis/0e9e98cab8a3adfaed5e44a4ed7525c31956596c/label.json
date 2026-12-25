@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "0e9e98cab8a3adfaed5e44a4ed7525c31956596c",
+ "date": "2026-12-20",
+ "pr": "941",
+ "title": "GEO/schema audit 20 Dec: static Organization, city-hub root schema, MedicalWebPage about, discovery consistency (#941)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 66 later commits"
+}

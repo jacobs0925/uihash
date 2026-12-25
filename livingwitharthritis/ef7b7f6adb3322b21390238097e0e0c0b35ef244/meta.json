@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "ef7b7f6adb3322b21390238097e0e0c0b35ef244",
+ "parent": "cdc77c37b3b88a5879fb4e81c7b584a87fb2eeec",
+ "date": "2026-12-23",
+ "subject": "Keep the approved Sjögren fatigue lead separate from search metadata (#998)",
+ "pr": "998",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/BlogPost.tsx",
+  "src/pages/__tests__/BlogPost.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 51104
+}

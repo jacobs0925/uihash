@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "475aac9cbfec75ccf90cd8d0b0155a3f028d9375",
+ "parent": "69d623da72ca820fd44ef94081e57223269e97b7",
+ "date": "2026-12-18",
+ "subject": "Improve the pets hub and share all eight guides (#926)",
+ "pr": "926",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/components/pets/PetShareLink.test.tsx",
+  "src/components/pets/PetShareLink.tsx",
+  "src/pages/PetArticle.tsx",
+  "src/pages/PetsHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 13,
+ "ms": 171528
+}

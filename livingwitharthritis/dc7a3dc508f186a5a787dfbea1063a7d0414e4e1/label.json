@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "dc7a3dc508f186a5a787dfbea1063a7d0414e4e1",
+ "date": "2026-12-21",
+ "pr": "955",
+ "title": "Publish 3 clinically reviewed blogs (replacements under existing URLs) (#955)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 54 later commits"
+}

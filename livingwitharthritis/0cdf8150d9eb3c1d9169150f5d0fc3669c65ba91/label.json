@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "0cdf8150d9eb3c1d9169150f5d0fc3669c65ba91",
+ "date": "2026-12-22",
+ "pr": "975",
+ "title": "Schema: single NonprofitOrganization entity and unified Person jobTitle (#975)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 34 later commits"
+}

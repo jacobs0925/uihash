@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "4351700bc9a9ecbb016f64a14bdae701a21774e3",
+ "date": "2026-12-22",
+ "pr": "968",
+ "title": "Batch 2: audit items — remove dead Arthritis UK referral (#895) (#968)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 39 later commits"
+}

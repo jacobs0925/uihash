@@ -5,8 +5,8 @@
  "date": "2026-12-14",
  "pr": "885",
  "title": "Soften blanket clinical-review claims to recorded-review scope (#885)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 100 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Each guide shows its own review status. \" → \"Each guide shows its own review status. \" undone by 7bea7ffb \"Correct clinician title and clarify the existing HCPC registration (#951)\"; text: \"Each guide shows its own review status. \" → \"Each guide shows its own review status. \" undone by 7bea7ffb \"Correct clinician title and clarify the existing HCPC registration (#951)\"; text: \"Each guide shows its own review status. \" → \"Each guide shows its own review status. \" undone by 7bea7ffb \"Correct clinician title and clarify the existing HCPC registration (#951)\""
 }

@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "b6dff6731066b77b459a0f6b3d8db04ed19d92bf",
+ "parent": "2a3e74df60897317d7bf33cda674f5e35f23be5a",
+ "date": "2026-12-17",
+ "subject": "Fix GSC indexing exclusions: legacy WP/Woo redirects, query hygiene, calcific canonical (#920)",
+ "pr": "920",
+ "components": [
+  "App.tsx",
+  "components"
+ ],
+ "files": [
+  "public/_redirects",
+  "public/robots.txt",
+  "scripts/seo-redirect-map.mjs",
+  "src/App.tsx",
+  "src/components/SeoRedirectGate.tsx",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/seoRedirects.ts",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46299
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "c316017f96efb0cb7046eff8360f6a7017c4cd13",
+ "date": "2026-12-21",
+ "pr": "958",
+ "title": "Keep the three #955 rewrites out of the next release (#958)",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Talking therapies for arthritis pain in \" → \"Talking therapies for arthritis pain in \" undone by dc7a3dc5 \"Publish 3 clinically reviewed blogs (replacements under existing URLs) (#955)\"; text: \"Talking therapies for arthritis pain in \" → \"Talking therapies for arthritis pain in \" undone by dc7a3dc5 \"Publish 3 clinically reviewed blogs (replacements under existing URLs) (#955)\"; text: \"Talking therapies for arthritis pain in \" → \"Talking therapies for arthritis pain in \" undone by dc7a3dc5 \"Publish 3 clinically reviewed blogs (replacements under existing URLs) (#955)\""
+}

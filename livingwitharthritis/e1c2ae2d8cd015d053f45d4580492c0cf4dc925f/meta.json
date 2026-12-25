@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e1c2ae2d8cd015d053f45d4580492c0cf4dc925f",
+ "parent": "ef7b7f6adb3322b21390238097e0e0c0b35ef244",
+ "date": "2026-12-23",
+ "subject": "Keep one charity organisation definition on the Maxwell author page (#1000)",
+ "pr": "1000",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "e2e/route-smoke.spec.ts",
+  "src/pages/AuthorProfile.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52652
+}

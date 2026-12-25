@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "688f5231637cf0906cfaaefb739da29261f5068b",
+ "parent": "f1f542e823c51684cdb01e12a935957af2a8a82c",
+ "date": "2026-12-20",
+ "subject": "CTR titles/metas for eight priority pages (Workstream D) (#939)",
+ "pr": "939",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/clinical-head-overrides.json",
+  "scripts/route-head-curated.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/arthritis-flare-up-what-to-do.json",
+  "src/content/blog/posts/best-plantar-fasciitis-shoes-women-uk.json",
+  "src/content/blog/posts/foot-and-ankle-arthritis-uk.json",
+  "src/content/blog/posts/hip-arthritis-symptoms-uk.json",
+  "src/content/blog/posts/lwa-archive-lupus-and-arthritis-understanding-joint-symptoms.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/content/blog/posts/support-friend-diagnosed-lupus.json",
+  "src/content/blog/posts/weather-and-arthritis-pain-explained.json",
+  "src/data/approvedClinicalRewrites.json",
+  "src/data/approvedHubPages.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/contentStats.generated.json",
+  "src/pages/conditions/HipArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 62250
+}

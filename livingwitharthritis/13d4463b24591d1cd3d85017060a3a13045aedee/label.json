@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "13d4463b24591d1cd3d85017060a3a13045aedee",
+ "date": "2026-12-17",
+ "pr": "921",
+ "title": "Centre and sharpen the website header badge (#921)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 79 later commits"
+}

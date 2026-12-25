@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "ab7c0ddc9112c9b15cc9d98b6877991e93722e4e",
+ "parent": "71dab3de15c8165fbc9d2d7d320fa0c006bd2388",
+ "date": "2026-12-22",
+ "subject": "Batch 2: blog hero LCP srcset variants, extract of #463 (#971)",
+ "pr": "971",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".gitignore",
+  "bun.lock",
+  "package-lock.json",
+  "package.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/write-image-variants.mjs",
+  "src/lib/__tests__/guide-images.test.ts",
+  "src/lib/imageFallback.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54261
+}

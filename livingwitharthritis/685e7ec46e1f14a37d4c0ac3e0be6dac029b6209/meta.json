@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "685e7ec46e1f14a37d4c0ac3e0be6dac029b6209",
+ "parent": "0fcf290be2966437489d3fdb2732b80b6575321b",
+ "date": "2026-12-23",
+ "subject": "Refresh hip replacement recovery guide (#990)",
+ "pr": "990",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "scripts/static-article-html.mjs",
+  "scripts/tests/static-meta-lengths.test.mjs",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/hip-replacement-recovery-week-by-week.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/lib/__tests__/content-loops-aeo.test.ts",
+  "src/lib/__tests__/hip-recovery-evidence.test.ts",
+  "src/lib/__tests__/seo-meta-limits.test.ts",
+  "src/lib/__tests__/static-table-semantics.test.ts",
+  "src/lib/hipRecoveryOpening.d.mts",
+  "src/lib/hipRecoveryOpening.mjs",
+  "src/lib/seoMeta.ts",
+  "src/lib/technicalSeo.d.mts",
+  "src/lib/technicalSeo.mjs",
+  "src/pages/BlogPost.tsx",
+  "src/pages/__tests__/BlogPost.faq-visibility.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54734
+}

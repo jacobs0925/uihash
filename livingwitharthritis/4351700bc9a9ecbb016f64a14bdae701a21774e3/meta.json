@@ -1,0 +1,40 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "4351700bc9a9ecbb016f64a14bdae701a21774e3",
+ "parent": "8f64647ea90927d1a9f7a43fda9d69e058dd3bbe",
+ "date": "2026-12-22",
+ "subject": "Batch 2: audit items — remove dead Arthritis UK referral (#895) (#968)",
+ "pr": "968",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/seo/keyword-implementation-2026-10-11/coverage-summary.json",
+  "public/llms-full.txt",
+  "public/rss.xml",
+  "public/search-index.json",
+  "public/sitemap-articles.xml",
+  "public/sitemap-images.xml",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/arthritis-support-groups-glasgow.json",
+  "src/content/blog/posts/arthritis-support-groups-manchester.json",
+  "src/content/blog/posts/arthritis-support-groups-scotland.json",
+  "src/content/blog/posts/arthritis-support-groups-wales.json",
+  "src/content/blog/posts/free-arthritis-exercise-classes-england.json",
+  "src/data/contentStats.generated.json",
+  "src/data/evidence-register.generated.json",
+  "src/data/keywordRelatedLinks.generated.json",
+  "src/data/keywordSearchAliases.generated.json",
+  "src/data/keywordSearchPages.generated.json",
+  "src/pages/pillar/HealthServicesGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 73965
+}

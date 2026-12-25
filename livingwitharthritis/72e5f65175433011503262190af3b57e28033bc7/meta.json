@@ -1,0 +1,34 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "72e5f65175433011503262190af3b57e28033bc7",
+ "parent": "84e6830b9e450b4d8b0dffd47ce0a156de595822",
+ "date": "2026-12-20",
+ "subject": "Link orphan pages in static HTML and fix duplicate title (#937)",
+ "pr": "937",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/rss.xml",
+  "public/search-index.json",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/write-city-hub-html.mjs",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/longevity-habits-arthritis-patients.json",
+  "src/data/arthritisFlagshipApproved.json",
+  "src/data/blogTitles.generated.json",
+  "src/data/keywordRelatedLinks.generated.json",
+  "src/lib/__tests__/orphan-internal-links.test.ts",
+  "src/pages/AuthorProfile.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 52935
+}

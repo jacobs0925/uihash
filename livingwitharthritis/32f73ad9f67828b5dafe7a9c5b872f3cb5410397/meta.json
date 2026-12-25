@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "32f73ad9f67828b5dafe7a9c5b872f3cb5410397",
+ "parent": "a52080a567c3641ec880f07270d2fc49d8aa387b",
+ "date": "2026-12-20",
+ "subject": "Keep the osteoarthritis FAQ and hydrated search markup in sync (#943)",
+ "pr": "943",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/ApprovedClinicalArticle.tsx",
+  "src/pages/__tests__/Osteoarthritis.faq-schema.test.tsx",
+  "src/pages/conditions/Osteoarthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 56536
+}

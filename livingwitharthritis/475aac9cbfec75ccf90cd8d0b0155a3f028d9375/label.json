@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "475aac9cbfec75ccf90cd8d0b0155a3f028d9375",
+ "date": "2026-12-18",
+ "pr": "926",
+ "title": "Improve the pets hub and share all eight guides (#926)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 75 later commits"
+}

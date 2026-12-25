@@ -1,0 +1,36 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "355ce31594a4410dc9cec2af004552d427f2a5d9",
+ "parent": "191686cb6334953335be7ddaee30df6fdedf81dc",
+ "date": "2026-12-20",
+ "subject": "AEO: align FAQ schema to visible text and add hub Quick Answers (#949)",
+ "pr": "949",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "scripts/__tests__/llms-current-content.test.ts",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/generate-blog-head-data.d.mts",
+  "scripts/generate-blog-head-data.mjs",
+  "scripts/generate-library-head-data.ts",
+  "scripts/inject-canonicals.mjs",
+  "scripts/lib/approved-hubs.mjs",
+  "scripts/library-head-data.json",
+  "src/data/approvedHubPages.json",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/aeo-faq-parity-dec20.test.ts",
+  "src/lib/__tests__/htmlToPlainText.test.ts",
+  "src/lib/plainText.mjs",
+  "src/pages/ApprovedArthritisHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 2,
+ "ms": 80080
+}

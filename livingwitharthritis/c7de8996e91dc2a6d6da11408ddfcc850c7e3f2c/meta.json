@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c7de8996e91dc2a6d6da11408ddfcc850c7e3f2c",
+ "parent": "71375103b32e625eda6473490e6be2d1c0958a15",
+ "date": "2026-12-18",
+ "subject": "Add the rectangular badge to main blog articles (#927)",
+ "pr": "927",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/brand/lwa-blog-rectangular-logo.svg",
+  "src/pages/BlogPost.tsx",
+  "src/pages/__tests__/BlogPost.share-buttons.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 46413
+}

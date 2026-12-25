@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2a3e74df60897317d7bf33cda674f5e35f23be5a",
+ "date": "2026-12-16",
+ "pr": "919",
+ "title": "Replace visible website wordmarks with the approved Motion Is Lotion badge (#919)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 82 later commits"
+}

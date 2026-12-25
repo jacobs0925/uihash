@@ -1,0 +1,35 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7bea7ffb9aeeaaf60ebc5cb543932b3bc18c8440",
+ "parent": "355ce31594a4410dc9cec2af004552d427f2a5d9",
+ "date": "2026-12-20",
+ "subject": "Correct clinician title and clarify the existing HCPC registration (#951)",
+ "pr": "951",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/ai.txt",
+  "public/answer-engine.json",
+  "public/humans.txt",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "scripts/inject-canonicals.mjs",
+  "scripts/route-head-curated.json",
+  "src/data/medical-authors.json",
+  "src/lib/__tests__/ai-discovery-source-sync.test.ts",
+  "src/lib/__tests__/content-loops-aeo.test.ts",
+  "src/lib/__tests__/evidence-register-and-person.test.ts",
+  "src/lib/__tests__/static-discoverability.test.ts",
+  "src/lib/louisMaxwell.ts",
+  "src/pages/AuthorsIndex.tsx",
+  "src/pages/EditorialStandards.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 85920
+}

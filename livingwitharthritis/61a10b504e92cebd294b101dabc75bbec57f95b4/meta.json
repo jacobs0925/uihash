@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "61a10b504e92cebd294b101dabc75bbec57f95b4",
+ "parent": "7c9c827843381c5836c8adadf5b9cef66f277d0a",
+ "date": "2026-12-23",
+ "subject": "Use the Santa website logo for December 2026 only (#985)",
+ "pr": "985",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "public/brand/lwa-santa-december-2026-300.webp",
+  "public/brand/lwa-santa-december-2026-600.webp",
+  "src/components/SiteLogo.tsx",
+  "src/lib/__tests__/seasonal-site-logo.test.ts",
+  "src/lib/seasonal-site-logo.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 60296
+}

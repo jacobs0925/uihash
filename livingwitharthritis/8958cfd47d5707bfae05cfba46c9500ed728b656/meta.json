@@ -1,0 +1,21 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8958cfd47d5707bfae05cfba46c9500ed728b656",
+ "parent": "5bc74f0ff2bc5b2bced11997d6a337653c8b91bd",
+ "date": "2026-12-23",
+ "subject": "Add quick starting points to the arthritis guides hub (#980)",
+ "pr": "980",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/pages/GuidesHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 7,
+ "ms": 194026
+}

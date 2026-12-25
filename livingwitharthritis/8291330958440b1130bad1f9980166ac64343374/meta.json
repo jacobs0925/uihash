@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8291330958440b1130bad1f9980166ac64343374",
+ "parent": "688f5231637cf0906cfaaefb739da29261f5068b",
+ "date": "2026-12-20",
+ "subject": "AEO Quick Answers: painkillers, osteoarthritis, flare builder and PIP table (Workstream B) (#940)",
+ "pr": "940",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap.xml",
+  "scripts/__tests__/generate-blog-head-data.test.ts",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/route-head-curated.json",
+  "scripts/transparency-head-overrides.json",
+  "src/components/ApprovedClinicalArticle.tsx",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/painkillers-older-adults-arthritis-caution-uk.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/data/contentStats.generated.json",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/aeo-quick-answers-dec20.test.ts",
+  "src/lib/__tests__/readableParagraphs.test.ts",
+  "src/pages/__tests__/BlogPost.faq-visibility.test.tsx",
+  "src/pages/conditions/Arthritis.tsx",
+  "src/pages/conditions/Osteoarthritis.tsx",
+  "src/pages/pillar/PainkillersNsaidsGuide.tsx",
+  "src/pages/tools/FlarePlanBuilderPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 11,
+ "ms": 108363
+}

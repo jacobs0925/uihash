@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f7aab721aa3042fe3e79996990bb8bc8d78e5a8d",
+ "parent": "ab7c0ddc9112c9b15cc9d98b6877991e93722e4e",
+ "date": "2026-12-22",
+ "subject": "AEO/FAQ parity: lone blog FAQs visible+schema, Key Takeaways from existing copy (#974)",
+ "pr": "974",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/blog-head-data.json",
+  "scripts/generate-blog-head-data.mjs",
+  "scripts/inject-canonicals.mjs",
+  "src/components/article/ArticleFaqSection.tsx",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/aeo-faq-parity-dec22.test.ts",
+  "src/lib/__tests__/answer-guides.test.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/guides/AnswerGuideShell.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 47056
+}

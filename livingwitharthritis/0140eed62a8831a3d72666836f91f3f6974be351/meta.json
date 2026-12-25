@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "0140eed62a8831a3d72666836f91f3f6974be351",
+ "parent": "0cdf8150d9eb3c1d9169150f5d0fc3669c65ba91",
+ "date": "2026-12-23",
+ "subject": "List the charity areas of work on About (#976)",
+ "pr": "976",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/data/transparency-rendered-bodies.json",
+  "src/pages/AboutUs.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 2,
+ "ms": 63230
+}

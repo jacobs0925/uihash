@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "343213b5591d4290d00f55c147e6bb7098c8fe15",
+ "parent": "098f45a1083a2b9efd4343898e63d5c4d0816306",
+ "date": "2026-12-23",
+ "subject": "Clarify the reviewed knee FAQ and general exercise pages (#992)",
+ "pr": "992",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/inject-canonicals.mjs",
+  "src/data/approvedKneeExerciseCopy.json",
+  "src/lib/__tests__/approved-knee-exercise-followup.test.ts",
+  "src/pages/ExerciseConditionPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49759
+}

@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "df330516d6f1c68ccd81c2bcc1cd54d3dff9f805",
+ "parent": "450b836e83512c3262b44df16ef8f32535d73b99",
+ "date": "2026-12-22",
+ "subject": "Use canonical destinations when sharing non-blog pages (#957)",
+ "pr": "957",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/SocialShareButtons.tsx",
+  "src/pages/CityArthritisPage.tsx",
+  "src/pages/CityServicePage.tsx",
+  "src/pages/ConditionSubpagePage.tsx",
+  "src/pages/ExerciseConditionPage.tsx",
+  "src/pages/ExerciseJointPage.tsx",
+  "tests/visual/canonical-share-links.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 56365
+}

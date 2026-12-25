@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9758900807d981d5f387e272b3523e001f12d0cc",
+ "parent": "37d73e7727879e92f8dff8954d4acdf30de10428",
+ "date": "2026-12-21",
+ "subject": "Fix dangling meta descriptions and align blog hub head (#960)",
+ "pr": "960",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "src/data/nimtGuides.ts",
+  "src/data/round2Guides.ts",
+  "src/lib/__tests__/technicalSeo.test.ts",
+  "src/lib/technicalSeo.mjs",
+  "src/pages/BlogIndex.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 50721
+}

@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8d731581219060be19e9b1f7a2ea82587cdfd770",
+ "parent": "f99fcb835961882b5b3139300a2a0177d5bc740d",
+ "date": "2026-12-24",
+ "subject": "Calibrate high-CTR AEO Quick Answer blocks for top PIP guides (#1011)",
+ "pr": "1011",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/__tests__/generate-blog-head-data.test.ts",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/pip-head-overrides.json",
+  "scripts/route-head-curated.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/content/blog/posts/pip-osteoarthritis-both-knees.json",
+  "src/content/blog/posts/rheumatology-appointment-what-to-expect-uk.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/aeo-faq-parity-dec20.test.ts",
+  "src/lib/__tests__/catalogue-quality-batch4.test.ts",
+  "src/lib/__tests__/pip-guide-howto-and-about.test.ts",
+  "src/lib/__tests__/pip-knees-source-scope.test.ts",
+  "src/lib/__tests__/printable-context-links.test.ts",
+  "src/lib/__tests__/reviewed-public-copy.test.tsx",
+  "src/pages/__tests__/BlogPost.faq-visibility.test.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 128076
+}

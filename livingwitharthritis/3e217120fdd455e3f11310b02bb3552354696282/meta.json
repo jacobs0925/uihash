@@ -1,0 +1,30 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3e217120fdd455e3f11310b02bb3552354696282",
+ "parent": "df330516d6f1c68ccd81c2bcc1cd54d3dff9f805",
+ "date": "2026-12-22",
+ "subject": "Wait for Analytics opt-in before loading Google Analytics (#965)",
+ "pr": "965",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "e2e/homepage-console.spec.ts",
+  "public/security/analytics-consent.js",
+  "public/sitemap.xml",
+  "scripts/__tests__/analytics-consent-loader.test.ts",
+  "src/components/landing/CookieBanner.tsx",
+  "src/hooks/__tests__/useAnalyticsPageView.test.tsx",
+  "src/hooks/useAnalyticsPageView.ts",
+  "src/lib/__tests__/analytics-consent-taxonomy.test.ts",
+  "src/lib/analytics.ts",
+  "src/pages/CookiesPolicy.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 76563
+}

@@ -1,0 +1,29 @@
+{
+ "repo": "heartlines",
+ "sha": "87a54936a1c75ef21fbbbe35ccd4ba977b7ff1b0",
+ "parent": "a87b11deface0d3aaa2214cf263e032d3a54262a",
+ "date": "2026-12-26",
+ "subject": "Match glowing headings to the profile’s cream and coral-pink styling",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/account/AccountLayout.tsx",
+  "src/components/chat/WelcomeToKaiDialog.tsx",
+  "src/components/modals/UpgradeModal.tsx",
+  "src/index.css",
+  "src/pages/Contact.tsx",
+  "src/pages/Pricing.tsx",
+  "src/pages/PrivacySecurity.tsx",
+  "src/pages/Terms.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 1,
+ "ms": 140517
+}

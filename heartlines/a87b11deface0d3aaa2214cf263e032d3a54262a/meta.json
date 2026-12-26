@@ -1,0 +1,25 @@
+{
+ "repo": "heartlines",
+ "sha": "a87b11deface0d3aaa2214cf263e032d3a54262a",
+ "parent": "fbd626c35ffe206611625501e73746f174921096",
+ "date": "2026-12-26",
+ "subject": "Clarify allowances count messages you send",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/account/AccountOverview.tsx",
+  "src/components/account/AccountSubscription.tsx",
+  "src/components/modals/UpgradeModal.tsx",
+  "src/pages/BillingSuccess.tsx",
+  "src/pages/Pricing.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 1,
+ "ms": 78352
+}

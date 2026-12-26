@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "a87b11deface0d3aaa2214cf263e032d3a54262a",
+ "date": "2026-12-26",
+ "pr": null,
+ "title": "Clarify allowances count messages you send",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

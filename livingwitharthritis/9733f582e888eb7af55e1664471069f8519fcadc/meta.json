@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9733f582e888eb7af55e1664471069f8519fcadc",
+ "parent": "fe990e3337dd2e85a47d08c5875f739d19f9640c",
+ "date": "2026-12-26",
+ "subject": "Preserve High Contrast on white blog backgrounds (#1030)",
+ "pr": "1030",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/ui/PageHero.tsx",
+  "src/pages/BlogArchive.tsx",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 62843
+}

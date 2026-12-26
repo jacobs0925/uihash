@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "c9d3eebec8ebac05482a4f3aa5061dff622feaaf",
+ "parent": "9733f582e888eb7af55e1664471069f8519fcadc",
+ "date": "2026-12-26",
+ "subject": "Indexing consolidation: noindex duplicate listings and unwritten glossary placeholders (#1029)",
+ "pr": "1029",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/rss.xml",
+  "public/sitemap.xml",
+  "scripts/generate-rss.mjs",
+  "scripts/generate-search-index.mjs",
+  "scripts/inject-canonicals.d.mts",
+  "scripts/inject-canonicals.mjs",
+  "src/data/prerender-routes.generated.json",
+  "src/data/route-noindex.json",
+  "src/lib/__tests__/indexing-consolidation-dec26.test.ts",
+  "src/pages/DailyTipDetail.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 62926
+}

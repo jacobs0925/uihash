@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9fe075429bc751b232c5944da72652d427ab782c",
+ "parent": "e5a5a53b4de15ce650667ef96cd8c802bc10aaa9",
+ "date": "2026-12-26",
+ "subject": "Use white light-mode backgrounds in the blog section (#1027)",
+ "pr": "1027",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/ui/PageHero.tsx",
+  "src/pages/BlogArchive.tsx",
+  "src/pages/BlogHub.tsx",
+  "src/pages/BlogIndex.tsx",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 78278
+}

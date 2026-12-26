@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "6f20db1b09ba5d9caaad691e8567aea799dfb631",
+ "date": "2026-12-25",
+ "pr": "1016",
+ "title": "Mobile ergonomics and AEO snippets for top PIP/rheumatology pages (#1016)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

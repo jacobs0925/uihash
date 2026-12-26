@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "981d5792048d644581658d096fcd0565882e5bd8",
+ "date": "2026-12-25",
+ "pr": "1022",
+ "title": "CTR, AEO and YMYL review-guardrail updates for priority pages (#1022)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

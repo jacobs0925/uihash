@@ -1,0 +1,39 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6f20db1b09ba5d9caaad691e8567aea799dfb631",
+ "parent": "e4202dda49b48aae022ffb3919dcb3869f2c9d92",
+ "date": "2026-12-25",
+ "subject": "Mobile ergonomics and AEO snippets for top PIP/rheumatology pages (#1016)",
+ "pr": "1016",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/llms-full.txt",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/blog-head-data.json",
+  "scripts/pip-head-overrides.json",
+  "scripts/route-head-curated.json",
+  "src/components/faq/FaqAccordion.tsx",
+  "src/components/seo/PageSchema.tsx",
+  "src/components/ui/PageHero.tsx",
+  "src/content/blog/posts/pip-for-arthritis-uk.json",
+  "src/content/blog/posts/rheumatology-appointment-what-to-expect-uk.json",
+  "src/data/benefitsGuides/pipGuideContent.ts",
+  "src/index.css",
+  "src/lib/__tests__/ai-discovery-source-sync.test.ts",
+  "src/lib/__tests__/mobile-aeo-top-pages.test.ts",
+  "src/pages/BlogPost.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 313332
+}

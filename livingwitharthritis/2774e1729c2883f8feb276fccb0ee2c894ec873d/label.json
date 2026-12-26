@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2774e1729c2883f8feb276fccb0ee2c894ec873d",
+ "date": "2026-12-25",
+ "pr": "1015",
+ "title": "Clarify homepage arthritis framing and ground stub pages (#1015)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

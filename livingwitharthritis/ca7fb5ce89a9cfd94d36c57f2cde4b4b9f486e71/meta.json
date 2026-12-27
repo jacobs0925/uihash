@@ -1,0 +1,35 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "ca7fb5ce89a9cfd94d36c57f2cde4b4b9f486e71",
+ "parent": "6996970ca66fbfa25d440dfc13d4d97967d9c681",
+ "date": "2026-12-27",
+ "subject": "Festive helpline notice: closed 28 Dec and 1 Jan (#1053)",
+ "pr": "1053",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/.well-known/ai.txt",
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/answer-engine.json",
+  "public/llms.txt",
+  "public/resources/ankle-exercise-programme.html",
+  "public/resources/knee-joint-map.html",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/generate-ai-discovery.mjs",
+  "src/config/contact.ts",
+  "src/data/supportPages.ts",
+  "src/lib/rootOrganizationSchema.ts",
+  "src/pages/Contact.tsx",
+  "src/pages/support/Helpline.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 3,
+ "ms": 57658
+}

@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "11ba4b527af7589f115bd592e20773005e9a4a15",
+ "parent": "f5d2cfe5e3c8a68ce35981c91ba3f3641f1bebd9",
+ "date": "2026-12-27",
+ "subject": "Correct the privacy policy's analytics consent wording (#1044)",
+ "pr": "1044",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/data/privacy-risk-head.json",
+  "src/pages/PrivacyPolicy.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 63743
+}

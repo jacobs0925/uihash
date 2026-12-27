@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "11ba4b527af7589f115bd592e20773005e9a4a15",
+ "date": "2026-12-27",
+ "pr": "1044",
+ "title": "Correct the privacy policy's analytics consent wording (#1044)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

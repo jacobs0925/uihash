@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "fc6ff317c61e2106e636150803a38df5f8ffc528",
+ "parent": "d8c066b39c61eaa64ef249b3c3723f97a296255c",
+ "date": "2026-12-27",
+ "subject": "Rotate the other-cities links so every city page receives them (#1058)",
+ "pr": "1058",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/CityArthritisPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 39877
+}

@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "30a5032d23d21c3408cb0553a1bdcfd349cc21b6",
+ "parent": "5c1dd677a8b8a0ac899b93a2940af9d6386c92cd",
+ "date": "2026-12-27",
+ "subject": "Render the exercise, city and glossary family bodies in the served HTML (#1050)",
+ "pr": "1050",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/inject-canonicals.mjs",
+  "src/data/city-services.ts",
+  "src/data/exerciseConditionFaqs.ts",
+  "src/data/familyStaticBodies.ts",
+  "src/pages/ExerciseConditionPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 39663
+}

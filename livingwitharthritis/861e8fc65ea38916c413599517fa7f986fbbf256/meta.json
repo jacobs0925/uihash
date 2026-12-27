@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "861e8fc65ea38916c413599517fa7f986fbbf256",
+ "parent": "11ba4b527af7589f115bd592e20773005e9a4a15",
+ "date": "2026-12-27",
+ "subject": "Point the Resource Centre PIP links at the PIP guide pages (#1048)",
+ "pr": "1048",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/data/rendered-bodies.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/pages/ResourceCentre.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 39234
+}

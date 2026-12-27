@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "3bbb15fe0f39fccf89224f0b0ab73121a3c148dc",
+ "date": "2026-12-27",
+ "pr": "1040",
+ "title": "Homepage brand entity: Registered Charity title, meta and H1 (#1040)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 13 later commits"
+}

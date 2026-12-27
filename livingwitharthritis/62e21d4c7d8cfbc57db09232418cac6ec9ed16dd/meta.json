@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "62e21d4c7d8cfbc57db09232418cac6ec9ed16dd",
+ "parent": "3bbb15fe0f39fccf89224f0b0ab73121a3c148dc",
+ "date": "2026-12-27",
+ "subject": "Sync Lovable SEO findings fix: /ai heading to main (#1042)",
+ "pr": "1042",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".lovable/reviews/seo.md",
+  "public/sitemap.xml",
+  "roadmap.md",
+  "scripts/route-head-curated.json",
+  "src/pages/AiHub.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 88676
+}

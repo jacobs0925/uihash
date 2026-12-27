@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "18dd852c856b2b6906418dd797520be2d2518435",
+ "date": "2026-12-26",
+ "pr": "1026",
+ "title": "Redirect 404 GSC slugs and retitle three CTR articles (#1026)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

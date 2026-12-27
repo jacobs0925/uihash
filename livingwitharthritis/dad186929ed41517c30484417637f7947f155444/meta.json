@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "dad186929ed41517c30484417637f7947f155444",
+ "parent": "18dd852c856b2b6906418dd797520be2d2518435",
+ "date": "2026-12-26",
+ "subject": "Add the approved gentle hand exercises booklet (#1037)",
+ "pr": "1037",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/downloads/gentle-hand-exercises.pdf",
+  "public/sitemap.xml",
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/pages/ResourceCentre.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 58156
+}

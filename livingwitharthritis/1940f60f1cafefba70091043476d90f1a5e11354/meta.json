@@ -1,0 +1,36 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1940f60f1cafefba70091043476d90f1a5e11354",
+ "parent": "dad186929ed41517c30484417637f7947f155444",
+ "date": "2026-12-26",
+ "subject": "Batch B performance/CWV/mobile: responsive covers, external people photos, 44px targets (#1033)",
+ "pr": "1033",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".gitignore",
+  "package.json",
+  "scripts/data/people-photos.json",
+  "scripts/materialize-people-photos.mjs",
+  "src/components/ConditionBlogStrip.tsx",
+  "src/components/RelatedArticles.tsx",
+  "src/components/article/EndNextArticleCard.tsx",
+  "src/components/blog/BlogCard.tsx",
+  "src/components/landing/HomePeopleBand.tsx",
+  "src/components/landing/peoplePhotos.ts",
+  "src/components/ui/breadcrumb.tsx",
+  "src/components/ui/select.tsx",
+  "src/components/ui/toast.tsx",
+  "src/lib/__tests__/performance-cwv-batchb.test.ts",
+  "src/lib/coverSrcSet.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 65464
+}

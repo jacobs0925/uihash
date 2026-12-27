@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "be40fcf9e173e7eb98472e9fe53d382304ec0848",
+ "parent": "f5ff31db2c4cba8498a9fc96dc621f20a668c8f9",
+ "date": "2026-12-27",
+ "subject": "Remove heartlines calling welcome popup",
+ "components": [
+  "components",
+  "hooks",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/chat/WelcomeToKaiDialog.tsx",
+  "src/components/dashboard/DashboardModals.tsx",
+  "src/hooks/useDashboardModalState.tsx",
+  "src/hooks/useDashboardModals.test.tsx",
+  "src/hooks/useDashboardModals.tsx",
+  "src/pages/Dashboard.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 23,
+ "ms": 255006
+}

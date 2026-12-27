@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "e3af383f3d5729a907cf5e41ade7ffbe069743c0",
+ "parent": "ac8082e09478a9f355bf0fdec4f1c57231300e64",
+ "date": "2026-12-26",
+ "subject": "Correct approved bone-density guide wording (#1036)",
+ "pr": "1036",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.json",
+  "src/data/page-aeo.ts",
+  "src/lib/__tests__/aeo-faq-parity-dec22.test.ts",
+  "src/lib/__tests__/bone-density-approved-copy.test.ts",
+  "src/pages/guides/BoneDensityOsteoporosis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 74167
+}

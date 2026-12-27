@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "18dd852c856b2b6906418dd797520be2d2518435",
+ "parent": "e3af383f3d5729a907cf5e41ade7ffbe069743c0",
+ "date": "2026-12-26",
+ "subject": "Redirect 404 GSC slugs and retitle three CTR articles (#1026)",
+ "pr": "1026",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "cloudflare/worker.js",
+  "docs/seo/redirect-map.csv",
+  "public/_redirects",
+  "public/rss.xml",
+  "public/search-index.json",
+  "public/sitemap.xml",
+  "scripts/blog-head-data.json",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/mediterranean-diet-for-arthritis-does-it-help-joint-pain.json",
+  "src/content/blog/posts/nsaids-and-arthritis-benefits-risks-and-safer-use.json",
+  "src/content/blog/posts/what-makes-arthritis-pain-worse.json",
+  "src/data/blogRedirects.ts",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/blogTitles.generated.json",
+  "src/data/keywordRelatedLinks.generated.json",
+  "src/pages/diet/MediterraneanDietForArthritis.tsx",
+  "src/pages/pillar/DietGuide.tsx",
+  "src/pages/pillar/PainkillersNsaidsGuide.tsx",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 5,
+ "ms": 174298
+}

@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "3bbb15fe0f39fccf89224f0b0ab73121a3c148dc",
+ "parent": "a62fff737a4f33b68b535240303ffb4d20ecf1db",
+ "date": "2026-12-27",
+ "subject": "Homepage brand entity: Registered Charity title, meta and H1 (#1040)",
+ "pr": "1040",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "scripts/inject-canonicals.mjs",
+  "src/components/SiteLogo.tsx",
+  "src/components/landing/HomeHead.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/components/landing/__tests__/bootHero.test.ts",
+  "src/lib/__tests__/navigation-discovery-clarity.test.ts",
+  "src/lib/__tests__/seo-identity.test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 75082
+}

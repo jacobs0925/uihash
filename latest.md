@@ -1,9 +1,9 @@
-### uihash learn · round 505 · 2026-12-27 18:45 UTC
+### uihash learn · round 506 · 2026-12-27 19:04 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 1053 | +5 | 152 | 534 | 85 | 282 | 674 |
+| livingwitharthritis | 1053 | +0 | 152 | 534 | 85 | 282 | 674 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |

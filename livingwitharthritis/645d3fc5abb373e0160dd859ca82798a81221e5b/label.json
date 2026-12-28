@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "645d3fc5abb373e0160dd859ca82798a81221e5b",
+ "date": "2026-12-28",
+ "pr": "1080",
+ "title": "Review block: only show publication dates with per-entry evidence (#1080)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

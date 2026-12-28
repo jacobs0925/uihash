@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "30fe5b05d4c1886fedb31eb5e7f25ceddf87ec59",
+ "parent": "81689dfbc66e2b09f46adbdeebdc22b72f1df189",
+ "date": "2026-12-28",
+ "subject": "OA vs RA comparison: show the approved sources, drop the duplicate intro and the unverified date (#1085)",
+ "pr": "1085",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/inject-canonicals.mjs",
+  "scripts/static-article-html.mjs",
+  "src/data/oaraComparisonSources.ts",
+  "src/pages/ComparisonPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 63695
+}

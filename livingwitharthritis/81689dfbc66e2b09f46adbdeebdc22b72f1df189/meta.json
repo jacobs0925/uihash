@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "81689dfbc66e2b09f46adbdeebdc22b72f1df189",
+ "parent": "11df646e096582513244340cdceed4ad813a05c4",
+ "date": "2026-12-28",
+ "subject": "Remove the remaining Arthritis UK source links and delete the branded-search script (#1083)",
+ "pr": "1083",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "package.json",
+  "scripts/fix-branded-search.mjs",
+  "src/data/clinical/ukCitations.ts",
+  "src/pages/about/UkArthritisSearchInsights.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 6,
+ "ms": 106400
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "c485f6d61f1de1d5800704003712d17f39999c35",
+ "date": "2026-12-28",
+ "pr": "1078",
+ "title": "Remove Arthritis UK mentions from site pages, guides and unreviewed posts (#1078)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

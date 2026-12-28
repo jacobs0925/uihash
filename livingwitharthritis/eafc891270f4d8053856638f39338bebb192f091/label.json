@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "eafc891270f4d8053856638f39338bebb192f091",
+ "date": "2026-12-27",
+ "pr": "1072",
+ "title": "QA/FAQ parity, glucosamine CTR, Band 8 APP trust and March re-attestation (#1072)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

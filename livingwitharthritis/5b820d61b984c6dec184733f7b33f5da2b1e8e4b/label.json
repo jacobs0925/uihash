@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "5b820d61b984c6dec184733f7b33f5da2b1e8e4b",
+ "date": "2026-12-27",
+ "pr": "1071",
+ "title": "Canonical clusters, balanced internal linking and Bing alt-text fixes (#1071)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 6 later commits"
+}

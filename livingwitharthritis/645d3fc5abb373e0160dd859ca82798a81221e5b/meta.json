@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "645d3fc5abb373e0160dd859ca82798a81221e5b",
+ "parent": "d6f67350386c3cf05cf6f2ba57900c4293f81059",
+ "date": "2026-12-28",
+ "subject": "Review block: only show publication dates with per-entry evidence (#1080)",
+ "pr": "1080",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "scripts/lib/review-records.mjs",
+  "src/components/ReviewBlock.tsx",
+  "src/data/reviewBlock.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 1,
+ "ms": 57390
+}

@@ -5,8 +5,8 @@
  "date": "2026-12-27",
  "pr": "1067",
  "title": "Review block: reviewer, publication date and next review on every published page (#1067)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 17 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "width: auto → 100% undone by 2277b1df \"Remove the review block from the landing page only (#1088)\"; margin-right: 0px → auto undone by 2277b1df \"Remove the review block from the landing page only (#1088)\"; margin-left: 0px → auto undone by 2277b1df \"Remove the review block from the landing page only (#1088)\""
 }

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "81689dfbc66e2b09f46adbdeebdc22b72f1df189",
+ "date": "2026-12-28",
+ "pr": "1083",
+ "title": "Remove the remaining Arthritis UK source links and delete the branded-search script (#1083)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

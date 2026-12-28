@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2277b1df169d3e454693a79547ba694aaab83b0a",
+ "parent": "8ec27ab6b5dad73ffd6e28cf08a25f2dcb04ff10",
+ "date": "2026-12-28",
+ "subject": "Remove the review block from the landing page only (#1088)",
+ "pr": "1088",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/Index.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 6,
+ "ms": 72675
+}

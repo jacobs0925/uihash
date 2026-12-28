@@ -1,9 +1,9 @@
-### uihash learn · round 511 · 2026-12-28 12:52 UTC
+### uihash learn · round 512 · 2026-12-28 13:13 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 1064 | +2 | 154 | 538 | 85 | 287 | 674 |
+| livingwitharthritis | 1064 | +0 | 154 | 538 | 85 | 287 | 674 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -14,7 +14,7 @@
 | primer-react | 215 | +0 | 13 | 76 | 9 | 117 | 0 |
 | eui | 109 | +0 | 3 | 21 | 41 | 44 | 11 |
 | primer-brand | 121 | +0 | 2 | 61 | 32 | 26 | 0 |
-| siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 113 |
+| siemens-ix | 0 | +0 | 0 | 0 | 0 | 0 | 114 |
 | vkui | 79 | +0 | 1 | 13 | 13 | 52 | 14 |
 | gravity-uikit | 79 | +0 | 2 | 14 | 24 | 39 | 24 |
 | fuselage | 35 | +0 | 2 | 24 | 1 | 8 | 3 |

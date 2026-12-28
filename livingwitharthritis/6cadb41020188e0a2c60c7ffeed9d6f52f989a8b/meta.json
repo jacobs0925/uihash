@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6cadb41020188e0a2c60c7ffeed9d6f52f989a8b",
+ "parent": "6af3a0faf8a47f585263e47a5e8c1ac874ff837b",
+ "date": "2026-12-27",
+ "subject": "Review block: keep the self-review disclosure where the note declares one (#1073)",
+ "pr": "1073",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/static-article-html.mjs",
+  "src/data/approvedHubPages.json",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 42949
+}

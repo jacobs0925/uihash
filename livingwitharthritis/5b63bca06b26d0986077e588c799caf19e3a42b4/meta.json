@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5b63bca06b26d0986077e588c799caf19e3a42b4",
+ "parent": "69f9b5dc7d9f85b67b0511cd2872643bf6d8a460",
+ "date": "2026-12-27",
+ "subject": "Link to the general Attendance Allowance guide from relevant benefits pages (#1031)",
+ "pr": "1031",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/seo/KeywordRelatedLinks.tsx",
+  "src/data/relatedNavigationLinks.json",
+  "src/pages/ComparisonPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 41960
+}

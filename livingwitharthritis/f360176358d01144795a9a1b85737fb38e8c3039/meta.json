@@ -1,0 +1,26 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f360176358d01144795a9a1b85737fb38e8c3039",
+ "parent": "589b672b826be06fef35f3950aac311eef887bc2",
+ "date": "2026-12-27",
+ "subject": "Lead homepage title and meta with arthritis advice, exercises and support (#1063)",
+ "pr": "1063",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "index.html",
+  "public/llms-full.txt",
+  "scripts/ai-head-data.json",
+  "scripts/inject-canonicals.mjs",
+  "src/components/landing/HomeHead.tsx",
+  "src/lib/__tests__/seo-identity.test.ts",
+  "src/lib/prerenderReady.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54084
+}

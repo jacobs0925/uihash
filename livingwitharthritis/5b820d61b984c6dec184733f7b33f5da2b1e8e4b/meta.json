@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "5b820d61b984c6dec184733f7b33f5da2b1e8e4b",
+ "parent": "11b064103ab4a42afb6f8c10374197a23d51e8bd",
+ "date": "2026-12-27",
+ "subject": "Canonical clusters, balanced internal linking and Bing alt-text fixes (#1071)",
+ "pr": "1071",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/static-article-html.d.mts",
+  "scripts/static-article-html.mjs",
+  "src/components/HubSpotlight.tsx",
+  "src/components/RelatedArticles.tsx",
+  "src/components/article/EndNextArticleCard.tsx",
+  "src/components/blog/BlogCard.tsx",
+  "src/components/blog/__tests__/BlogCard.logo-badge.test.tsx",
+  "src/components/landing/LatestGrid.tsx",
+  "src/data/canonicalClusters.ts",
+  "src/data/hub-spotlight.json",
+  "src/lib/__tests__/bing-h1-alt.test.ts",
+  "src/lib/__tests__/guide-images.test.ts",
+  "src/lib/__tests__/related-blog-inventory.test.ts",
+  "src/lib/articleImagePresentation.d.mts",
+  "src/lib/articleImagePresentation.mjs",
+  "src/lib/imageFallback.ts",
+  "src/lib/relatedBlogPosts.d.mts",
+  "src/lib/relatedBlogPosts.mjs",
+  "src/pages/BlogPost.tsx",
+  "src/pages/Credits.tsx",
+  "src/pages/__tests__/BlogPost.share-buttons.test.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 1,
+ "ms": 65218
+}

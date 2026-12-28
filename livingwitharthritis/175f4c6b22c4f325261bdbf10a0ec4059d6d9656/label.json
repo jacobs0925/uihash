@@ -5,8 +5,8 @@
  "date": "2026-12-11",
  "pr": "831",
  "title": "Use 'Band 8 Advanced Physiotherapy Practitioner' as Louis Maxwell's job title (#831)",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 183 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "text: \"Operations Director → \"Operations Director undone by eafc8912 \"QA/FAQ parity, glucosamine CTR, Band 8 APP trust and March re-attestation (#1072)\"; text: \"Clinical review is led by one named, reg\" → \"Clinical review is led by one named, reg\" undone by eafc8912 \"QA/FAQ parity, glucosamine CTR, Band 8 APP trust and March re-attestation (#1072)\"; text: \"Operations Director → \"Operations Director undone by eafc8912 \"QA/FAQ parity, glucosamine CTR, Band 8 APP trust and March re-attestation (#1072)\""
 }

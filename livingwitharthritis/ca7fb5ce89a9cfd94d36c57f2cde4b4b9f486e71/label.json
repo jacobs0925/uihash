@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "ca7fb5ce89a9cfd94d36c57f2cde4b4b9f486e71",
+ "date": "2026-12-27",
+ "pr": "1053",
+ "title": "Festive helpline notice: closed 28 Dec and 1 Jan (#1053)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 17 later commits"
+}

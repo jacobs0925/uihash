@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "1f482a48c4d838e2affdbdf39032b23c6aaa5f04",
+ "parent": "6b69011df240a93578b06e87afe613ca3bf88106",
+ "date": "2026-12-29",
+ "subject": "Health information disclaimer on every blog route, with the Northern Ireland urgent line (#1107)",
+ "pr": "1107",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "scripts/static-article-html.mjs",
+  "src/components/seo/HealthInformationDisclaimer.tsx",
+  "src/lib/__tests__/health-disclaimer-every-post.test.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 74631
+}

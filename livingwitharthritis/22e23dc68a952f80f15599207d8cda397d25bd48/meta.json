@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "22e23dc68a952f80f15599207d8cda397d25bd48",
+ "parent": "9660709c2a648c6dde422e30ffa539a9a46d838b",
+ "date": "2026-12-29",
+ "subject": "Single en-GB and x-default hreflang cluster, and 22 under-linked pages added to the topic clusters (#1105)",
+ "pr": "1105",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "scripts/__tests__/english-alternates.node.test.mjs",
+  "scripts/__tests__/english-alternates.test.ts",
+  "src/components/SeoDefaults.tsx",
+  "src/components/__tests__/SeoDefaults.test.tsx",
+  "src/data/topicClusters.ts",
+  "src/lib/technicalSeo.mjs"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 51913
+}

@@ -1,0 +1,38 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "6b69011df240a93578b06e87afe613ca3bf88106",
+ "parent": "22e23dc68a952f80f15599207d8cda397d25bd48",
+ "date": "2026-12-29",
+ "subject": "Correct the X handle to ArthritisOrgHQ everywhere it is set (#1106)",
+ "pr": "1106",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "index.html",
+  "public/.well-known/ai.txt",
+  "public/.well-known/llms.txt",
+  "public/ai.txt",
+  "public/answer-engine.json",
+  "public/llms.txt",
+  "public/resources/ankle-exercise-programme.html",
+  "public/resources/knee-joint-map.html",
+  "scripts/generate-ai-discovery.mjs",
+  "scripts/validate-ai-identity.mjs",
+  "src/components/SeoDefaults.tsx",
+  "src/components/SeoHead.tsx",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/components/landing/HomeHead.tsx",
+  "src/config/SOCIAL_MEDIA_SETUP.md",
+  "src/config/__tests__/social-media.test.ts",
+  "src/config/social-media.ts",
+  "src/pages/Donate.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 53376
+}

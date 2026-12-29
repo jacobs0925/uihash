@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "a36f3730d92cb1859b0a0ac2086f3de6e2a17e59",
+ "parent": "3c0ef21ab06d105b9d99bc24d7a3c8ec90390c41",
+ "date": "2026-12-28",
+ "subject": "Add temporary editorial season render harness",
+ "components": [
+  "editorial-render.tsx"
+ ],
+ "files": [
+  "editorial-render.html",
+  "src/editorial-render.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 83291
+}

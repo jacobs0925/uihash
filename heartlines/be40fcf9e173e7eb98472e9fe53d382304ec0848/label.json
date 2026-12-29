@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "be40fcf9e173e7eb98472e9fe53d382304ec0848",
+ "date": "2026-12-27",
+ "pr": null,
+ "title": "Remove heartlines calling welcome popup",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 12 later commits"
+}

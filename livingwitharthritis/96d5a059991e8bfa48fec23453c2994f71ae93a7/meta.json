@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "96d5a059991e8bfa48fec23453c2994f71ae93a7",
+ "parent": "57cd39df2f3f2198b6081807653f83b757c6864c",
+ "date": "2026-12-28",
+ "subject": "Fix/review badge dates 2 (#1093)",
+ "pr": "1093",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "scripts/static-article-html.mjs",
+  "src/lib/__tests__/fixtures/recorded-review-expectations.ts",
+  "src/lib/__tests__/recorded-blog-review.test.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 75141
+}

@@ -1,0 +1,31 @@
+{
+ "repo": "heartlines",
+ "sha": "b567582806b70f7b4ac545ca9747a86286fd23bc",
+ "parent": "ec3c15a53d8a24130e9ddb788341c1732c3721d1",
+ "date": "2026-12-28",
+ "subject": "Editorial studio: one flip-phone brand mark on every preview and export, approved heart spelling",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "editorial/AGENTS.md",
+  "editorial/README.md",
+  "editorial/verification.md",
+  "roadmap.md",
+  "src/components/studio/editorial/AskKaiReel.tsx",
+  "src/components/studio/editorial/BrandLockup.test.tsx",
+  "src/components/studio/editorial/BrandLockup.tsx",
+  "src/components/studio/editorial/EditorialWorkspace.tsx",
+  "src/components/studio/editorial/ReadReceiptsSlide.tsx",
+  "src/components/studio/editorial/UnsentReel.tsx",
+  "src/components/studio/editorial/editorial.css",
+  "src/lib/editorialCopy.test.ts",
+  "src/lib/editorialCopy.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 82759
+}

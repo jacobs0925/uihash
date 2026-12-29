@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "0c5630d4648f60f68e18320402a5cb1bd4fe17bb",
+ "parent": "b567582806b70f7b4ac545ca9747a86286fd23bc",
+ "date": "2026-12-28",
+ "subject": "Editorial studio: more space between Ask Kai bubbles and phone-width polish",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "editorial/verification.md",
+  "src/components/studio/editorial/EditorialWorkspace.tsx",
+  "src/components/studio/editorial/editorial.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 81424
+}

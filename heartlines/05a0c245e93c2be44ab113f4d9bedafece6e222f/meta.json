@@ -1,0 +1,26 @@
+{
+ "repo": "heartlines",
+ "sha": "05a0c245e93c2be44ab113f4d9bedafece6e222f",
+ "parent": "7eeddf2548023c0a585bc72f96aec97d7d694638",
+ "date": "2026-12-28",
+ "subject": "Add return rates and estimated Kai costs to launch growth",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/launch-measurement/README.md",
+  "roadmap.md",
+  "src/hooks/useGrowthDashboard.ts",
+  "src/integrations/supabase/types.ts",
+  "src/lib/growth.test.ts",
+  "src/lib/growth.ts",
+  "src/pages/AdminGrowth.tsx",
+  "supabase/migrations/20261228233711_b6b2a75f-8e59-455b-ab1c-455d51f88e0a.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 86232
+}

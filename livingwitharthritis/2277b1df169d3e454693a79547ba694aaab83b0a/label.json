@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "2277b1df169d3e454693a79547ba694aaab83b0a",
+ "date": "2026-12-28",
+ "pr": "1088",
+ "title": "Remove the review block from the landing page only (#1088)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

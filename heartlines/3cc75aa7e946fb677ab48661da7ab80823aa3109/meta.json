@@ -1,0 +1,39 @@
+{
+ "repo": "heartlines",
+ "sha": "3cc75aa7e946fb677ab48661da7ab80823aa3109",
+ "parent": "be40fcf9e173e7eb98472e9fe53d382304ec0848",
+ "date": "2026-12-28",
+ "subject": "Added editorial studio preview",
+ "components": [
+  "App.tsx",
+  "components",
+  "pages"
+ ],
+ "files": [
+  "bun.lock",
+  "editorial/seasons/season-01.fictional.json",
+  "package.json",
+  "src/App.tsx",
+  "src/components/studio/editorial/AskKaiReel.tsx",
+  "src/components/studio/editorial/EditorialWorkspace.tsx",
+  "src/components/studio/editorial/ReadReceiptsSlide.tsx",
+  "src/components/studio/editorial/UnsentReel.tsx",
+  "src/components/studio/editorial/editorial.css",
+  "src/components/studio/editorial/palette.ts",
+  "src/lib/editorial.test.ts",
+  "src/lib/editorial.ts",
+  "src/lib/editorialExport.ts",
+  "src/lib/editorialTiming.test.ts",
+  "src/lib/editorialTiming.ts",
+  "src/lib/postImageFonts.ts",
+  "src/pages/Studio.tsx",
+  "src/pages/StudioEditorial.test.tsx",
+  "src/pages/StudioEditorial.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 97241
+}

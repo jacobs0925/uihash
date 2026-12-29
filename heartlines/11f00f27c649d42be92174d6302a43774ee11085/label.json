@@ -5,8 +5,8 @@
  "date": "2026-12-23",
  "pr": null,
  "title": "Tighten Instagram preview spacing and soften secondary details",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 20 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.85,
+ "evidence": "font-size: 11px → 10px undone by c1046f42 \"Restore Instagram draft refinements alongside current main updates\""
 }

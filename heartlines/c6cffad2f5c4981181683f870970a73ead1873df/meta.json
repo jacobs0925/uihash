@@ -1,0 +1,42 @@
+{
+ "repo": "heartlines",
+ "sha": "c6cffad2f5c4981181683f870970a73ead1873df",
+ "parent": "0c5630d4648f60f68e18320402a5cb1bd4fe17bb",
+ "date": "2026-12-28",
+ "subject": "Standardize page headings and studio titles",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/account/AccountLayout.tsx",
+  "src/components/brand/BrandSection.tsx",
+  "src/components/landing/Company.tsx",
+  "src/components/landing/HeroCarousel.tsx",
+  "src/components/landing/HeroPhoneScroll.tsx",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/layout/SiteFooter.tsx",
+  "src/components/privacy/PrivacySettings.tsx",
+  "src/components/privacy/SecurityDeepDive.tsx",
+  "src/components/studio/editorial/EditorialWorkspace.tsx",
+  "src/pages/AdminDashboard.tsx",
+  "src/pages/AdminGrowth.tsx",
+  "src/pages/Auth.tsx",
+  "src/pages/BillingSuccess.tsx",
+  "src/pages/BrandGuidelines.tsx",
+  "src/pages/Contact.tsx",
+  "src/pages/Pricing.tsx",
+  "src/pages/PrivacySecurity.tsx",
+  "src/pages/Studio.tsx",
+  "src/pages/StudioEditorial.test.tsx",
+  "src/pages/StudioEditorial.tsx",
+  "src/pages/Terms.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 16,
+ "ms": 275109
+}

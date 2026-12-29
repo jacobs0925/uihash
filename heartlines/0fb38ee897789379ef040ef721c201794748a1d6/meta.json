@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "0fb38ee897789379ef040ef721c201794748a1d6",
+ "parent": "a36f3730d92cb1859b0a0ac2086f3de6e2a17e59",
+ "date": "2026-12-28",
+ "subject": "Fix render harness type check",
+ "components": [
+  "editorial-render.tsx"
+ ],
+ "files": [
+  "src/editorial-render.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 83870
+}

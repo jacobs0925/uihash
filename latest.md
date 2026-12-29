@@ -1,9 +1,9 @@
-### uihash learn · round 523 · 2026-12-29 13:32 UTC
+### uihash learn · round 524 · 2026-12-29 18:49 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 1073 | +0 | 155 | 539 | 85 | 294 | 674 |
+| livingwitharthritis | 1074 | +1 | 155 | 540 | 84 | 295 | 674 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -25,29 +25,29 @@
 | metabase | 92 | +0 | 1 | 27 | 19 | 45 | 7 |
 | porsche | 51 | +0 | 0 | 40 | 1 | 10 | 0 |
 
-Held out of training and judged on: 69 regressions, 428 intended changes, 79 mixed. Trained on 2106 labelled commits, no synthetic PRs.
+Held out of training and judged on: 69 regressions, 428 intended changes, 79 mixed. Trained on 2107 labelled commits, no synthetic PRs.
 
-Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositories): logistic-all 0.703, unseen 0.676; logistic-local 0.694, unseen 0.673; trees-all 0.680, unseen 0.680 (chosen).
+Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositories): logistic-all 0.701, unseen 0.672; logistic-local 0.698, unseen 0.669; trees-all 0.679, unseen 0.678 (chosen).
 
 #### Promotion gate: FAIL
 
 | set | PRs | AUROC current | AUROC candidate | 95 % interval of the difference | regressions flagged | deliberate left alone | mixed: mistake flagged | mixed: deliberate left alone | verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| dapsiwow-held-out | 63 | 0.537 | 0.695 | 0.048 to 0.269 | 4 → 3 | 19 → 23 | 9 → 6 | 0 → 2 | mistakes flagged: 9 vs 13 of 25 (at most 1 fewer) |
-| el400-held-out | 42 | 0.765 | 0.785 | -0.063 to 0.105 | 5 → 2 | 9 → 10 | 5 → 5 | 1 → 1 | mistakes flagged: 7 vs 10 of 20 (at most 1 fewer) |
+| dapsiwow-held-out | 63 | 0.537 | 0.697 | 0.049 to 0.274 | 4 → 3 | 19 → 22 | 9 → 7 | 0 → 2 | mistakes flagged: 10 vs 13 of 25 (at most 1 fewer) |
+| el400-held-out | 42 | 0.765 | 0.795 | -0.055 to 0.117 | 5 → 2 | 9 → 10 | 5 → 5 | 1 → 1 | mistakes flagged: 7 vs 10 of 20 (at most 1 fewer) |
 | eui-held-out | 4 | 0.750 | 0.500 | -0.500 to 0.000 | 0 → 0 | 1 → 1 | 1 → 0 | 0 → 0 | pass |
 | fluentui-held-out | 1 | n/a | n/a | n/a | 0 → 0 | 1 → 1 | 0 → 0 | 0 → 0 | pass |
 | fuselage-held-out | 5 | n/a | n/a | n/a | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | pass |
 | gravity-uikit-held-out | 4 | n/a | n/a | n/a | 0 → 0 | 1 → 1 | 0 → 0 | 0 → 0 | pass |
-| heartlines-held-out | 88 | 0.657 | 0.667 | -0.062 to 0.081 | 6 → 7 | 31 → 32 | 4 → 2 | 2 → 3 | pass |
-| livingwitharthritis-held-out | 154 | 0.520 | 0.603 | -0.052 to 0.219 | 7 → 7 | 45 → 49 | 11 → 7 | 4 → 4 | mistakes flagged: 14 vs 18 of 28 (at most 1 fewer) |
-| loyal-spark-held-out | 38 | 0.634 | 0.717 | -0.021 to 0.228 | 2 → 1 | 12 → 12 | 7 → 3 | 1 → 1 | mistakes flagged: 4 vs 9 of 11 (at most 1 fewer) |
+| heartlines-held-out | 88 | 0.657 | 0.668 | -0.064 to 0.080 | 6 → 7 | 31 → 32 | 4 → 4 | 2 → 3 | pass |
+| livingwitharthritis-held-out | 154 | 0.520 | 0.614 | -0.038 to 0.229 | 7 → 7 | 45 → 48 | 11 → 8 | 4 → 4 | mistakes flagged: 15 vs 18 of 28 (at most 1 fewer) |
+| loyal-spark-held-out | 38 | 0.634 | 0.730 | -0.003 to 0.239 | 2 → 1 | 12 → 12 | 7 → 5 | 1 → 1 | mistakes flagged: 6 vs 9 of 11 (at most 1 fewer) |
 | metabase-held-out | 4 | n/a | n/a | n/a | 0 → 0 | 3 → 3 | 0 → 0 | 0 → 0 | pass |
-| milk-me-not-held-out | 60 | 0.681 | 0.711 | -0.083 to 0.158 | 2 → 2 | 12 → 12 | 6 → 4 | 1 → 4 | mistakes flagged: 6 vs 8 of 16 (at most 1 fewer) |
+| milk-me-not-held-out | 60 | 0.681 | 0.690 | -0.100 to 0.143 | 2 → 2 | 12 → 12 | 6 → 4 | 1 → 4 | mistakes flagged: 6 vs 8 of 16 (at most 1 fewer) |
 | porsche-held-out | 9 | n/a | n/a | n/a | 0 → 0 | 3 → 3 | 0 → 0 | 0 → 0 | pass |
 | primer-brand-held-out | 13 | n/a | n/a | n/a | 0 → 0 | 2 → 2 | 0 → 0 | 0 → 0 | pass |
-| primer-react-held-out | 13 | 0.818 | 0.864 | -0.333 to 0.364 | 2 → 2 | 3 → 3 | 0 → 0 | 0 → 0 | pass |
-| primerate-held-out | 39 | 0.534 | 0.575 | -0.245 to 0.352 | 1 → 1 | 21 → 24 | 2 → 1 | 2 → 2 | pass |
+| primer-react-held-out | 13 | 0.818 | 0.864 | -0.250 to 0.333 | 2 → 2 | 3 → 3 | 0 → 0 | 0 → 0 | pass |
+| primerate-held-out | 39 | 0.534 | 0.559 | -0.257 to 0.330 | 1 → 1 | 21 → 24 | 2 → 0 | 2 → 2 | mistakes flagged: 1 vs 3 of 9 (at most 1 fewer) |
 | pronghorn-held-out | 17 | 0.735 | 0.824 | 0.000 to 0.235 | 0 → 0 | 5 → 5 | 1 → 1 | 0 → 0 | pass |
 | retail-ui-held-out | 3 | n/a | n/a | n/a | 0 → 0 | 1 → 2 | 0 → 0 | 0 → 0 | pass |
 | skilla-held-out | 8 | 0.214 | 0.214 | 0.000 to 0.000 | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | pass |
@@ -55,34 +55,34 @@ Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositor
 | spectrum-web-components-held-out | 2 | n/a | n/a | n/a | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | pass |
 | vkui-held-out | 4 | n/a | n/a | n/a | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | pass |
 
-Cross-validation on the training data (variant all; whole operators or repositories held out): AUROC 0.650 (logistic), 0.650 (trees).
+Cross-validation on the training data (variant all; whole operators or repositories held out): AUROC 0.648 (logistic), 0.652 (trees).
 
 #### Unseen repositories (trees-all, trained on the other repositories; goal 0.935 on each)
 
 | repository | regressions | intended | AUROC |
 |---|---|---|---|
-| dapsiwow | 129 | 230 | 0.655 |
-| el400 | 101 | 130 | 0.730 |
+| dapsiwow | 129 | 230 | 0.656 |
+| el400 | 101 | 130 | 0.729 |
 | eui | 3 | 24 | 0.535 |
 | fluentui | 0 | 13 | n/a |
 | fuselage | 2 | 26 | 0.558 |
 | gravity-uikit | 2 | 16 | 0.594 |
-| heartlines | 178 | 310 | 0.656 |
-| livingwitharthritis | 155 | 643 | 0.716 |
-| loyal-spark | 60 | 152 | 0.685 |
-| metabase | 1 | 28 | 0.286 |
-| milk-me-not | 72 | 255 | 0.730 |
+| heartlines | 178 | 310 | 0.655 |
+| livingwitharthritis | 155 | 644 | 0.716 |
+| loyal-spark | 60 | 152 | 0.688 |
+| metabase | 1 | 28 | 0.393 |
+| milk-me-not | 72 | 255 | 0.727 |
 | porsche | 0 | 40 | n/a |
-| primer-brand | 2 | 63 | 0.698 |
-| primer-react | 13 | 80 | 0.722 |
-| primerate | 48 | 127 | 0.623 |
-| pronghorn | 23 | 73 | 0.754 |
-| retail-ui | 5 | 17 | 0.588 |
+| primer-brand | 2 | 63 | 0.619 |
+| primer-react | 13 | 80 | 0.733 |
+| primerate | 48 | 127 | 0.620 |
+| pronghorn | 23 | 73 | 0.755 |
+| retail-ui | 5 | 17 | 0.553 |
 | skilla | 12 | 51 | 0.623 |
 | spectrum-web-components | 0 | 11 | n/a |
 | spectrum-web-components-2nd-gen | 1 | 15 | 0.933 |
 | vkui | 1 | 13 | 0.615 |
 
-Mean 0.680, lowest 0.588: 0 of 11 repositories with 5 or more of each are at the goal.
+Mean 0.678, lowest 0.553: 0 of 11 repositories with 5 or more of each are at the goal.
 
-**Keeping the current model**: trees-all did not pass the promotion gate: dapsiwow-held-out: mistakes flagged: 9 vs 13 of 25 (at most 1 fewer) / el400-held-out: mistakes flagged: 7 vs 10 of 20 (at most 1 fewer) / livingwitharthritis-held-out: mistakes flagged: 14 vs 18 of 28 (at most 1 fewer) / loyal-spark-held-out: mistakes flagged: 4 vs 9 of 11 (at most 1 fewer) / milk-me-not-held-out: mistakes flagged: 6 vs 8 of 16 (at most 1 fewer).
+**Keeping the current model**: trees-all did not pass the promotion gate: dapsiwow-held-out: mistakes flagged: 10 vs 13 of 25 (at most 1 fewer) / el400-held-out: mistakes flagged: 7 vs 10 of 20 (at most 1 fewer) / livingwitharthritis-held-out: mistakes flagged: 15 vs 18 of 28 (at most 1 fewer) / loyal-spark-held-out: mistakes flagged: 6 vs 9 of 11 (at most 1 fewer) / milk-me-not-held-out: mistakes flagged: 6 vs 8 of 16 (at most 1 fewer) / primerate-held-out: mistakes flagged: 1 vs 3 of 9 (at most 1 fewer).

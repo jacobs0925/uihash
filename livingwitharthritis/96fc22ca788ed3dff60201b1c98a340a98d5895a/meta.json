@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "96fc22ca788ed3dff60201b1c98a340a98d5895a",
+ "parent": "a96f3f2c36dbb5994e2ec76b10c683e329b3a26b",
+ "date": "2026-12-29",
+ "subject": "Add comparison evidence workflow (#1126)",
+ "pr": "1126",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/cmp1.yml",
+  ".github/workflows/cmp2.yml",
+  "public/sitemap.xml",
+  "src/data/comparison-content.ts",
+  "src/pages/ComparisonPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 54753
+}

@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f4f853fba03d8e9c6ed2177aa0c42853dc0e1ec7",
+ "parent": "6e87a861491eca8f76ffe1bebc782ae168dd5438",
+ "date": "2026-12-29",
+ "subject": "Blog posts: single clinical-review statement (stop the duplicated review byline) (#1112)",
+ "pr": "1112",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/bylines2.yml",
+  "src/components/seo/EducationalDisclaimerBox.tsx",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 4,
+ "ms": 87210
+}

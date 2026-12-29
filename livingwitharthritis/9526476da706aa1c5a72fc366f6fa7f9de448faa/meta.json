@@ -1,0 +1,24 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "9526476da706aa1c5a72fc366f6fa7f9de448faa",
+ "parent": "f4f853fba03d8e9c6ed2177aa0c42853dc0e1ec7",
+ "date": "2026-12-29",
+ "subject": "Hip pain page: approved wording, review and library content date (#1114)",
+ "pr": "1114",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/hip5.yml",
+  ".github/workflows/hip6.yml",
+  "src/data/healthTopics.ts",
+  "src/data/libraryTopicSeo.ts",
+  "src/pages/LibraryTopic.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 76738
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "b5e52ca743802152c9285b0968492ddadae24f60",
+ "date": "2026-12-29",
+ "pr": "1125",
+ "title": "Combined batch on main 2bca8db1 (#1127): thin-tail archive consolidation and clinical subsets (#1023 #970 #967), review recording for 210 blogs, priority fixes, AI visibility, NI post fix. PIP untouched, no Supabase. Checks 24 success, 1 skipped (Live site key routes). (#1125)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

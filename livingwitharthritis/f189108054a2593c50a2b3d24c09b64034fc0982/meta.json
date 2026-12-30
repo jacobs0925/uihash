@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f189108054a2593c50a2b3d24c09b64034fc0982",
+ "parent": "4dd3e4ef4c978c5c703bee50f3c4a7376553b167",
+ "date": "2026-12-30",
+ "subject": "Merge the 92 unindexed exercise-by-condition pages into their joint keepers (#1133)",
+ "pr": "1133",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "cloudflare/worker.js",
+  "public/_redirects",
+  "public/sitemap-index.xml",
+  "public/sitemap.xml",
+  "scripts/data/rendered-bodies.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "scripts/seo-redirect-map.mjs",
+  "src/components/exercises/ExerciseConditionNotes.tsx",
+  "src/data/exerciseConditionMerges.json",
+  "src/lib/__tests__/seo-redirects.test.ts",
+  "src/lib/__tests__/static-blog-html.test.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/ExerciseHub.tsx",
+  "src/pages/__tests__/VisibleHubLinks.test.tsx",
+  "src/pages/conditions/HandArthritis.tsx",
+  "src/pages/conditions/HipArthritis.tsx",
+  "src/pages/conditions/ShoulderArthritis.tsx",
+  "src/pages/exercises/AnkleArthritisExercises.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx",
+  "tests/visual/canonical-share-links.spec.ts",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 22,
+ "ms": 197169
+}

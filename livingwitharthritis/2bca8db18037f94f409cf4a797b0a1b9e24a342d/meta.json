@@ -1,0 +1,23 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2bca8db18037f94f409cf4a797b0a1b9e24a342d",
+ "parent": "6f545c4d2352e1ade3322a3bf8d18271b7742186",
+ "date": "2026-12-29",
+ "subject": "Content/comparison bodies (#1127)",
+ "pr": "1127",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/cmp3.yml",
+  ".github/workflows/cmp6.yml",
+  "scripts/data/rendered-bodies.json",
+  "src/pages/ComparisonPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 55686
+}

@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "7f8e6e5cd58af6c89bb7e1e3d0a9f8c8a153b336",
+ "parent": "b5e52ca743802152c9285b0968492ddadae24f60",
+ "date": "2026-12-29",
+ "subject": "Chore/share utm (#1128)",
+ "pr": "1128",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/SiteSearch.tsx",
+  "src/components/SocialShareButtons.tsx",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/talking-to-an-older-relative-about-frailty.json",
+  "src/data/contentStats.generated.json",
+  "tests/visual/canonical-share-links.spec.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 49396
+}

@@ -1,0 +1,25 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "56fbeb6fe65f08000f64f1c49ec36084e5016fdb",
+ "parent": "a04f29cfd89472d1cc000f782e800b8626df33f1",
+ "date": "2026-12-30",
+ "subject": "Use the approved PIP opening answer, with the reliability test as a p… (#1141)",
+ "pr": "1141",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/llms-full.txt",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/data/rendered-bodies.overrides.json",
+  "src/data/nimtGuides.ts",
+  "src/pages/guides/PipAssessmentArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 85629
+}

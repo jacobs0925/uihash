@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "a04f29cfd89472d1cc000f782e800b8626df33f1",
+ "date": "2026-12-30",
+ "pr": "1140",
+ "title": "Fill the placeholder pages, set the helpline hours and sharpen the PIP snippet (#1140)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

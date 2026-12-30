@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "30a369cbb4d5a8c270436a24b36c71e1691003dd",
+ "parent": "e4e1a900ef6c4d9de4e76a726f51223eb2f1fd0a",
+ "date": "2026-12-30",
+ "subject": "Attendance Allowance FAQ: approved wording, review digest and internal links (#1115)",
+ "pr": "1115",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  ".github/workflows/aa7.yml",
+  "public/llms-full.txt",
+  "public/search-index.json",
+  "public/sitemap.xml",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/what-is-attendance-allowance.json",
+  "src/data/blogReviewIndex.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/data/topicClusters.ts",
+  "src/pages/pillar/BenefitsPIPGuide.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 2,
+ "ms": 149235
+}

@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "f189108054a2593c50a2b3d24c09b64034fc0982",
+ "date": "2026-12-30",
+ "pr": "1133",
+ "title": "Merge the 92 unindexed exercise-by-condition pages into their joint keepers (#1133)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

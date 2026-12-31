@@ -1,0 +1,25 @@
+{
+ "repo": "heartlines",
+ "sha": "ef65fa57ae039cb4b4445f9975f0f77f1eacbcb2",
+ "parent": "682db0350ca2f7794b35552adb83615e9c93527a",
+ "date": "2026-12-31",
+ "subject": "Show Glow usage bar when ten messages remain",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/chat/ChatInputSection.refill.test.tsx",
+  "src/components/chat/ChatInputSection.tsx",
+  "src/components/chat/FreeUsageIndicator.test.tsx",
+  "src/components/chat/FreeUsageIndicator.tsx",
+  "src/hooks/useFreeChatUsage.test.ts",
+  "src/hooks/useFreeChatUsage.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 93346
+}

@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "5a5255e6329a2dae296cbe7fee74ec3f69cbf0dd",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Refine exhausted messages choices and keep conversation clear",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

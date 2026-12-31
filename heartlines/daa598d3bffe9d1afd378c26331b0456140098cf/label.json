@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "daa598d3bffe9d1afd378c26331b0456140098cf",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Fast Visual Edit",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 6 later commits"
+}

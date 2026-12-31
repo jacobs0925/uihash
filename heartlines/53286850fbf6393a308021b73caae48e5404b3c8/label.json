@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "53286850fbf6393a308021b73caae48e5404b3c8",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Replace the mission signature star with a yellow rubber duck",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

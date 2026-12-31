@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "f4dc1fcf667df9f1b186cef461de0c5c8d52ff85",
+ "parent": "efcb65476d6c5fd309f1fba5e0d6df07e1a291d6",
+ "date": "2026-12-31",
+ "subject": "Hide the withdrawn reviewer credit in the footer on the 14 guides (#1180)",
+ "pr": "1180",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/__tests__/review-credit-withdrawn-dec31.test.ts",
+  "src/lib/blog/review.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 76770
+}

@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "c6671e6df451c94cb0ff70839f9f0b7595f60428",
+ "parent": "95e2afc188ffddfec0006711221f6d4253bbacab",
+ "date": "2026-12-31",
+ "subject": "Use the navigation phone as the home link and remove house icons",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/dashboard/DashboardHeader.tsx",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/layout/SimpleHeader.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 1,
+ "ms": 132168
+}

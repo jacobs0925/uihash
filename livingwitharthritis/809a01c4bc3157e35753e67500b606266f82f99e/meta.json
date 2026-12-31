@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "809a01c4bc3157e35753e67500b606266f82f99e",
+ "parent": "298afbed4ffddbbd300b6bdc325ae1860edadd55",
+ "date": "2026-12-31",
+ "subject": "Fix remaining SEMrush issues: visible static text and slim root schema (#1163)",
+ "pr": "1163",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "scripts/inject-canonicals.mjs",
+  "src/pages/about/UkArthritisSearchInsights.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 9,
+ "findings": 0,
+ "ms": 75619
+}

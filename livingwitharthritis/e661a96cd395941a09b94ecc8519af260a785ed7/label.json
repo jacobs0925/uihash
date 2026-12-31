@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "e661a96cd395941a09b94ecc8519af260a785ed7",
+ "date": "2026-12-30",
+ "pr": "1148",
+ "title": "Fix SEMrush warnings: HTML/Weglot minify, distinct H1 titles, broken external links (#1148)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 10 later commits"
+}

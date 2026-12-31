@@ -1,0 +1,33 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "298afbed4ffddbbd300b6bdc325ae1860edadd55",
+ "parent": "19f94a2fa1495a90a1b1636a73ec6dc8de94fb2c",
+ "date": "2026-12-31",
+ "subject": "Enhance trust, AI discovery and crawler guards toward 10/10 (#1155)",
+ "pr": "1155",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/.well-known/ai.txt",
+  "public/_redirects",
+  "public/llms-full.txt",
+  "public/sitemap.xml",
+  "scripts/ai-head-data.json",
+  "scripts/static-article-html.mjs",
+  "src/lib/__tests__/bing-h1-alt.test.ts",
+  "src/lib/chatbot/knowledgeBase.ts",
+  "src/lib/seoRedirects.ts",
+  "src/pages/AiHub.tsx",
+  "src/pages/about/AICitations.tsx",
+  "src/pages/about/AccessibilityForAi.tsx",
+  "src/utils/sanitizeHtml.ts",
+  "vercel.json"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 4,
+ "ms": 123054
+}

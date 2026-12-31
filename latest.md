@@ -1,9 +1,9 @@
-### uihash learn · round 540 · 2026-12-31 07:22 UTC
+### uihash learn · round 541 · 2026-12-31 12:57 UTC
 
 | repository | commits checked | this round | labelled regression | labelled intended | no evidence yet | no findings | failed |
 |---|---|---|---|---|---|---|---|
 | el400 | 337 | +0 | 101 | 92 | 7 | 137 | 6 |
-| livingwitharthritis | 1085 | +0 | 155 | 546 | 85 | 299 | 674 |
+| livingwitharthritis | 1088 | +3 | 155 | 547 | 86 | 300 | 674 |
 | milk-me-not | 906 | +0 | 72 | 211 | 280 | 343 | 6 |
 | loyal-spark | 683 | +0 | 60 | 114 | 9 | 500 | 5 |
 | pronghorn | 1249 | +0 | 23 | 57 | 0 | 1169 | 11 |
@@ -25,9 +25,9 @@
 | metabase | 92 | +0 | 1 | 27 | 19 | 45 | 7 |
 | porsche | 51 | +0 | 0 | 40 | 1 | 10 | 0 |
 
-Held out of training and judged on: 69 regressions, 432 intended changes, 79 mixed. Trained on 2119 labelled commits, no synthetic PRs.
+Held out of training and judged on: 69 regressions, 433 intended changes, 79 mixed. Trained on 2119 labelled commits, no synthetic PRs.
 
-Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositories): logistic-all 0.701, unseen 0.675; logistic-local 0.690, unseen 0.672; trees-all 0.679, unseen 0.680 (chosen).
+Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositories): logistic-all 0.701, unseen 0.679; logistic-local 0.690, unseen 0.674; trees-all 0.679, unseen 0.680 (chosen).
 
 #### Promotion gate: FAIL
 
@@ -40,7 +40,7 @@ Candidates (mean PR-level AUROC on the held-out commits, and on unseen repositor
 | fuselage-held-out | 5 | n/a | n/a | n/a | 0 → 0 | 0 → 0 | 0 → 0 | 0 → 0 | pass |
 | gravity-uikit-held-out | 4 | n/a | n/a | n/a | 0 → 0 | 1 → 1 | 0 → 0 | 0 → 0 | pass |
 | heartlines-held-out | 91 | 0.662 | 0.670 | -0.057 to 0.073 | 6 → 7 | 34 → 36 | 4 → 4 | 2 → 3 | pass |
-| livingwitharthritis-held-out | 155 | 0.539 | 0.607 | -0.042 to 0.185 | 7 → 7 | 46 → 49 | 11 → 9 | 4 → 4 | mistakes flagged: 16 vs 18 of 28 (at most 1 fewer) |
+| livingwitharthritis-held-out | 156 | 0.541 | 0.607 | -0.050 to 0.185 | 7 → 7 | 47 → 50 | 11 → 9 | 4 → 4 | mistakes flagged: 16 vs 18 of 28 (at most 1 fewer) |
 | loyal-spark-held-out | 38 | 0.634 | 0.719 | -0.018 to 0.230 | 2 → 1 | 12 → 12 | 7 → 5 | 1 → 1 | mistakes flagged: 6 vs 9 of 11 (at most 1 fewer) |
 | metabase-held-out | 4 | n/a | n/a | n/a | 0 → 0 | 3 → 3 | 0 → 0 | 0 → 0 | pass |
 | milk-me-not-held-out | 60 | 0.681 | 0.705 | -0.088 to 0.149 | 2 → 2 | 12 → 12 | 6 → 4 | 1 → 4 | mistakes flagged: 6 vs 8 of 16 (at most 1 fewer) |
@@ -61,28 +61,28 @@ Cross-validation on the training data (variant all; whole operators or repositor
 
 | repository | regressions | intended | AUROC |
 |---|---|---|---|
-| dapsiwow | 129 | 230 | 0.653 |
-| el400 | 101 | 130 | 0.731 |
+| dapsiwow | 129 | 230 | 0.650 |
+| el400 | 101 | 130 | 0.733 |
 | eui | 3 | 24 | 0.535 |
 | fluentui | 0 | 13 | n/a |
-| fuselage | 2 | 26 | 0.423 |
-| gravity-uikit | 2 | 16 | 0.688 |
+| fuselage | 2 | 26 | 0.519 |
+| gravity-uikit | 2 | 16 | 0.563 |
 | heartlines | 181 | 318 | 0.649 |
-| livingwitharthritis | 155 | 650 | 0.725 |
-| loyal-spark | 60 | 152 | 0.679 |
-| metabase | 1 | 28 | 0.393 |
-| milk-me-not | 72 | 255 | 0.733 |
+| livingwitharthritis | 155 | 651 | 0.725 |
+| loyal-spark | 60 | 152 | 0.693 |
+| metabase | 1 | 28 | 0.286 |
+| milk-me-not | 72 | 255 | 0.731 |
 | porsche | 0 | 40 | n/a |
-| primer-brand | 2 | 63 | 0.770 |
-| primer-react | 13 | 80 | 0.714 |
-| primerate | 48 | 127 | 0.620 |
-| pronghorn | 23 | 73 | 0.745 |
-| retail-ui | 5 | 17 | 0.612 |
-| skilla | 12 | 51 | 0.618 |
+| primer-brand | 2 | 63 | 0.778 |
+| primer-react | 13 | 80 | 0.715 |
+| primerate | 48 | 127 | 0.627 |
+| pronghorn | 23 | 73 | 0.760 |
+| retail-ui | 5 | 17 | 0.588 |
+| skilla | 12 | 51 | 0.607 |
 | spectrum-web-components | 0 | 11 | n/a |
 | spectrum-web-components-2nd-gen | 1 | 15 | 0.933 |
 | vkui | 1 | 13 | 0.615 |
 
-Mean 0.680, lowest 0.612: 0 of 11 repositories with 5 or more of each are at the goal.
+Mean 0.680, lowest 0.588: 0 of 11 repositories with 5 or more of each are at the goal.
 
 **Keeping the current model**: trees-all did not pass the promotion gate: dapsiwow-held-out: mistakes flagged: 9 vs 13 of 25 (at most 1 fewer) / el400-held-out: mistakes flagged: 8 vs 10 of 20 (at most 1 fewer) / livingwitharthritis-held-out: mistakes flagged: 16 vs 18 of 28 (at most 1 fewer) / loyal-spark-held-out: mistakes flagged: 6 vs 9 of 11 (at most 1 fewer) / milk-me-not-held-out: mistakes flagged: 6 vs 8 of 16 (at most 1 fewer).

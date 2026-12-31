@@ -1,0 +1,12 @@
+{
+ "app": "livingwitharthritis",
+ "group": "livingwitharthritis",
+ "sha": "bbca8e1c5f98a00dc9ecb91e3ddaec698bb67e5b",
+ "date": "2026-12-31",
+ "pr": "1167",
+ "title": "feat(seo): render the care journey block once, above the site footer (#1167)",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

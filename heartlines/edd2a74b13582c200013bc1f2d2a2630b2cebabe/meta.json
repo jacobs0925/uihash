@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "edd2a74b13582c200013bc1f2d2a2630b2cebabe",
+ "parent": "931d4f6242efde75d70d09fd28c48df6278c120e",
+ "date": "2026-12-31",
+ "subject": "Show only 25 free exchanges before the visitor's first message",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/chat/ChatInputSection.test.tsx",
+  "src/components/chat/ChatInputSection.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 95167
+}

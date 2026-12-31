@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "90d6d5b89cc42a25484b709b7f6a28a586fc08bd",
+ "parent": "d183a06e55e3cdde2b886ce724eb1261f742e6a1",
+ "date": "2026-12-31",
+ "subject": "Let guest profile heading wrap only when needed",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/profile/ProfileBuilder.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 93513
+}

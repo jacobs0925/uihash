@@ -1,0 +1,26 @@
+{
+ "repo": "heartlines",
+ "sha": "2e9ee06261d2dcb8fe8f943afb7ba86288504c62",
+ "parent": "40047929f90ceed3c68ea05f1c7ca7bda2b2facd",
+ "date": "2026-12-31",
+ "subject": "Align refund terms and disable ineligible upgrades",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/plan-align-refunds-terms-and-upgrade-buttons-2026-12-31.md",
+  "src/components/modals/UpgradeModal.test.tsx",
+  "src/components/modals/UpgradeModal.tsx",
+  "src/data/pricingPlans.ts",
+  "src/pages/Pricing.tsx",
+  "src/pages/Terms.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 2,
+ "ms": 116802
+}

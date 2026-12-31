@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "f602684261533fef8d34392833312170330557c3",
+ "parent": "552fb24f5bc24182319e658d250b44dcd24cdd51",
+ "date": "2026-12-31",
+ "subject": "Raise free visitor chat limits, explain when they are reached and stop retries duplicating messages",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/chat/AIChatMessage.tsx",
+  "src/components/chat/ChatMessageHandler.test.tsx",
+  "src/components/chat/ChatMessageHandler.tsx",
+  "src/lib/guestChat.test.ts",
+  "src/lib/guestChat.ts",
+  "src/test/guestChatSql.test.ts",
+  "src/types/AIInsights.ts",
+  "supabase/functions/kai-guest/index.ts",
+  "supabase/migrations/20261231180239_db4974ed-e081-4c50-a19a-70b421e1b98d.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 96593
+}

@@ -1,0 +1,29 @@
+{
+ "repo": "heartlines",
+ "sha": "9972d4902d41e874151be572cd0110174e3bc11f",
+ "parent": "3aeb47811e9ac98b88b1e20488a4b00b0f7fc9db",
+ "date": "2026-12-31",
+ "subject": "Added Team Plan details",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/chat/AICoachEngine.tsx",
+  "src/components/chat/ChatInputSection.tsx",
+  "src/components/chat/ChatMessageHandler.tsx",
+  "src/components/modals/UpgradeModal.tsx",
+  "src/services/aiService.ts",
+  "src/utils/aiResponseCoordinator.ts",
+  "supabase/functions/_shared/freeExchange.ts",
+  "supabase/functions/anthropic-chat/freeExchange_test.ts",
+  "supabase/functions/anthropic-chat/index.ts",
+  "supabase/functions/stripe-webhook/billing_test.ts",
+  "supabase/migrations/20261231174937_e59fcb22-cc08-4268-8b8f-0b6e4ffaf214.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 96295
+}

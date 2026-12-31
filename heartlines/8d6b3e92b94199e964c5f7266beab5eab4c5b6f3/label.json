@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "8d6b3e92b94199e964c5f7266beab5eab4c5b6f3",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Send the email button to chat, bring the free chat along, and handle used codes",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 20 later commits"
+}

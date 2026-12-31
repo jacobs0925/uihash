@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "931d4f6242efde75d70d09fd28c48df6278c120e",
+ "parent": "90d6d5b89cc42a25484b709b7f6a28a586fc08bd",
+ "date": "2026-12-31",
+ "subject": "Refine onboarding cards with inviting copy and progress-aware states",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/profile-builder/MemoizedProfileCard.tsx",
+  "src/components/profile-builder/ProfileCard.test.tsx",
+  "src/components/profile-builder/ProfileCard.tsx",
+  "src/components/profile/PartnerProfileManager.test.tsx",
+  "src/components/profile/PartnerProfileManager.tsx",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 92975
+}

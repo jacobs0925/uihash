@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "2c8b5ed387ae63ca3b3bfe5a20a100d227a05f52",
+ "parent": "bbca8e1c5f98a00dc9ecb91e3ddaec698bb67e5b",
+ "date": "2026-12-31",
+ "subject": "feat(seo): in-body contextual anchors in the rendered article (#1168)",
+ "pr": "1168",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/lib/__tests__/in-body-anchors.test.ts",
+  "src/lib/blog/inBodyAnchors.ts",
+  "src/pages/BlogPost.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 67007
+}

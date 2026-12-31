@@ -1,0 +1,29 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "bbca8e1c5f98a00dc9ecb91e3ddaec698bb67e5b",
+ "parent": "a70ee0fbbdb344c87b0b7fb2216f1e6c778b52c4",
+ "date": "2026-12-31",
+ "subject": "feat(seo): render the care journey block once, above the site footer (#1167)",
+ "pr": "1167",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/Footer.tsx",
+  "src/components/conditions/ConditionPageTemplate.tsx",
+  "src/components/layouts/GuideLayout.tsx",
+  "src/pages/BlogPost.tsx",
+  "src/pages/DailyTipDetail.tsx",
+  "src/pages/ExerciseJointPage.tsx",
+  "src/pages/FaqArticle.tsx",
+  "src/pages/GlossaryTerm.tsx",
+  "src/pages/tools/FlarePlanBuilderPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 3,
+ "ms": 212483
+}

@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "ae95bfc60d0752d331763f1ad127c18833b94233",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Retire the unlimited plan and match the password reset email",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 18 later commits"
+}

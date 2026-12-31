@@ -1,0 +1,24 @@
+{
+ "repo": "heartlines",
+ "sha": "feeb839d0811ee455fdcf31874edca55a28c9291",
+ "parent": "8a728a111897039bf356d9545359447adc7066e6",
+ "date": "2026-12-31",
+ "subject": "Refine profile onboarding copy and card layout",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/ship-the-refined-profile-onboarding-screen-2026-12-31.md",
+  "src/components/profile-builder/ProfileCard.test.tsx",
+  "src/components/profile/PartnerProfileManager.test.tsx",
+  "src/components/profile/PartnerProfileManager.tsx",
+  "src/components/profile/ProfileBuilder.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 98794
+}

@@ -1,0 +1,39 @@
+{
+ "repo": "heartlines",
+ "sha": "ae95bfc60d0752d331763f1ad127c18833b94233",
+ "parent": "845a3d3d6d5c6f284aa17686b8b610589caaa71d",
+ "date": "2026-12-31",
+ "subject": "Retire the unlimited plan and match the password reset email",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/account/AccountSubscription.test.tsx",
+  "src/components/account/AccountSubscription.tsx",
+  "src/components/chat/ChatInputSection.tsx",
+  "src/components/chat/ChatMessageHandler.tsx",
+  "src/components/modals/UpgradeModal.tsx",
+  "src/components/profile/PartnerProfileManager.tsx",
+  "src/data/pricingPlans.test.ts",
+  "src/data/pricingPlans.ts",
+  "src/hooks/useOptimizedSubscription.ts",
+  "src/hooks/usePartnerProfiles.ts",
+  "src/hooks/useSubscription.ts",
+  "src/pages/Pricing.tsx",
+  "supabase/functions/_shared/stripeBilling.ts",
+  "supabase/functions/_shared/stripeBilling_test.ts",
+  "supabase/functions/create-checkout/index.ts",
+  "supabase/functions/send-auth-email/_templates/layout.tsx",
+  "supabase/functions/send-auth-email/_templates/password-reset.tsx",
+  "supabase/functions/send-auth-email/_templates/sign-in-code.tsx",
+  "supabase/functions/send-auth-email/index.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 4,
+ "ms": 150571
+}

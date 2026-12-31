@@ -1,0 +1,28 @@
+{
+ "repo": "heartlines",
+ "sha": "513ee1e3c0d61c06f72042818c306190ed14e6fd",
+ "parent": "1edafee9dfd4226f2535d0c7915cf101906fd142",
+ "date": "2026-12-31",
+ "subject": "Add a dedicated password reset screen",
+ "components": [
+  "App.tsx",
+  "contexts",
+  "pages"
+ ],
+ "files": [
+  "src/App.tsx",
+  "src/contexts/AuthContext.test.tsx",
+  "src/contexts/AuthContext.tsx",
+  "src/lib/passwordRecovery.ts",
+  "src/pages/AuthCallback.tsx",
+  "src/pages/ResetPassword.test.tsx",
+  "src/pages/ResetPassword.tsx",
+  "supabase/functions/send-auth-email/_templates/password-reset.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 100559
+}

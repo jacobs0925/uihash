@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "d183a06e55e3cdde2b886ce724eb1261f742e6a1",
+ "parent": "8918df775132bd278bda3db2ef9cd4d806d2c3fc",
+ "date": "2026-12-31",
+ "subject": "Refine guest profile invitation copy and mobile hierarchy",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 99075
+}

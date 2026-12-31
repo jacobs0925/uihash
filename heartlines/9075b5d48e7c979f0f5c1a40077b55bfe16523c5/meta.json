@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "9075b5d48e7c979f0f5c1a40077b55bfe16523c5",
+ "parent": "f602684261533fef8d34392833312170330557c3",
+ "date": "2026-12-31",
+ "subject": "Show monthly usage meter in visitor chat",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/chat/FreeUsageIndicator.test.tsx",
+  "src/components/chat/FreeUsageIndicator.tsx",
+  "src/hooks/useFreeChatUsage.test.tsx",
+  "src/hooks/useFreeChatUsage.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 94980
+}

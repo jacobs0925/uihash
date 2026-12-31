@@ -1,0 +1,26 @@
+{
+ "repo": "heartlines",
+ "sha": "1edafee9dfd4226f2535d0c7915cf101906fd142",
+ "parent": "ae95bfc60d0752d331763f1ad127c18833b94233",
+ "date": "2026-12-31",
+ "subject": "Recover cleanly from deleted member sessions",
+ "components": [
+  "components",
+  "contexts"
+ ],
+ "files": [
+  "src/components/chat/ChatMessageHandler.tsx",
+  "src/contexts/AuthContext.test.tsx",
+  "src/contexts/AuthContext.tsx",
+  "src/lib/authSession.ts",
+  "src/services/aiService.test.ts",
+  "src/services/aiService.ts",
+  "src/utils/aiResponseCoordinator.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 95182
+}

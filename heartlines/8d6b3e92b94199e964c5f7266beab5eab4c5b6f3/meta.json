@@ -1,0 +1,36 @@
+{
+ "repo": "heartlines",
+ "sha": "8d6b3e92b94199e964c5f7266beab5eab4c5b6f3",
+ "parent": "aba253c1591023b5f3ee0711c05d98a4b254fca4",
+ "date": "2026-12-31",
+ "subject": "Send the email button to chat, bring the free chat along, and handle used codes",
+ "components": [
+  "components",
+  "contexts",
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/fix-the-email-code-and-the-keep-chatting-with-kai-button-2026-12-31.md",
+  "roadmap.md",
+  "src/components/landing/SignUpModal.test.tsx",
+  "src/components/landing/SignUpModal.tsx",
+  "src/contexts/AuthContext.test.tsx",
+  "src/contexts/AuthContext.tsx",
+  "src/lib/emailCode.test.ts",
+  "src/lib/emailCode.ts",
+  "src/lib/guestChat.ts",
+  "src/pages/Auth.tsx",
+  "src/pages/AuthCallback.tsx",
+  "src/utils/authChannel.ts",
+  "supabase/functions/send-auth-email/index.ts",
+  "supabase/functions/send-auth-email/redirect.ts",
+  "supabase/functions/send-auth-email/redirect_test.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 4,
+ "ms": 96937
+}

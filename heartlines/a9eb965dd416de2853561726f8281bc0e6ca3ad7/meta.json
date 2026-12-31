@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "a9eb965dd416de2853561726f8281bc0e6ca3ad7",
+ "parent": "2e9ee06261d2dcb8fe8f943afb7ba86288504c62",
+ "date": "2026-12-31",
+ "subject": "Simplify pricing header with progressive disclosures",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/pricing/PlanCard.tsx",
+  "src/components/pricing/PricingInformation.tsx",
+  "src/pages/Pricing.test.tsx",
+  "src/pages/Pricing.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 11,
+ "ms": 154721
+}

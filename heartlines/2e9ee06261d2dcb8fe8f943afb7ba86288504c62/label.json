@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "2e9ee06261d2dcb8fe8f943afb7ba86288504c62",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Align refund terms and disable ineligible upgrades",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 35 later commits"
+}

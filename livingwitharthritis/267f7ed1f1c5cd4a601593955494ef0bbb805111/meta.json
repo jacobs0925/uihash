@@ -1,0 +1,22 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "267f7ed1f1c5cd4a601593955494ef0bbb805111",
+ "parent": "8e5e1e7b29d89ab7e94855d2dc102ee69edd20ff",
+ "date": "2026-12-31",
+ "subject": "feat(seo): in-body contextual anchors and the link block on FAQ, glossary and pet pages (#1165)",
+ "pr": "1165",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/FaqArticle.tsx",
+  "src/pages/GlossaryTerm.tsx",
+  "src/pages/PetArticle.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 78474
+}

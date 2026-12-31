@@ -1,0 +1,25 @@
+{
+ "repo": "heartlines",
+ "sha": "f71b66d3c7982d1b281ca9768da27a00fc198d8c",
+ "parent": "6ef33a2a5bc6ce85856fb25fc34a3f6302149d85",
+ "date": "2026-12-31",
+ "subject": "Hide phone chat top area after first message",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/phone-chat-hide-the-top-area-after-the-first-message-2026-12-31.md",
+  "src/components/chat/ChatContainer.tsx",
+  "src/components/chat/ChatLayout.tsx",
+  "src/components/dashboard/DashboardHeader.tsx",
+  "src/lib/chatViewport.test.ts",
+  "src/lib/chatViewport.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 87255
+}

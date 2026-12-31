@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "95e2afc188ffddfec0006711221f6d4253bbacab",
+ "parent": "400a8c3cfcde7cbb570dc91779335a8b462feedd",
+ "date": "2026-12-31",
+ "subject": "Verify five guest Kai exchanges before sign-up and protect account handoff",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/dashboard/DashboardContent.test.tsx",
+  "src/components/dashboard/DashboardContent.tsx",
+  "src/test/guestChatSql.test.ts",
+  "supabase/migrations/20261231011929_c18e214d-0341-4b53-80ae-7cc01422ae49.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 88929
+}

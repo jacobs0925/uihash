@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "5d69424fc5d0b1e7fd2f0b43d906b07ad54d037a",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Use ampersands for word separators in visible copy",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

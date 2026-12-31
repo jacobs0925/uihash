@@ -1,0 +1,31 @@
+{
+ "repo": "heartlines",
+ "sha": "b6beed03acf565f48fb059580c0a1882c64e2d77",
+ "parent": "91f6b64ce20cddfe539bb5ce2c7c892bce3d8c6d",
+ "date": "2026-12-31",
+ "subject": "Make room for phone chats when the newest message stops fitting",
+ "components": [
+  "components",
+  "contexts",
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/phone-chat-make-room-when-the-latest-message-stops-fitting-2026-12-31.md",
+  "roadmap.md",
+  "src/components/chat/ChatContainer.tsx",
+  "src/components/chat/ChatLayout.tsx",
+  "src/components/dashboard/DashboardHeader.tsx",
+  "src/contexts/MobileHeaderVisibilityContext.test.tsx",
+  "src/contexts/MobileHeaderVisibilityContext.tsx",
+  "src/lib/chatViewport.test.ts",
+  "src/lib/chatViewport.ts",
+  "src/pages/Dashboard.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 0,
+ "ms": 89075
+}

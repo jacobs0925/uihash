@@ -1,0 +1,37 @@
+{
+ "repo": "heartlines",
+ "sha": "a1791df10cce30237b0b66a8655a88c0574a4f10",
+ "parent": "30a4268c2a74c58fa4ef3ac80e7c9c4834d94cdb",
+ "date": "2026-12-31",
+ "subject": "Keep phone chat messages above the typing box and keyboard",
+ "components": [
+  "components",
+  "contexts",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/restore-mobile-chat-above-the-keyboard-2026-12-31.md",
+  "roadmap.md",
+  "src/components/chat/AIChat.tsx",
+  "src/components/chat/AIChatInput.tsx",
+  "src/components/chat/ChatContainer.tsx",
+  "src/components/chat/ChatInputSection.tsx",
+  "src/components/chat/ChatLayout.tsx",
+  "src/components/dashboard/DashboardContent.tsx",
+  "src/components/dashboard/DashboardHeader.tsx",
+  "src/contexts/ViewportContext.tsx",
+  "src/index.css",
+  "src/lib/chatViewport.test.ts",
+  "src/lib/chatViewport.ts",
+  "src/pages/Dashboard.tsx",
+  "src/styles/mobile-optimizations.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 0,
+ "ms": 92615
+}

@@ -1,0 +1,26 @@
+{
+ "repo": "heartlines",
+ "sha": "5d69424fc5d0b1e7fd2f0b43d906b07ad54d037a",
+ "parent": "ef65fa57ae039cb4b4445f9975f0f77f1eacbcb2",
+ "date": "2026-12-31",
+ "subject": "Use ampersands for word separators in visible copy",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/new-personal-questionnaire/components/shared/OptionalGroup.tsx",
+  "src/components/personal-profile-questionnaire/OptionalFamilyContext.tsx",
+  "src/components/personal-profile-questionnaire/RelationshipQuestions/RelationshipOptionalSection.tsx",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/pages/BrandGuidelines.tsx",
+  "src/pages/ShowcaseDemo.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 2,
+ "ms": 123246
+}

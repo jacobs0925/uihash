@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "dc993ab224fcfe6af594aafac7855bab8b6d1ea8",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Add Laurie community AI purpose to the homepage deck",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

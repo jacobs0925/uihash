@@ -1,0 +1,28 @@
+{
+ "repo": "heartlines",
+ "sha": "d683982d4c1ea183e055db91465ad553e065c57b",
+ "parent": "56ed9a1ef08b524853bd4a478252caa3c0ec6c3a",
+ "date": "2026-12-31",
+ "subject": "Align free-start entry with the five-question Kai flow",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "evals/memory-sync.test.ts",
+  "roadmap.md",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/components/system/AIInsights.tsx",
+  "src/lib/guestProfile.test.ts",
+  "src/pages/Mission.tsx",
+  "src/pages/Pricing.test.tsx",
+  "src/pages/Pricing.tsx",
+  "src/utils/memorySync.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 61859
+}

@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "e1290726a5290ef055d89c3f37eca6acbf8d29b5",
+ "parent": "dc993ab224fcfe6af594aafac7855bab8b6d1ea8",
+ "date": "2026-12-31",
+ "subject": "Remove redundant closing story carousel from homepage",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/LandingPage.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 7,
+ "ms": 66777
+}

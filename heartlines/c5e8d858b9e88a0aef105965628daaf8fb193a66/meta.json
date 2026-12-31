@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "c5e8d858b9e88a0aef105965628daaf8fb193a66",
+ "parent": "7ae80b663e4902c63f0361bd3c5405fe72bb0e47",
+ "date": "2026-12-30",
+ "subject": "Make homepage differentiators a punchy four-card deck",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/landing/LandingPage.tsx",
+  "src/components/ui/timeline.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 7,
+ "ms": 95942
+}

@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "c6cffad2f5c4981181683f870970a73ead1873df",
+ "date": "2026-12-28",
+ "pr": null,
+ "title": "Standardize page headings and studio titles",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 12 later commits"
+}

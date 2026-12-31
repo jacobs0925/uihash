@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "c5e8d858b9e88a0aef105965628daaf8fb193a66",
+ "date": "2026-12-30",
+ "pr": null,
+ "title": "Make homepage differentiators a punchy four-card deck",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\"; user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\"; user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\""
+}

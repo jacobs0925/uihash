@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "9c6cb0a86f391e9a4bb414ce8c26fc05f4709374",
+ "date": "2026-12-28",
+ "pr": null,
+ "title": "Rename Laurie brand credit everywhere",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 11 later commits"
+}

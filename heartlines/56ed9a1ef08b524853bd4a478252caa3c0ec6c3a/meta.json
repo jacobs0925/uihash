@@ -1,0 +1,24 @@
+{
+ "repo": "heartlines",
+ "sha": "56ed9a1ef08b524853bd4a478252caa3c0ec6c3a",
+ "parent": "7bb1eb516dac2ef51b2a1b53def81f451a1dcd95",
+ "date": "2026-12-31",
+ "subject": "Correct homepage artwork credit to powered by laurie",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/laurie-credit-consistency-2026-12-31.md",
+  "roadmap.md",
+  "src/assets/heartlines-logo-laurie.svg",
+  "src/components/landing/LandingPage.tsx",
+  "src/config/criticalResources.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 69734
+}

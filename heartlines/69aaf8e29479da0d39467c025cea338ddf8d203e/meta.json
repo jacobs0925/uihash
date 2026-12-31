@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "69aaf8e29479da0d39467c025cea338ddf8d203e",
+ "parent": "e1290726a5290ef055d89c3f37eca6acbf8d29b5",
+ "date": "2026-12-31",
+ "subject": "Let visitors browse while choosing analytics cookies",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/consent/CookieConsent.test.tsx",
+  "src/components/consent/CookieConsent.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 8,
+ "ms": 231540
+}

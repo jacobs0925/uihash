@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "69b0b68c69def6d8c81e0c3153d03c180f43b1e3",
+ "parent": "92de2b7cc0c3c72e0b6f95604f2b1a54aedf13b7",
+ "date": "2026-12-31",
+ "subject": "Unify profile page wording and restyle its cards in burgundy glass",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/make-the-profile-page-feel-more-heartlines-2026-12-31.md",
+  "src/components/profile-builder/ProfileCard.tsx",
+  "src/components/profile-builder/ProfileTips.tsx",
+  "src/components/profile/PartnerProfileManager.test.tsx",
+  "src/components/profile/PartnerProfileManager.tsx",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 105679
+}

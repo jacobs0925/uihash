@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "866eb9b44b68ce568d53512fc719d2cc78ca6bfa",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Rebuild the mission page with the new laurie copy and editorial layout",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

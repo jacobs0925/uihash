@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "53286850fbf6393a308021b73caae48e5404b3c8",
+ "parent": "daa598d3bffe9d1afd378c26331b0456140098cf",
+ "date": "2026-12-31",
+ "subject": "Replace the mission signature star with a yellow rubber duck",
+ "components": [
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/index.css",
+  "src/pages/Mission.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 4,
+ "ms": 144789
+}

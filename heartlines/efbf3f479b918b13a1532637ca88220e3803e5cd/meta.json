@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "efbf3f479b918b13a1532637ca88220e3803e5cd",
+ "parent": "866eb9b44b68ce568d53512fc719d2cc78ca6bfa",
+ "date": "2026-12-31",
+ "subject": "Match the profile nudge button to the app's other CTA buttons",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/profile/OnboardingStepNudge.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 97744
+}

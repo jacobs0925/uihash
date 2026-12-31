@@ -1,0 +1,28 @@
+{
+ "repo": "heartlines",
+ "sha": "d31ad18e09b20b25df8de66f027164e6ff62a7a0",
+ "parent": "4ea89340af485ae326b14736753c2e5270926f19",
+ "date": "2026-12-31",
+ "subject": "Show only real plan differences on the tier cards",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "src/components/account/AccountSubscription.test.tsx",
+  "src/components/account/AccountSubscription.tsx",
+  "src/components/modals/UpgradeModal.tsx",
+  "src/components/pricing/PlanCard.tsx",
+  "src/data/pricingPlans.test.ts",
+  "src/data/pricingPlans.ts",
+  "src/pages/BillingSuccess.tsx",
+  "src/pages/Pricing.test.tsx",
+  "src/pages/Pricing.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 4,
+ "ms": 122949
+}

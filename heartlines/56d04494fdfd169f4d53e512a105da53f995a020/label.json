@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "56d04494fdfd169f4d53e512a105da53f995a020",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Skipped intro, kept popup",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 12 later commits"
+}

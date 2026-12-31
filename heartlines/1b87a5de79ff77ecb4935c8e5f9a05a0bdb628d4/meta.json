@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "1b87a5de79ff77ecb4935c8e5f9a05a0bdb628d4",
+ "parent": "ff9e89e619f79f546faaa6ccf35fda26f3c14e94",
+ "date": "2026-12-31",
+ "subject": "Count admin revenue from the price each member actually pays",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "docs/launch-measurement/README.md",
+  "roadmap.md",
+  "src/integrations/supabase/types.ts",
+  "src/pages/AdminGrowth.tsx",
+  "supabase/functions/_shared/stripeBilling.ts",
+  "supabase/functions/check-subscription/index.ts",
+  "supabase/functions/stripe-webhook/billing_test.ts",
+  "supabase/functions/stripe-webhook/handler.ts",
+  "supabase/migrations/20261231031716_f24f1770-7ecf-4e3e-82f8-5064586660cf.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 15,
+ "findings": 0,
+ "ms": 81342
+}

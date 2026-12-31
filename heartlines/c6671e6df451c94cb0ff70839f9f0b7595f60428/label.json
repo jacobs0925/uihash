@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "c6671e6df451c94cb0ff70839f9f0b7595f60428",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Use the navigation phone as the home link and remove house icons",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 9 later commits"
+}

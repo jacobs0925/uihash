@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "4ea89340af485ae326b14736753c2e5270926f19",
+ "parent": "cf1f82f6094be1e78601af923483a61559d8969e",
+ "date": "2026-12-31",
+ "subject": "Refine guest profile spacing",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/profile-builder/ProfileTips.tsx",
+  "src/components/profile/ProfileBuilder.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 77607
+}

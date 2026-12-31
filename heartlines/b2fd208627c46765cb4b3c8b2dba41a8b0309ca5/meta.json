@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "b2fd208627c46765cb4b3c8b2dba41a8b0309ca5",
+ "parent": "58adbd96dade2af1aac5dfb984d20bccd28dfe96",
+ "date": "2026-12-31",
+ "subject": "Refine profile intro copy and free offer placement",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/profile/OnboardingStepNudge.tsx",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/lib/igEntry.test.ts",
+  "src/lib/igEntry.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 75735
+}

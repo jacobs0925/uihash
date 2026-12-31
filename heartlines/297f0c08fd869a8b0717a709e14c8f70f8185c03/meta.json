@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "297f0c08fd869a8b0717a709e14c8f70f8185c03",
+ "parent": "c6671e6df451c94cb0ff70839f9f0b7595f60428",
+ "date": "2026-12-31",
+ "subject": "Remove the duplicate flip phone from the desktop navigation menu",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/dashboard/DashboardHeader.tsx",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/layout/SimpleHeader.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 82952
+}

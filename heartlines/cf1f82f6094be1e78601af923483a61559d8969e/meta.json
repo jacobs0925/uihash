@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "cf1f82f6094be1e78601af923483a61559d8969e",
+ "parent": "b2fd208627c46765cb4b3c8b2dba41a8b0309ca5",
+ "date": "2026-12-31",
+ "subject": "Condense guest profile hero",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/lib/igEntry.test.ts",
+  "src/lib/igEntry.ts"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 78610
+}

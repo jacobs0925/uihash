@@ -1,0 +1,27 @@
+{
+ "repo": "heartlines",
+ "sha": "5a5255e6329a2dae296cbe7fee74ec3f69cbf0dd",
+ "parent": "03dc93811a3128f1ef4f6121b22f57e2a384e8b2",
+ "date": "2026-12-31",
+ "subject": "Refine exhausted messages choices and keep conversation clear",
+ "components": [
+  "components",
+  "styles"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/chat/AIChat.tsx",
+  "src/components/chat/ChatContainer.tsx",
+  "src/components/chat/ChatInputSection.refill.test.tsx",
+  "src/components/chat/ChatInputSection.tsx",
+  "src/components/chat/MemoizedChatContainer.tsx",
+  "src/components/pricing/PricingInformation.tsx",
+  "src/styles/mobile-optimizations.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 7,
+ "ms": 94301
+}

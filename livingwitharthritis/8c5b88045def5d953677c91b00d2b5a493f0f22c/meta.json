@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "8c5b88045def5d953677c91b00d2b5a493f0f22c",
+ "parent": "572bd4c0f3c08299200af6007280678fbf1038e3",
+ "date": "2026-12-31",
+ "subject": "feat(links): keep the care-journey block at twenty on every page (#1178)",
+ "pr": "1178",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/components/seo/CareJourneyLinks.tsx",
+  "src/data/careJourneyClusters.ts",
+  "src/lib/__tests__/care-journey-twenty.test.ts",
+  "src/lib/careJourney.ts",
+  "src/pages/Chat.tsx",
+  "src/pages/SelfAssessment.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 3,
+ "ms": 72150
+}

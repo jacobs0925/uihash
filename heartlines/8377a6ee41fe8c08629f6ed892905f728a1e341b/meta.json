@@ -1,0 +1,43 @@
+{
+ "repo": "heartlines",
+ "sha": "8377a6ee41fe8c08629f6ed892905f728a1e341b",
+ "parent": "b9cf1b1c2ad6b8bc4817c8d2babc6b424696134c",
+ "date": "2026-12-31",
+ "subject": "Add message allowances and refill checkout",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/account/AccountSubscription.test.tsx",
+  "src/components/chat/ChatInputSection.refill.test.tsx",
+  "src/components/chat/ChatInputSection.test.tsx",
+  "src/components/chat/FreeUsageIndicator.tsx",
+  "src/components/modals/UpgradeModal.test.tsx",
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/data/pricingPlans.test.ts",
+  "src/hooks/useFreeChatUsage.test.tsx",
+  "src/hooks/useRefillCheckout.ts",
+  "src/integrations/supabase/types.ts",
+  "src/lib/freeUsage.test.ts",
+  "src/lib/igEntry.test.ts",
+  "src/lib/messageUsage.test.ts",
+  "src/lib/upgradeMeasurement.ts",
+  "src/pages/Pricing.test.tsx",
+  "src/pages/Terms.tsx",
+  "supabase/functions/_shared/stripeBilling_test.ts",
+  "supabase/functions/create-refill-checkout/refill_test.ts",
+  "supabase/functions/delete-account/delete_test.ts",
+  "supabase/functions/delete-account/handler.ts",
+  "supabase/functions/stripe-webhook/billing_test.ts",
+  "supabase/functions/stripe-webhook/handler.ts",
+  "supabase/migrations/20261231183448_7f85e6d3-ae38-4211-8ce4-622ef1c40e0b.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 10,
+ "ms": 82279
+}

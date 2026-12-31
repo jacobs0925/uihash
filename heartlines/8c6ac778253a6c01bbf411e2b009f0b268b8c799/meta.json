@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "8c6ac778253a6c01bbf411e2b009f0b268b8c799",
+ "parent": "5a5255e6329a2dae296cbe7fee74ec3f69cbf0dd",
+ "date": "2026-12-31",
+ "subject": "Fix personal questionnaire closing and resolve monitoring findings",
+ "components": [
+  "components",
+  "hooks"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/new-personal-questionnaire/close.test.tsx",
+  "src/components/new-personal-questionnaire/index.tsx",
+  "src/hooks/useDashboardModalHandlers.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 63715
+}

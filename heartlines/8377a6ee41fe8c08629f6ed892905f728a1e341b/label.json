@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "8377a6ee41fe8c08629f6ed892905f728a1e341b",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Add message allowances and refill checkout",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

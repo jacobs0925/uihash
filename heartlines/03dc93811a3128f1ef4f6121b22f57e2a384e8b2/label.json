@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "03dc93811a3128f1ef4f6121b22f57e2a384e8b2",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Keep upgrade plans and choose buttons visible in one screen",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "stroke: rgb(250, 245, 245) → rgba(255, 255, 255, 0.7) undone by 8377a6ee \"Add message allowances and refill checkout\""
+}

@@ -1,0 +1,24 @@
+{
+ "repo": "heartlines",
+ "sha": "03dc93811a3128f1ef4f6121b22f57e2a384e8b2",
+ "parent": "2e7656c369a25a97a95b01103254164799baaed1",
+ "date": "2026-12-31",
+ "subject": "Keep upgrade plans and choose buttons visible in one screen",
+ "components": [
+  "components"
+ ],
+ "files": [
+  ".lovable/plan.md",
+  ".lovable/plan/keep-upgrade-plans-and-their-ctas-in-view-2026-12-31.md",
+  "roadmap.md",
+  "src/components/modals/UpgradeModal.test.tsx",
+  "src/components/modals/UpgradeModal.tsx",
+  "src/components/pricing/PlanCard.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 9,
+ "ms": 131179
+}

@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "07a4cc84122c6531fead7ef2ad8a4d7adc9cf749",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Confirm plans before celebrating, keep private answers out of the browser log, and fix page titles, accessibility and page polish",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

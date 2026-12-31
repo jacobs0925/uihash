@@ -5,8 +5,8 @@
  "date": "2026-12-14",
  "pr": null,
  "title": "Reimagine the mission page as an editorial manifesto",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 197 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "display: flex → block undone by 0a0627c9 \"Update the mission story with final copy and pinned editorial headlines\"; display: flex → block undone by 0a0627c9 \"Update the mission story with final copy and pinned editorial headlines\"; display: flex → block undone by 0a0627c9 \"Update the mission story with final copy and pinned editorial headlines\""
 }

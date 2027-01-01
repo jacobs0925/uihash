@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "f4d5b67e7ff278e3c31beff9b4bb1c730234db48",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Place one decorative yellow duck after every visible Laurie brand mention",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 9 later commits"
+}

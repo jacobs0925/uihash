@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "ce932720acececf354cac1a9a7a46b712c7cab03",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Use the main warm burgundy on the mission page",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 6 later commits"
+}

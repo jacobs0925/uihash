@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "c5dc1325c0f129379b5c5af66f4ef9990af0b07a",
+ "parent": "66b87e94c1c644ee7b44d7f7220bf573fe2291ba",
+ "date": "2027-01-01",
+ "subject": "Fast Visual Edit",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/Mission.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 1,
+ "ms": 71702
+}

@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "0f3ec89829e3c75f089c84654d1718cf3eee4e4c",
+ "parent": "1be6e08033fe46e1681ccc790106391bdace2b70",
+ "date": "2027-01-01",
+ "subject": "Pin the privacy page diary column while questions scroll",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/privacy/privacy-editorial.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 3,
+ "ms": 115584
+}

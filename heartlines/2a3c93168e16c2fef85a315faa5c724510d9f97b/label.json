@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "2a3c93168e16c2fef85a315faa5c724510d9f97b",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Unify homepage burgundy and tighten section spacing",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 8 later commits"
+}

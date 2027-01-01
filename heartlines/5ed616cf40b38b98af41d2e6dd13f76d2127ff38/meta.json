@@ -1,0 +1,35 @@
+{
+ "repo": "heartlines",
+ "sha": "5ed616cf40b38b98af41d2e6dd13f76d2127ff38",
+ "parent": "c19dd64e2eaab47a52ad40ced832c8355faa2a7a",
+ "date": "2027-01-01",
+ "subject": "Redesign the pre-onboarding Kai welcome",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/chat/AIChat.tsx",
+  "src/components/chat/ChatContainer.tsx",
+  "src/components/chat/ChatHeader.test.tsx",
+  "src/components/chat/ChatHeader.tsx",
+  "src/components/chat/ChatInputSection.test.tsx",
+  "src/components/chat/ChatInputSection.tsx",
+  "src/components/chat/ChatLayout.tsx",
+  "src/components/chat/MemoizedChatContainer.tsx",
+  "src/components/chat/MemoizedChatInputSection.tsx",
+  "src/components/chat/PreOnboardingWelcome.test.tsx",
+  "src/components/chat/PreOnboardingWelcome.tsx",
+  "src/components/dashboard/DashboardModals.tsx",
+  "src/index.css",
+  "src/pages/Dashboard.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 6,
+ "ms": 94588
+}

@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "2465c7497fcfa22e20eeada96d35f7f293f40238",
+ "date": "2026-12-31",
+ "pr": null,
+ "title": "Whole-site QA: stop the endless chat redraw, lighten the homepage, and polish accessibility, sign-in, 404 and notifications",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 14 later commits"
+}

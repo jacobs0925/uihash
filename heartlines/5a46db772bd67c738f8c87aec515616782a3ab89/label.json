@@ -8,5 +8,5 @@
  "label": 1,
  "source": "undo",
  "confidence": 0.7,
- "evidence": "user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\"; user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\"; user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\""
+ "evidence": "user-select: ∅ → none undone by 68aade11 \"Add yellow ducks to both laurie credits on the mission page\"; user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\"; user-select: ∅ → none undone by dc993ab2 \"Add Laurie community AI purpose to the homepage deck\""
 }

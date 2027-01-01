@@ -1,0 +1,26 @@
+{
+ "repo": "heartlines",
+ "sha": "d32f2dd560014a93ed4c71d53717fa2a7fef46f1",
+ "parent": "0a6a51be7a8e3a343ff74951a11aecb9f104d8f6",
+ "date": "2027-01-01",
+ "subject": "Start partner name locking only after a real name is saved",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/new-partner-profile/components/questions/PartnerNamePronounsCard.tsx",
+  "src/hooks/usePartnerNameLock.test.tsx",
+  "src/hooks/usePartnerNameLock.ts",
+  "src/hooks/usePartnerProfiles.ts",
+  "src/lib/partnerName.ts",
+  "src/test/partnerNameSql.test.ts",
+  "supabase/migrations/20270101001145_b1729d4d-5f94-49a6-8aa5-7ceaf105413f.sql"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 76133
+}

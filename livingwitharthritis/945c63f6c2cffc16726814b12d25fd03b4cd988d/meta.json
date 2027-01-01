@@ -1,0 +1,41 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "945c63f6c2cffc16726814b12d25fd03b4cd988d",
+ "parent": "03d965ade7a53082ad0ee94a3bd7548c05478acd",
+ "date": "2026-12-31",
+ "subject": "Mount the approved health information disclaimer on guide and pet layouts (#1183)",
+ "pr": "1183",
+ "components": [
+  "components",
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/components/ApprovedClinicalArticle.tsx",
+  "src/components/layouts/GuideLayout.tsx",
+  "src/pages/ApprovedArthritisHub.tsx",
+  "src/pages/PetArticle.tsx",
+  "src/pages/guides/AnswerGuideShell.tsx",
+  "src/pages/guides/CanExerciseMakeOsteoarthritisWorse.tsx",
+  "src/pages/guides/FreeArthritisResourcesUK.tsx",
+  "src/pages/guides/HipExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx",
+  "src/pages/guides/UnderstandingPain.tsx",
+  "src/pages/pillar/AzathioprineGuide.tsx",
+  "src/pages/pillar/BenefitsPIPGuide.tsx",
+  "src/pages/pillar/DietGuide.tsx",
+  "src/pages/pillar/ExerciseGuide.tsx",
+  "src/pages/pillar/FebuxostatGoutGuide.tsx",
+  "src/pages/pillar/HealthServicesGuide.tsx",
+  "src/pages/pillar/KneeReplacementSurgeryGuide.tsx",
+  "src/pages/pillar/PainkillersNsaidsGuide.tsx",
+  "src/pages/pillar/SteroidsGuide.tsx",
+  "src/pages/support/CaringForSomeoneWithArthritis.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 3,
+ "ms": 148653
+}

@@ -1,0 +1,28 @@
+{
+ "repo": "heartlines",
+ "sha": "c19dd64e2eaab47a52ad40ced832c8355faa2a7a",
+ "parent": "24ba3e4a07e39d34acf51ded63c59c6c58c09ec6",
+ "date": "2027-01-01",
+ "subject": "Rebuild the homepage difference section as an editorial accordion",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/assets/why-different/flip-phone.webp.asset.json",
+  "src/assets/why-different/kitchen-dance.webp.asset.json",
+  "src/assets/why-different/love-letters.webp.asset.json",
+  "src/assets/why-different/unfinished-draft.webp.asset.json",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/landing/WhyDifferentEditorial.test.tsx",
+  "src/components/landing/WhyDifferentEditorial.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 75018
+}

@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "5639000534d52d74a44b62db77ac81ed0e03d106",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Make iMac demo fictional 2004 AIM chats between Jules and Liv",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 7 later commits"
+}

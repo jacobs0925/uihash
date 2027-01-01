@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "8215f8b0aff7f99c2ced19bc19edaf8b290f2e8d",
+ "parent": "5639000534d52d74a44b62db77ac81ed0e03d106",
+ "date": "2027-01-01",
+ "subject": "Use Kai headshot beside profile chat action",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 61613
+}

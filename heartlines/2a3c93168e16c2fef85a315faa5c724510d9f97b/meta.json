@@ -1,0 +1,20 @@
+{
+ "repo": "heartlines",
+ "sha": "2a3c93168e16c2fef85a315faa5c724510d9f97b",
+ "parent": "f4d5b67e7ff278e3c31beff9b4bb1c730234db48",
+ "date": "2027-01-01",
+ "subject": "Unify homepage burgundy and tighten section spacing",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 3,
+ "ms": 148227
+}

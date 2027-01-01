@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "8ec62995f0d5a357c74d0fe59af5fdce17f7f2d1",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Update Laurie's mission promise with approved copy",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 5 later commits"
+}

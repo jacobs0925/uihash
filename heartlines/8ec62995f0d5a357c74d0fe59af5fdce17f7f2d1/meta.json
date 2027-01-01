@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "8ec62995f0d5a357c74d0fe59af5fdce17f7f2d1",
+ "parent": "8215f8b0aff7f99c2ced19bc19edaf8b290f2e8d",
+ "date": "2027-01-01",
+ "subject": "Update Laurie's mission promise with approved copy",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "src/pages/Mission.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 1,
+ "ms": 64392
+}

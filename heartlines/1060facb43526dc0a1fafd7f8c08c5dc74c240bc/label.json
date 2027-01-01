@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "1060facb43526dc0a1fafd7f8c08c5dc74c240bc",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Make navigation flip phones always link home",
+ "label": 0,
+ "source": "kept",
+ "confidence": 0.6,
+ "evidence": "not restored away or undone; 10 later commits"
+}

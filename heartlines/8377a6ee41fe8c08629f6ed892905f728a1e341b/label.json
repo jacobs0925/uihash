@@ -5,8 +5,8 @@
  "date": "2026-12-31",
  "pr": null,
  "title": "Add message allowances and refill checkout",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 56 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "stroke: rgba(255, 255, 255, 0.7) → rgb(250, 245, 245) undone by 56390005 \"Make iMac demo fictional 2004 AIM chats between Jules and Liv\"; stroke: rgba(255, 255, 255, 0.7) → rgb(250, 245, 245) undone by 9dd3ddd6 \"Fast Visual Edit\""
 }

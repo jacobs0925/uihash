@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "8fa1b403c120e417808800760997b02d5ac287d4",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Fast Visual Edit",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "user-select: none → ∅ undone by 9dd3ddd6 \"Fast Visual Edit\"; user-select: none → ∅ undone by 9dd3ddd6 \"Fast Visual Edit\"; user-select: none → ∅ undone by 9dd3ddd6 \"Fast Visual Edit\""
+}

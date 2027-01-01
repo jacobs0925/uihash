@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "8fa1b403c120e417808800760997b02d5ac287d4",
+ "parent": "ce932720acececf354cac1a9a7a46b712c7cab03",
+ "date": "2027-01-01",
+ "subject": "Fast Visual Edit",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/landing/WhyDifferentEditorial.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 8,
+ "ms": 65920
+}

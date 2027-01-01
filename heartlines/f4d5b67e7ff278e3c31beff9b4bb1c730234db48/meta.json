@@ -1,0 +1,36 @@
+{
+ "repo": "heartlines",
+ "sha": "f4d5b67e7ff278e3c31beff9b4bb1c730234db48",
+ "parent": "8ec62995f0d5a357c74d0fe59af5fdce17f7f2d1",
+ "date": "2027-01-01",
+ "subject": "Place one decorative yellow duck after every visible Laurie brand mention",
+ "components": [
+  "components",
+  "index.css",
+  "pages"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/components/brand/HeartlinesWordmark.tsx",
+  "src/components/brand/LaurieName.test.tsx",
+  "src/components/brand/LaurieName.tsx",
+  "src/components/brand/PhoneLockup.tsx",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/landing/WhyDifferentEditorial.test.tsx",
+  "src/components/landing/WhyDifferentEditorial.tsx",
+  "src/components/layout/SiteFooter.tsx",
+  "src/index.css",
+  "src/pages/Auth.tsx",
+  "src/pages/BrandGuidelines.tsx",
+  "src/pages/InstagramLanding.tsx",
+  "src/pages/Mission.tsx",
+  "src/pages/Showcase.tsx",
+  "src/pages/ShowcaseDemo.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 18,
+ "findings": 17,
+ "ms": 286612
+}

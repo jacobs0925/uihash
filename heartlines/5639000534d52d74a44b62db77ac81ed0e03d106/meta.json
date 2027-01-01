@@ -1,0 +1,22 @@
+{
+ "repo": "heartlines",
+ "sha": "5639000534d52d74a44b62db77ac81ed0e03d106",
+ "parent": "16a78ea08e51c422170a5221df514c5dc1656700",
+ "date": "2027-01-01",
+ "subject": "Make iMac demo fictional 2004 AIM chats between Jules and Liv",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/landing/WhyDifferentEditorial.test.tsx",
+  "src/components/landing/WhyDifferentEditorial.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 2,
+ "ms": 105457
+}

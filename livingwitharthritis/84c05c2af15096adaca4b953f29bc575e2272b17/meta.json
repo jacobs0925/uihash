@@ -1,0 +1,20 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "84c05c2af15096adaca4b953f29bc575e2272b17",
+ "parent": "350774a761792882be6bbb7fcacb27efd6fb2518",
+ "date": "2027-01-01",
+ "subject": "Show the site-wide next review date (18 September 2027) in the visible review line (#1187)",
+ "pr": "1187",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/LastReviewed.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 67332
+}

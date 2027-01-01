@@ -1,0 +1,28 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "77f57ad7e221074117d4f771f0c22b4d3302c4f3",
+ "parent": "945c63f6c2cffc16726814b12d25fd03b4cd988d",
+ "date": "2027-01-01",
+ "subject": "perf: cut entry bundle for mobile Lighthouse (#1177)",
+ "pr": "1177",
+ "components": [
+  "components",
+  "main.tsx"
+ ],
+ "files": [
+  "src/components/ErrorBoundary.tsx",
+  "src/components/StaticFallbackHtml.tsx",
+  "src/components/__tests__/ErrorBoundaryStaticFallback.test.tsx",
+  "src/components/landing/OAHero.tsx",
+  "src/lib/__tests__/search-tracking-privacy.test.ts",
+  "src/lib/ga-events.ts",
+  "src/lib/routeSchema.ts",
+  "src/main.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 6,
+ "findings": 0,
+ "ms": 82064
+}

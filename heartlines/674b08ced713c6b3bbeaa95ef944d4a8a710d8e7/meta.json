@@ -1,0 +1,21 @@
+{
+ "repo": "heartlines",
+ "sha": "674b08ced713c6b3bbeaa95ef944d4a8a710d8e7",
+ "parent": "63842b5c56930ce9fdf28c99e1945ab46c4b72b1",
+ "date": "2027-01-01",
+ "subject": "Align chat with kai beside the profile heading",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "src/components/profile/ProfileBuilder.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 75515
+}

@@ -1,0 +1,24 @@
+{
+ "repo": "heartlines",
+ "sha": "d66fd7acacef55917242a17eca1f6c86a1969857",
+ "parent": "1060facb43526dc0a1fafd7f8c08c5dc74c240bc",
+ "date": "2027-01-01",
+ "subject": "Replace homepage photo deck with interactive Bondi iMac chats",
+ "components": [
+  "components",
+  "index.css"
+ ],
+ "files": [
+  "roadmap.md",
+  "src/assets/why-different/bondi-computer.webp.asset.json",
+  "src/components/landing/WhyDifferentEditorial.test.tsx",
+  "src/components/landing/WhyDifferentEditorial.tsx",
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 16,
+ "ms": 156638
+}

@@ -1,0 +1,19 @@
+{
+ "repo": "heartlines",
+ "sha": "a5be2557ead66a9dbee2366ead3f297eff4f64ed",
+ "parent": "674b08ced713c6b3bbeaa95ef944d4a8a710d8e7",
+ "date": "2027-01-01",
+ "subject": "Tighten the profile overview chair cards",
+ "components": [
+  "index.css"
+ ],
+ "files": [
+  "src/index.css"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 0,
+ "ms": 76832
+}

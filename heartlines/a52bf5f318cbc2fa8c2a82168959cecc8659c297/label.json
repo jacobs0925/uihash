@@ -1,0 +1,12 @@
+{
+ "app": "heartlines",
+ "group": "heartlines",
+ "sha": "a52bf5f318cbc2fa8c2a82168959cecc8659c297",
+ "date": "2027-01-01",
+ "pr": null,
+ "title": "Redesign profile overview with chair cards",
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "user-select: ∅ → none undone by d66fd7ac \"Replace homepage photo deck with interactive Bondi iMac chats\"; user-select: ∅ → none undone by d66fd7ac \"Replace homepage photo deck with interactive Bondi iMac chats\"; user-select: ∅ → none undone by d66fd7ac \"Replace homepage photo deck with interactive Bondi iMac chats\""
+}

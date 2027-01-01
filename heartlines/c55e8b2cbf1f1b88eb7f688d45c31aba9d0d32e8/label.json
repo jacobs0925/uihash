@@ -5,8 +5,8 @@
  "date": "2026-12-20",
  "pr": null,
  "title": "Tighten why we're different cards and tablet layout",
- "label": 0,
- "source": "kept",
- "confidence": 0.6,
- "evidence": "not restored away or undone; 173 later commits"
+ "label": 1,
+ "source": "undo",
+ "confidence": 0.7,
+ "evidence": "user-select: none → ∅ undone by d66fd7ac \"Replace homepage photo deck with interactive Bondi iMac chats\"; user-select: none → ∅ undone by d66fd7ac \"Replace homepage photo deck with interactive Bondi iMac chats\"; user-select: none → ∅ undone by d66fd7ac \"Replace homepage photo deck with interactive Bondi iMac chats\""
 }

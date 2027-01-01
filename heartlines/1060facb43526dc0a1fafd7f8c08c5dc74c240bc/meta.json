@@ -1,0 +1,23 @@
+{
+ "repo": "heartlines",
+ "sha": "1060facb43526dc0a1fafd7f8c08c5dc74c240bc",
+ "parent": "a5be2557ead66a9dbee2366ead3f297eff4f64ed",
+ "date": "2027-01-01",
+ "subject": "Make navigation flip phones always link home",
+ "components": [
+  "components"
+ ],
+ "files": [
+  "src/components/dashboard/DashboardHeader.tsx",
+  "src/components/dashboard/NavigationPullTab.tsx",
+  "src/components/landing/LandingPage.tsx",
+  "src/components/layout/NavigationHome.test.tsx",
+  "src/components/layout/SimpleHeader.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 4,
+ "ms": 138178
+}

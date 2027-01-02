@@ -1,0 +1,27 @@
+{
+ "repo": "livingwitharthritis",
+ "sha": "a6a88f1b5839da2081f510dd04dea98787eff0ba",
+ "parent": "62375ad597493350ca05a947e6f96d816ccf4a6e",
+ "date": "2027-01-01",
+ "subject": "Implement NIMT suggestions: knee handout, PIP who-to-call, benefits helpline, diary example (#1196)",
+ "pr": "1196",
+ "components": [
+  "pages"
+ ],
+ "files": [
+  "public/sitemap.xml",
+  "src/content/blog/catalog.generated.json",
+  "src/content/blog/posts/appeal-rejected-pip-arthritis.json",
+  "src/content/blog/posts/guides-arthritis-benefits-financial-support.json",
+  "src/data/blog-slugs.generated.json",
+  "src/data/contentStats.generated.json",
+  "src/pages/guides/KneeExercisesForOsteoarthritis.tsx",
+  "src/pages/resources/PipEvidenceDiary.tsx"
+ ],
+ "snapshotsUpdated": [],
+ "changeset": "",
+ "recipe": 1,
+ "stories": 12,
+ "findings": 20,
+ "ms": 277284
+}
